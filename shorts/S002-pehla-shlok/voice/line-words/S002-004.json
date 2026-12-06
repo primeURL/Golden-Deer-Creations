@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 90
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,090",
+				"to": "00:00:00,350"
+			},
+			"offsets": {
+				"from": 90,
+				"to": 350
+			},
+			"text": " तभी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,350",
+				"to": "00:00:00,550"
+			},
+			"offsets": {
+				"from": 350,
+				"to": 550
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,550",
+				"to": "00:00:00,950"
+			},
+			"offsets": {
+				"from": 550,
+				"to": 950
+			},
+			"text": " शिकारी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,950",
+				"to": "00:00:01,150"
+			},
+			"offsets": {
+				"from": 950,
+				"to": 1150
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,150",
+				"to": "00:00:01,380"
+			},
+			"offsets": {
+				"from": 1150,
+				"to": 1380
+			},
+			"text": " तीर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,380",
+				"to": "00:00:01,750"
+			},
+			"offsets": {
+				"from": 1380,
+				"to": 1750
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,750",
+				"to": "00:00:02,710"
+			},
+			"offsets": {
+				"from": 1750,
+				"to": 2710
+			},
+			"text": " नरपक्षी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,710",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 2710,
+				"to": 2860
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,860",
+				"to": "00:00:03,080"
+			},
+			"offsets": {
+				"from": 2860,
+				"to": 3080
+			},
+			"text": " मार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,080",
+				"to": "00:00:03,680"
+			},
+			"offsets": {
+				"from": 3080,
+				"to": 3680
+			},
+			"text": " दिया"
+		}
+	]
+}

@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>putli-katha cast gallery</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=block" rel="stylesheet">
+<script src="../lib/core.js"></script><script src="../lib/puppets.js"></script><script src="../lib/sets.js"></script>
+<body><script>
+// A contact sheet of the cast: open with ?t=0 and screenshot, or play to see idle life (blink, sway, rods).
+const { Film, M, S, FX, presets, human, serpent, beast, POSES, props } = PK;
+const F = Film({ width: 1440, height: 1280, fps: 24, seconds: 4, title: 'cast' });
+F.shot({ from: 0, to: 4, camKeys: [[0, 720, 640, 1]],
+  build(sh) {
+    const L = sh.layer(1);
+    S.wall(L, { x0: 0, x1: 1440, y0: 0, y1: 600 }); S.band(L, { x0: 0, x1: 1440, y: 120 });
+    S.floor(L, { x0: 0, x1: 1440, y: 600, y1: 1280 });
+    const row1 = 560, row2 = 1180;
+    const cast = sh.cast = [
+      presets.bride({ scale: 1.25 }).addTo(L).set({ x: 110, floor: row1 }),
+      presets.queen({ scale: 1.25 }).addTo(L).set({ x: 300, floor: row1 }),
+      presets.king({ scale: 1.25 }).addTo(L).set({ x: 490, floor: row1 }),
+      presets.yama({ scale: 1.3 }).addTo(L).set({ x: 690, floor: row1 }),
+      presets.sage({ scale: 1.25 }).addTo(L).set({ x: 900, floor: row1 }),
+      presets.blue_god({ scale: 1.25 }).addTo(L).set({ x: 1090, floor: row1 }),
+      presets.villager({ scale: 1.25 }).addTo(L).set({ x: 1290, floor: row1 }),
+      presets.bride({ scale: 1.35, lower: 'kneel' }).addTo(L).set({ x: 140, floor: row2 }),
+      presets.sage({ scale: 1.3, lower: 'sit' }).addTo(L).set({ x: 390, floor: row2 }),
+      presets.village_woman({ scale: 1.25 }).addTo(L).set({ x: 600, floor: row2 }),
+      presets.girl({ scale: 1.2 }).addTo(L).set({ x: 740, floor: row2 }),
+    ];
+    cast[3].hold('handF', props.noose(), { at: [1, 10] }); cast[3].pose({ gripF: 'hold', upperF: 34, lowerF: 52 });
+    cast[3].hold('handB', props.mace(), { at: [0, 10], upright: 0 }); cast[3].pose({ gripB: 'hold', upperB: 10, lowerB: 70 });
+    cast[2].pose(POSES.bless);
+    cast[4].pose({ gripF: 'bless', upperF: 20, lowerF: 100 });
+    cast[5].pose(POSES.bless); cast[5].hold('handB', props.lotus(), { at: [1, 12], upright: 0 }); cast[5].pose({ gripB: 'hold', upperB: 16, lowerB: 90 });
+    cast[7].pose({ upperF: 34, lowerF: 40, gripF: 'hold' }); cast[7].hold('handF', props.diya(true), { at: [2, 14], rot: -90 });
+    cast[9].pose(POSES.namaste);
+    sh.snake = serpent({ scale: 1.1 }).addTo(L).set({ x: 990, y: row2 });
+    sh.buff = beast({ kind: 'buffalo', scale: 1.15 }).addTo(L).set({ x: 1270, floor: row2 });
+  },
+  update(sh, t) {
+    sh.snake.body(serpent.coiled(t, { h: 120 }), { hood: 1, tongue: Math.sin(t * 9) > .6 ? 1 : 0 });
+    sh.buff.walk(t * .4, 10);
+  } });
+F.ready();
+</script></body></html>

@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 400
+			},
+			"text": " सती"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,400",
+				"to": "00:00:00,930"
+			},
+			"offsets": {
+				"from": 400,
+				"to": 930
+			},
+			"text": " सीता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,930",
+				"to": "00:00:01,330"
+			},
+			"offsets": {
+				"from": 930,
+				"to": 1330
+			},
+			"text": " सहन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,330",
+				"to": "00:00:01,820"
+			},
+			"offsets": {
+				"from": 1330,
+				"to": 1820
+			},
+			"text": " सकी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,820",
+				"to": "00:00:02,120"
+			},
+			"offsets": {
+				"from": 1820,
+				"to": 2120
+			},
+			"text": " वे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,120",
+				"to": "00:00:02,630"
+			},
+			"offsets": {
+				"from": 2120,
+				"to": 2630
+			},
+			"text": " अगनी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,630",
+				"to": "00:00:02,750"
+			},
+			"offsets": {
+				"from": 2630,
+				"to": 2750
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,750",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 2750,
+				"to": 3500
+			},
+			"text": " प्रवेश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:03,620"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 3620
+			},
+			"text": " कर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 4160
+			},
+			"text": " गई"
+		}
+	]
+}

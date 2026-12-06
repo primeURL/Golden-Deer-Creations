@@ -1,0 +1,36 @@
+<!doctype html><html><meta charset="utf-8"><title>phad-katha: sets</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="../lib/core.js"></script><script src="../lib/puppets.js"></script><script src="../lib/sets.js"></script>
+<script src="../lib/phad-base.js"></script><script src="../lib/phad-figure.js"></script><script src="../lib/phad-cast.js"></script>
+<script src="../lib/phad-props.js"></script><script src="../lib/phad-beasts.js"></script><script src="../lib/phad-sets.js"></script>
+<body><script>
+/* every set piece and effect on one sheet */
+const W = 2400, H = 1800, { C, S, FX, beasts } = PH, el = PK.el;
+const F = PK.Film({ width: W, height: H, fps: 24, seconds: 1, grain: .04, paper: .12, vignette: 0, title: 'sets' });
+const lab = (L, x, y, t) => el('text', { x, y, 'text-anchor': 'middle', 'font-family': 'Yatra One, Georgia', 'font-size': 26, fill: C.redDk, text: t }, L);
+F.shot({ from: 0, to: 1, camKeys: [[0, W / 2, H / 2, 1]], build(sh) {
+  const L = sh.layer(1);
+  S.panels(L, { y0: 0, y1: 900, panels: [{ x0: 0, x1: 600, bg: C.sky }, { x0: 600, x1: 1200, bg: '#f2a24a' }, { x0: 1200, x1: 1800, bg: C.indigo }, { x0: 1800, x1: 2400, bg: C.ochre }] });
+  S.sun(L, 120, 120, 50); S.cloud(L, 380, 110, 1); S.moon(L, 1700, 120, 34); for (let i = 0; i < 8; i++) S.star(L, 1260 + i * 60, 80 + (i % 3) * 40, 8, i);
+  S.palace(L, { x: 300, floor: 820, w: 520, h: 380 });
+  S.house(L, { x: 900, floor: 820, w: 440, h: 360, doorW: 110, doorH: 200, windows: [760, 1040], flags: true });
+  S.lanka(L, { x0: 1230, x1: 1780, floor: 820, h: 300 });
+  S.pavilion(L, { x0: 1880, x1: 2320, floor: 820, h: 520, n: 4 }); S.throne(L, { x: 2080, floor: 820, s: .8 });
+  [['palace', 300], ['house', 900], ['lanka', 1500], ['pavilion + throne', 2100]].forEach(([t, x]) => lab(L, x, 880, t));
+  S.ground(L, { x0: 0, x1: 2400, y: 1300, color: C.green, flowers: 40, fx0: 20, fx1: 2380, h: 500 });
+  ['mango', 'peepal', 'kadamb', 'ashoka', 'banana', 'palm'].forEach((k, i) => { S.tree(L, { x: 110 + i * 190, floor: 1300, kind: k, s: .7, birds: k === 'mango' ? 2 : 0 }); lab(L, 110 + i * 190, 1340, k); });
+  S.hut(L, { x: 1300, floor: 1300, s: .8 }); lab(L, 1300, 1340, 'hut');
+  S.mountain(L, { x: 1600, floor: 1300, w: 300, h: 300 }); lab(L, 1600, 1340, 'mountain');
+  S.yajna(L, { x: 1840, y: 1300 }); lab(L, 1840, 1340, 'yajna');
+  S.fire(L, { x: 2060, y: 1300, w: 150, h: 160 }); lab(L, 2060, 1340, 'fire');
+  S.tulsi(L, 2260, 1300, .7); S.bush(L, 2340, 1300, .7);
+  S.water(L, { x0: 0, x1: 1200, y: 1420, h: 360, fish: 6, lotus: 4, fx0: 40, fx1: 1160 });
+  S.boat(L, { x: 400, y: 1460 });
+  S.water(L, { x0: 1200, x1: 2400, y: 1420, h: 360, kind: 'sea', fish: 4, fx0: 1240, fx1: 2360 });
+  S.bridge(L, { x0: 1300, x1: 2300, y: 1470, n: 9 });
+  FX.petals(L, { x0: 0, x1: 2400, y0: 0, y1: 1800, n: 60, t0: -1 });
+  FX.aura(L, { x: 600, y: 600, r: 90 });
+  lab(L, 400, 1560, 'river + boat'); lab(L, 1800, 1560, 'sea + Ram Setu');
+} });
+F.ready();
+</script></body></html>

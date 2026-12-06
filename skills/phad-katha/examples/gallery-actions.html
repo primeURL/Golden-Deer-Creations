@@ -1,0 +1,42 @@
+<!doctype html><html><meta charset="utf-8"><title>phad-katha: props, animals, poses</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="../lib/core.js"></script><script src="../lib/puppets.js"></script><script src="../lib/sets.js"></script>
+<script src="../lib/phad-base.js"></script><script src="../lib/phad-figure.js"></script><script src="../lib/phad-cast.js"></script>
+<script src="../lib/phad-props.js"></script><script src="../lib/phad-beasts.js"></script><script src="../lib/phad-sets.js"></script>
+<body><script>
+/* props, animals, every pose and every lower-body mode on one sheet */
+const W = 2400, H = 1900, { C, cast, props, POSES, beasts, S } = PH, el = PK.el;
+const F = PK.Film({ width: W, height: H, fps: 24, seconds: 1, grain: .04, paper: .12, vignette: 0, title: 'actions' });
+const lab = (L, x, y, t, s = 22) => el('text', { x, y, 'text-anchor': 'middle', 'font-family': 'Yatra One, Georgia', 'font-size': s, fill: C.redDk, text: t }, L);
+F.shot({ from: 0, to: 1, camKeys: [[0, W / 2, H / 2, 1]], build(sh) {
+  const L = sh.layer(1);
+  el('rect', { x: 0, y: 0, width: W, height: H, fill: C.ochre }, L);
+  // row 1: props
+  const pn = Object.keys(props); pn.forEach((n, i) => { const x = 70 + i * 112, y = 330; const p = props[n](); const gg = el('g', { transform: `translate(${x},${y}) scale(${n === 'mountain' ? .35 : n === 'umbrella' || n === 'flag' ? .6 : n === 'pinaka' ? .5 : .8})` }, L); gg.appendChild(p); if (n === 'pinaka') p.snap(.5); lab(L, x, 380, n, 18); });
+  // row 2: animals
+  const B = beasts;
+  const d = B.deer(L, { scale: 1 }).set({ x: 160, floor: 720 }); d.run(.3);
+  const d2 = B.deer(L, { scale: .8 }).set({ x: 400, floor: 720 }); d2.leap(.5);
+  const h = B.horse(L, { scale: .9 }).set({ x: 680, floor: 720 }); h.run(.2);
+  const e = B.elephant(L, { scale: .85, howdah: true }).set({ x: 1060, floor: 720 }); e.walk(.25);
+  const j = B.bird(L, { kind: 'jatayu', scale: .9 }).set({ x: 1480, floor: 640 }); j.spread(1);
+  const gd = B.bird(L, { kind: 'garuda', scale: .8 }).set({ x: 1880, floor: 640 }); gd.flap(.25);
+  const cr = B.bird(L, { kind: 'crow', scale: .4 }).set({ x: 2200, floor: 700 });
+  [['deer run', 160], ['deer leap', 400], ['horse run', 680], ['elephant + howdah', 1060], ['jatayu spread', 1480], ['garuda flap', 1880], ['crow', 2200]].forEach(([t, x]) => lab(L, x, 760, t));
+  // row 3: poses (Ram)
+  const pz = Object.keys(POSES); pz.forEach((n, i) => { const x = 90 + i * 146, f = cast.ram(L, { scale: .5, idle: 0, quiver: false }).set({ x, floor: 1240 }); f.pose(Object.assign({}, POSES.stand, POSES[n])); lab(L, x, 1275, n, 20); });
+  // row 4: lower-body modes, bow rig, speaking, expressions
+  const th = S.throne(L, { x: 130, floor: 1800, s: .62 }); cast.dashrath(L, { scale: .62, lower: 'seat', idle: 0 }).set({ x: 140, floor: 1800 });
+  cast.sage(L, { scale: .62, lower: 'sit', idle: 0 }).set({ x: 380, floor: 1800 }).pose(POSES.lap);
+  cast.sita(L, { scale: .62, lower: 'kneel', idle: 0 }).set({ x: 580, floor: 1800 }).pose(POSES.namaste);
+  cast.sita(L, { scale: .62, lower: 'sit', idle: 0 }).set({ x: 800, floor: 1800 }).pose(POSES.lap);
+  cast.kaikeyi(L, { scale: .62, lower: 'seat', idle: 0 }).set({ x: 1010, floor: 1800 });
+  cast.hanuman(L, { scale: .62, lower: 'kneel', idle: 0 }).set({ x: 1220, floor: 1800 }).pose(POSES.namaste);
+  const ar = cast.ram(L, { scale: .62, idle: 0 }).set({ x: 1440, floor: 1800 }); ar.pose(POSES.draw_bow); const r = PH.bowRig(ar); r.draw = .9; r.arrow = true;
+  cast.ravan(L, { scale: .56, idle: 0 }).set({ x: 1760, floor: 1800 }).pose(POSES.angry);
+  cast.hanuman(L, { scale: .5, idle: 0 }).set({ x: 2080, floor: 1680 }).pose(POSES.fly);
+  cast.lakshman(L, { scale: .62, idle: 0, facing: -1 }).set({ x: 2300, floor: 1800 }).pose(Object.assign({}, POSES.grieve));
+  [['seat on throne', 140], ['sit (sage)', 380], ['kneel namaste', 580], ['sit (woman)', 800], ['seat (woman)', 1010], ['kneel (hanuman)', 1220], ['bowRig draw .9', 1440], ['angry (ravan)', 1760], ['fly', 2080], ['grieve, facing -1', 2300]].forEach(([t, x]) => lab(L, x, 1840, t));
+} });
+F.ready();
+</script></body></html>

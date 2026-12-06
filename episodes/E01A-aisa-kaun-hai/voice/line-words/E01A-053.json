@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,430"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 430
+			},
+			"text": " सुग्रीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,430",
+				"to": "00:00:00,570"
+			},
+			"offsets": {
+				"from": 430,
+				"to": 570
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,570",
+				"to": "00:00:01,170"
+			},
+			"offsets": {
+				"from": 570,
+				"to": 1170
+			},
+			"text": " दुन्दुबी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,170",
+				"to": "00:00:01,410"
+			},
+			"offsets": {
+				"from": 1170,
+				"to": 1410
+			},
+			"text": " दैते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,410",
+				"to": "00:00:01,820"
+			},
+			"offsets": {
+				"from": 1410,
+				"to": 1820
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,820",
+				"to": "00:00:02,120"
+			},
+			"offsets": {
+				"from": 1820,
+				"to": 2120
+			},
+			"text": " पहाड"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,120",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 2120,
+				"to": 2420
+			},
+			"text": " जैसा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,420",
+				"to": "00:00:02,920"
+			},
+			"offsets": {
+				"from": 2420,
+				"to": 2920
+			},
+			"text": " विशाल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:03,070"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 3070
+			},
+			"text": " सरीर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,070",
+				"to": "00:00:04,300"
+			},
+			"offsets": {
+				"from": 3070,
+				"to": 4300
+			},
+			"text": " दिखाया।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,300",
+				"to": "00:00:04,650"
+			},
+			"offsets": {
+				"from": 4300,
+				"to": 4650
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,650",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 4650,
+				"to": 5560
+			},
+			"text": " मुस्कुराय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:05,910"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 5910
+			},
+			"text": " पैर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,910",
+				"to": "00:00:06,120"
+			},
+			"offsets": {
+				"from": 5910,
+				"to": 6120
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:07,030"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 7030
+			},
+			"text": " अंगूठे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,030",
+				"to": "00:00:07,250"
+			},
+			"offsets": {
+				"from": 7030,
+				"to": 7250
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,250",
+				"to": "00:00:07,520"
+			},
+			"offsets": {
+				"from": 7250,
+				"to": 7520
+			},
+			"text": " उसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,520",
+				"to": "00:00:07,800"
+			},
+			"offsets": {
+				"from": 7520,
+				"to": 7800
+			},
+			"text": " दस"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,800",
+				"to": "00:00:08,360"
+			},
+			"offsets": {
+				"from": 7800,
+				"to": 8360
+			},
+			"text": " योजन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,360",
+				"to": "00:00:08,850"
+			},
+			"offsets": {
+				"from": 8360,
+				"to": 8850
+			},
+			"text": " दूर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,850",
+				"to": "00:00:09,200"
+			},
+			"offsets": {
+				"from": 8850,
+				"to": 9200
+			},
+			"text": " फेक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,200",
+				"to": "00:00:09,880"
+			},
+			"offsets": {
+				"from": 9200,
+				"to": 9880
+			},
+			"text": " दिया।"
+		}
+	]
+}

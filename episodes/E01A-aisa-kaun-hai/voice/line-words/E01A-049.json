@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,100"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 100
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,100",
+				"to": "00:00:00,420"
+			},
+			"offsets": {
+				"from": 100,
+				"to": 420
+			},
+			"text": " पंपा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,420",
+				"to": "00:00:00,780"
+			},
+			"offsets": {
+				"from": 420,
+				"to": 780
+			},
+			"text": " सरोवर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,780",
+				"to": "00:00:00,890"
+			},
+			"offsets": {
+				"from": 780,
+				"to": 890
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,890",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 890,
+				"to": 1180
+			},
+			"text": " किनारे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:01,590"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 1590
+			},
+			"text": " हनुमान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,590",
+				"to": "00:00:02,260"
+			},
+			"offsets": {
+				"from": 1590,
+				"to": 2260
+			},
+			"text": " मिले,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,260",
+				"to": "00:00:02,830"
+			},
+			"offsets": {
+				"from": 2260,
+				"to": 2830
+			},
+			"text": " उनके"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,830",
+				"to": "00:00:03,200"
+			},
+			"offsets": {
+				"from": 2830,
+				"to": 3200
+			},
+			"text": " कहने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,200",
+				"to": "00:00:03,580"
+			},
+			"offsets": {
+				"from": 3200,
+				"to": 3580
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,580",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 3580,
+				"to": 4060
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,060",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 4060,
+				"to": 5260
+			},
+			"text": " सुग्रीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:05,450"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 5450
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,450",
+				"to": "00:00:06,080"
+			},
+			"offsets": {
+				"from": 5450,
+				"to": 6080
+			},
+			"text": " मिले।"
+		}
+	]
+}

@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 80
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,080",
+				"to": "00:00:00,280"
+			},
+			"offsets": {
+				"from": 80,
+				"to": 280
+			},
+			"text": " पुल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,280",
+				"to": "00:00:00,440"
+			},
+			"offsets": {
+				"from": 280,
+				"to": 440
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,440",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 440,
+				"to": 600
+			},
+			"text": " लंका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:01,270"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 1270
+			},
+			"text": " पहुँचे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,270",
+				"to": "00:00:01,730"
+			},
+			"offsets": {
+				"from": 1270,
+				"to": 1730
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,730",
+				"to": "00:00:02,240"
+			},
+			"offsets": {
+				"from": 1730,
+				"to": 2240
+			},
+			"text": " रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,240",
+				"to": "00:00:02,400"
+			},
+			"offsets": {
+				"from": 2240,
+				"to": 2400
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,400",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 2400,
+				"to": 2800
+			},
+			"text": " मारा."
+		}
+	]
+}

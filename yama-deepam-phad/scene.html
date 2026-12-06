@@ -1,0 +1,135 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>Yama Deepam - Phad look</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script><script src="lib/phad.js"></script>
+<body><script>
+/* The yama-deepam demo (same 3 shots, timing, captions and sound) redrawn in the Phad-scroll look, for comparison.
+   1 the house on Dhanteras night   2 the woman lights the lamp facing south   3 Yama comes, sees it, bows, goes back */
+const { Film, M, FX } = PK;
+const { C, S, woman, man, props, hold, diya, flame, frame } = PH;
+const F = Film({ width: 720, height: 1280, fps: 24, seconds: 16, title: 'Yama Deepam (Phad)', grain: .07, paper: .16, vignette: .5 });
+// a part-local point -> layer coords (call in a ticker made after the figure)
+function toLayer(node, pt, L) { const svg = node.ownerSVGElement; let p = svg.createSVGPoint(); p.x = pt[0]; p.y = pt[1]; return p.matrixTransform(node.getCTM()).matrixTransform(L.getCTM().inverse()); }
+
+// ---------------------------------------------------------------- shot 1: the house at night
+F.shot({ from: 0, to: 4.6,
+  camKeys: [[0, 360, 620, 1.0], [4.6, 345, 690, 1.1, 'inOut']],
+  build(sh) {
+    const sky = sh.layer(.6), back = sh.layer(.85), act = sh.layer(1);
+    S.sky(sky, { y1: 1100, n: 22, ys: 70, ye: 330, moon: { x: 585, y: 150, r: 30 } });
+    S.ground(back, { y: 860, n: 18 });
+    sh.house = S.house(back, { x: 360, floor: 860, w: 500, h: 420, doorX: 360, doorW: 130, doorH: 240, windows: [220, 500] });
+    S.step(back, 360, 880, 220, 22);
+    sh.south = diya(act, { x: 168, y: 892, s: 1.1, lit: false, r: 140 });
+    S.rangoli(act, 380, 960, 150);
+    S.tulsi(act, 600, 900, .8);
+    FX.motes(act, { x0: 120, x1: 600, y0: 480, y1: 900, n: 18 });
+    frame(sh);
+  },
+});
+
+// ---------------------------------------------------------------- shot 2: lighting the lamp that faces south
+F.shot({ from: 4.6, to: 9.6, transition: 'fade', tdur: .45,
+  camKeys: [[0, 300, 760, 1.25], [5, 290, 780, 1.36, 'inOut']],
+  build(sh) {
+    const back = sh.layer(.86), act = sh.layer(1), fg = sh.layer(1.1);
+    S.wall(back, { y1: 1000, band: 440, sprigs: 26, sx0: 40, sx1: 520, sy0: 230, sy1: 900 });
+    sh.door = S.door(back, { x: 610, floor: 960, w: 190, h: 380 });
+    S.niche(back, 470, 720, 1.1);
+    S.ground(back, { y: 960, n: 10 });
+    S.rangoli(act, 360, 1040, 170);
+    sh.L = act;
+    sh.south = diya(act, { x: 370, y: 985, s: 1.25, lit: false, dir: -1, r: 150, op: .9 });
+    sh.w = woman(act, { scale: 1.3, seed: 11 }).set({ x: 180, floor: 995 });
+    sh.taper = hold(sh.w.armF, props.taper(100));
+    sh.tf = flame(act, 0, 0, .55, 3);
+    sh.tf.follow = () => toLayer(sh.w.armF.end, [0, 102], act);
+    sh.tglow = FX.glow(act, { x: 0, y: 0, r: 70, op: .6, flicker: 3 });
+    sh.tick(() => { sh.tglow.el.setAttribute('cx', sh.tf.x); sh.tglow.el.setAttribute('cy', sh.tf.y - 18); });
+    sh.bloom = FX.glow(fg, { x: 320, y: 930, r: 330, kind: 'soft', op: 0, flicker: 5 });
+    FX.motes(act, { x0: 150, x1: 520, y0: 600, y1: 980, n: 16, seed: 9 });
+    frame(sh);
+  },
+  update(sh, t) {
+    const W = sh.w, L = sh.L;
+    const reach = M.seg(t, .8, 2.4) * (1 - M.seg(t, 2.95, 3.8));
+    const pray = M.seg(t, 3.7, 4.5);
+    W.torso.rot(M.mix(4, 22, reach) - 3 * pray + 1.2 * Math.sin(t * 1.3));
+    W.eyeOpen = M.mix(1, .25, pray);
+    W.head.look(.6, M.mix(.2, .9, M.seg(t, .7, 1.6)));
+    const rest = [W.x + 120 * W.k + 4 * Math.sin(t * 1.1), W.floor - 105 * W.k + 3 * Math.sin(t * 1.4)];
+    const wick = sh.south.wick;
+    const settle = t > 2.4 ? 3 * Math.sin((t - 2.4) * 13) * Math.exp(-(t - 2.4) * 5) : 0;
+    if (pray < .5) {
+      W.armF.reach([M.mix(rest[0], wick[0] - 2, reach), M.mix(rest[1], wick[1] - 6, reach) + settle], { layer: L, ext: 102, bend: -1 });
+      W.armB.pose(14, 46);
+    } else {
+      const k = M.seg(pray, .5, 1);
+      W.armF.pose(M.mix(30, 22, k), M.mix(60, 118, k));
+      W.armB.pose(M.mix(14, 16, k), M.mix(46, 122, k));
+    }
+    sh.tf.level = 1 - M.seg(t, 3.4, 3.7);
+    sh.tglow.level = sh.tf.level;
+    sh.taper.setAttribute('opacity', 1 - M.seg(t, 3.6, 3.9));
+    const lit = M.seg(t, 2.55, 2.85, 'out');
+    sh.south.light(lit);
+    sh.bloom.base = .8 * lit;
+  },
+});
+
+// ---------------------------------------------------------------- shot 3: Yama comes, sees the lamp, bows, turns back
+F.shot({ from: 9.6, to: 16, transition: 'fade', tdur: .5,
+  camKeys: [[0, 380, 660, 1.0], [3.2, 360, 680, 1.06], [6.4, 360, 660, 1.0, 'inOut']],
+  build(sh) {
+    const back = sh.layer(.88), act = sh.layer(1), fg = sh.layer(1.1);
+    S.wall(back, { y1: 1000, band: 260, sprigs: 18, sx0: 380, sx1: 700, sy0: 340, sy1: 860 });
+    sh.door = S.door(back, { x: 250, floor: 900, w: 210, h: 420 });
+    S.niche(back, 650, 560, 1.1);
+    S.ground(back, { y: 900, n: 14 });
+    sh.south = diya(act, { x: 110, y: 918, s: 1.4, lit: true, r: 170, op: 1 });
+    S.tulsi(act, 640, 935, .75);
+    sh.y = man(act, { scale: 1.0, facing: -1, seed: 3, skin: C.yama, dhoti: C.red, stole: C.yellow, moustache: true, longHair: true, sclera: '#f6d9b8' }).set({ x: 900, floor: 950 });
+    hold(sh.y.armF, props.noose());
+    hold(sh.y.armB, props.mace(), { upright: true, parentRot: () => sh.y.torso.r });
+    FX.motes(act, { x0: 60, x1: 640, y0: 500, y1: 920, n: 18, seed: 2 });
+    sh.cold = FX.tint(fg, '#4a8fa0', 'soft-light', 0);
+    frame(sh);
+  },
+  update(sh, t) {
+    const Y = sh.y;
+    const xin = M.keys(t, [[0, 900], [2.7, 470, 'out']]);
+    const xout = M.keys(t, [[4.7, 470], [6.4, 840, 'in']]);
+    const walking = t < 2.7 || t > 4.7;
+    const phase = t < 4.7 ? (900 - xin) / 150 : (xout - 470) / 150 + 3;
+    const turn = M.seg(t, 4.2, 4.75);
+    const bow = M.env(t, 3.0, 3.6, 3.9, 4.3);
+    if (walking) Y.walk(phase, 20); else Y.stand();
+    Y.set({ x: t < 4.7 ? xin : xout, facing: M.mix(-1, 1, turn) });
+    const sw = walking ? Math.sin(phase * Math.PI * 2) : 0;
+    Y.torso.rot(3 + 16 * bow);
+    Y.armF.pose(M.mix(32, 18, bow) - 8 * sw, M.mix(54, 34, bow));
+    Y.armB.pose(10 + 8 * sw, 70);
+    const nod = M.mix(0, 8, M.seg(t, 2.5, 3.0)) + 12 * bow - 8 * turn;
+    Y.head.setAttribute('transform', `translate(6,-146) rotate(${nod.toFixed(2)}) scale(1.9)`);
+    Y.head.look(.8, .6);
+    Y.eyeOpen = 1 - .5 * bow;
+    // the flame shivers as he comes near, then stands tall
+    sh.south.light(1 - .25 * M.env(t, 1.2, 2.2, 2.6, 3.4) * (.5 + .5 * Math.sin(t * 23)));
+    sh.cold.setAttribute('opacity', .22 * M.env(t, .2, 1.6, 4.4, 5.8));
+  },
+});
+
+F.captions([
+  [0.35, 2.3, 'Dhanteras ki raat,', { y: .9, size: 36 }],
+  [2.4, 4.55, 'ghar ke bahar ek *diya*', { y: .9, size: 36 }],
+  [5.1, 9.3, 'dakshin ki taraf *jalta* hai.', { y: .9, size: 36 }],
+  [10.0, 12.6, 'Kehte hain, uski lau dekh kar', { y: .9, size: 34 }],
+  [12.8, 15.5, '*Yamraj* laut jaate hain.', { y: .9, size: 38 }],
+]);
+F.fade([[0, 1], [.5, 0], [15.4, 0], [16, 1]]);
+F.warm([[0, 0], [7.1, 0], [7.6, .16], [9.6, .12], [16, .1]]);
+F.cue(0, 'drone', 1, { dur: 16 }); F.cue(0, 'night', .8, { dur: 16 });
+F.cue(.2, 'swell', .6); F.cue(7.15, 'bell', 1); F.cue(7.2, 'shimmer', .7);
+F.cue(9.7, 'boom', .8); [10.3, 10.9, 11.5, 12.1].forEach(t => F.cue(t, 'step', .55));
+F.cue(13.0, 'bell', .6); F.cue(14.1, 'drum', .7); F.cue(15.2, 'swell', .5);
+F.ready();
+</script></body></html>

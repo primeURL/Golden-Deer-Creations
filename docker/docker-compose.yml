@@ -1,0 +1,10 @@
+services:
+  gdc:
+    build: .
+    image: golden-deer-render
+    volumes:
+      - ..:/work            # the whole repo, so renders land in your folder
+    working_dir: /work/shorts
+    shm_size: "2gb"         # Chromium needs it
+    stdin_open: true
+    tty: true

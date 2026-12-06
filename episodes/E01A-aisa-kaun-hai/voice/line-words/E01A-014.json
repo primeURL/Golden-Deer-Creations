@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 90
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,090",
+				"to": "00:00:00,170"
+			},
+			"offsets": {
+				"from": 90,
+				"to": 170
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,170",
+				"to": "00:00:00,720"
+			},
+			"offsets": {
+				"from": 170,
+				"to": 720
+			},
+			"text": " श्वाकू"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,720",
+				"to": "00:00:00,770"
+			},
+			"offsets": {
+				"from": 720,
+				"to": 770
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,770",
+				"to": "00:00:01,060"
+			},
+			"offsets": {
+				"from": 770,
+				"to": 1060
+			},
+			"text": " वंश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,060",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 1060,
+				"to": 1180
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:01,470"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 1470
+			},
+			"text": " जन्मे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,470",
+				"to": "00:00:02,080"
+			},
+			"offsets": {
+				"from": 1470,
+				"to": 2080
+			},
+			"text": " है,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,080",
+				"to": "00:00:02,520"
+			},
+			"offsets": {
+				"from": 2080,
+				"to": 2520
+			},
+			"text": " लोग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,520",
+				"to": "00:00:03,010"
+			},
+			"offsets": {
+				"from": 2520,
+				"to": 3010
+			},
+			"text": " उन्हें"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,010",
+				"to": "00:00:03,290"
+			},
+			"offsets": {
+				"from": 3010,
+				"to": 3290
+			},
+			"text": " कहते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,290",
+				"to": "00:00:03,800"
+			},
+			"offsets": {
+				"from": 3290,
+				"to": 3800
+			},
+			"text": " हैं,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,800",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 3800,
+				"to": 5040
+			},
+			"text": " राम."
+		}
+	]
+}

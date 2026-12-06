@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 80
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,080",
+				"to": "00:00:00,160"
+			},
+			"offsets": {
+				"from": 80,
+				"to": 160
+			},
+			"text": " वह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,160",
+				"to": "00:00:00,440"
+			},
+			"offsets": {
+				"from": 160,
+				"to": 440
+			},
+			"text": " पैरों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,440",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 440,
+				"to": 600
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:00,800"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 800
+			},
+			"text": " गिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,800",
+				"to": "00:00:01,260"
+			},
+			"offsets": {
+				"from": 800,
+				"to": 1260
+			},
+			"text": " पड़ी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,260",
+				"to": "00:00:02,060"
+			},
+			"offsets": {
+				"from": 1260,
+				"to": 2060
+			},
+			"text": " रिशी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,060",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 2060,
+				"to": 2680
+			},
+			"text": " बोले"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:03,050"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 3050
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,050",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 3050,
+				"to": 3600
+			},
+			"text": " सबसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:04,340"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 4340
+			},
+			"text": " छोटा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,340",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 4340,
+				"to": 5160
+			},
+			"text": " बेटा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:06,050"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 6050
+			},
+			"text": " धर्मात्मा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,050",
+				"to": "00:00:06,640"
+			},
+			"offsets": {
+				"from": 6050,
+				"to": 6640
+			},
+			"text": " होगा"
+		}
+	]
+}

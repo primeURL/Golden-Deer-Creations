@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,470"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 470
+			},
+			"text": " रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,470",
+				"to": "00:00:00,620"
+			},
+			"offsets": {
+				"from": 470,
+				"to": 620
+			},
+			"text": " सेना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,620",
+				"to": "00:00:00,830"
+			},
+			"offsets": {
+				"from": 620,
+				"to": 830
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,830",
+				"to": "00:00:01,350"
+			},
+			"offsets": {
+				"from": 830,
+				"to": 1350
+			},
+			"text": " भाईयों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,350",
+				"to": "00:00:01,450"
+			},
+			"offsets": {
+				"from": 1350,
+				"to": 1450
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,450",
+				"to": "00:00:01,920"
+			},
+			"offsets": {
+				"from": 1450,
+				"to": 1920
+			},
+			"text": " साथ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,920",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 1920,
+				"to": 2300
+			},
+			"text": " खाली"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,300",
+				"to": "00:00:02,650"
+			},
+			"offsets": {
+				"from": 2300,
+				"to": 2650
+			},
+			"text": " लंका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,650",
+				"to": "00:00:02,840"
+			},
+			"offsets": {
+				"from": 2650,
+				"to": 2840
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,840",
+				"to": "00:00:03,780"
+			},
+			"offsets": {
+				"from": 2840,
+				"to": 3780
+			},
+			"text": " गुसा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,780",
+				"to": "00:00:04,600"
+			},
+			"offsets": {
+				"from": 3780,
+				"to": 4600
+			},
+			"text": " राक्षसों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,600",
+				"to": "00:00:04,920"
+			},
+			"offsets": {
+				"from": 4600,
+				"to": 4920
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,920",
+				"to": "00:00:05,410"
+			},
+			"offsets": {
+				"from": 4920,
+				"to": 5410
+			},
+			"text": " उसका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,410",
+				"to": "00:00:05,990"
+			},
+			"offsets": {
+				"from": 5410,
+				"to": 5990
+			},
+			"text": " राज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,990",
+				"to": "00:00:06,480"
+			},
+			"offsets": {
+				"from": 5990,
+				"to": 6480
+			},
+			"text": " तिलक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,480",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 6480,
+				"to": 6960
+			},
+			"text": " किया."
+		}
+	]
+}

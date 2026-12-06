@@ -1,0 +1,94 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>Swarna Mrig</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script>
+<script src="lib/phad-base.js"></script><script src="lib/phad-figure.js"></script><script src="lib/phad-cast.js"></script>
+<script src="lib/phad-props.js"></script><script src="lib/phad-beasts.js"></script><script src="lib/phad-sets.js"></script>
+<body><script>
+/* Swarna Mrig (14 s Short): the golden deer at Panchvati, Ram's arrow, the deer turns into Mareech.
+   Written from the skill docs only, as a test of phad-katha. */
+const { M } = PK;
+const { C, S, FX, cast, props, POSES, frame, beasts, bowRig, arrowFly } = PH;
+const F = PH.Film({ format: 'short', seconds: 14, title: 'Swarna Mrig' });
+
+// ---------------------------------------------------------------- shot 1: Panchvati, the deer appears
+F.shot({ from: 0, to: 5.4,
+  camKeys: [[0, 360, 620, .96], [5.4, 380, 640, 1.06, 'inOut']],
+  build(sh) {
+    const back = sh.layer(.86), act = sh.layer(1), fg = sh.layer(1.1);
+    S.sky(back, { mode: 'ochre' });
+    S.ground(back, { y: 880, color: C.green, flowers: 18 });
+    S.forest(back, { x0: -60, x1: 420, floor: 890, n: 4, s: .7, seed: 5 });
+    S.hut(back, { x: 560, floor: 900, s: .95 });
+    S.tulsi(back, 690, 910, .6);
+    sh.sita = cast.sita_exile(act, { scale: .86, facing: -1, seed: 4 }).set({ x: 470, floor: 960 });
+    sh.ram = cast.ram_exile(act, { scale: .96, facing: -1, seed: 2 }).set({ x: 620, floor: 960 });
+    sh.deer = beasts.deer(act, { scale: .95 }).set({ x: -120, floor: 950 });
+    FX.motes(act, { x0: 60, x1: 660, y0: 400, y1: 900, n: 18 });
+    frame(sh, { tag: 'RAMAYANA · ARANYA KAND' });
+  },
+  update(sh, t) {
+    const D = sh.deer, x = M.keys(t, [[.3, -120], [2.4, 210, 'out']]);
+    D.set({ x });
+    if (t < 2.4) D.run((x + 120) / 160); else { D.stand(); D.look(-8 * M.seg(t, 2.6, 3.0)); }
+    sh.sita.pose(M.lerp(POSES.stand, POSES.point, M.seg(t, 2.6, 3.3)));
+    sh.sita.pose({ expr: t > 2.6 ? 'joy' : 'calm', look: [.6, .3] });
+    sh.sita.speak(t > 3.4 && t < 4.8);
+    sh.ram.pose(M.lerp(POSES.stand, POSES.hold_bow, M.seg(t, 3.6, 4.4)));
+  },
+});
+
+// ---------------------------------------------------------------- shot 2: the chase, the arrow, Mareech
+F.shot({ from: 5.4, to: 14, transition: 'fade', tdur: .45,
+  camKeys: [[0, 360, 640, 1.0], [2.6, 380, 640, 1.04], [3.4, 400, 640, 1.08, 'inOut'], [8.6, 420, 650, 1.12]],
+  build(sh) {
+    const back = sh.layer(.86), act = sh.layer(1), fg = sh.layer(1.1);
+    S.sky(back, { mode: 'dusk', sun: { x: 560, y: 220, r: 40 } });
+    S.ground(back, { y: 860, color: C.greenDk, flowers: 16 });
+    S.forest(back, { x0: 260, x1: 900, floor: 870, n: 4, s: .62, seed: 9 });
+    S.bush(back, 90, 900, .9, 3);
+    sh.deer = beasts.deer(act, { scale: .8 }).set({ x: 320, floor: 930 });
+    sh.mareech = cast.mareech(act, { scale: .82, facing: -1, seed: 6 }).set({ x: 560, floor: 940 });
+    sh.mareech.root.style.opacity = 0;
+    sh.ram = cast.ram_exile(act, { scale: .98, seed: 2, quiver: true }).set({ x: 140, floor: 980 });
+    sh.bow = bowRig(sh.ram, { len: 110 });
+    sh.flash = FX.glow(fg, { x: 560, y: 820, r: 260, kind: 'soft', op: 0, flicker: false });
+    sh.aura = FX.aura(act, { x: 560, y: 720, r: 90, level: 0 });
+    arrowFly(act, { from: [262, 744], to: [548, 830], t0: 3.15, t1: 3.55, arc: 30, glow: true });
+    frame(sh, { tag: 'RAMAYANA · ARANYA KAND' });
+  },
+  update(sh, t) {
+    const D = sh.deer, R = sh.ram, B = sh.bow;
+    const x = M.keys(t, [[0, 320], [3.4, 560, 'lin']]);
+    if (t < 3.5) { D.set({ x }); D.run(t * 1.7); }
+    // Ram draws (1.0 .. 2.8), holds, looses at 3.1
+    const aim = M.seg(t, .6, 1.4), draw = M.seg(t, 1.2, 2.8) * (t < 3.1 ? 1 : 0);
+    R.pose(M.lerp(POSES.hold_bow, POSES.draw_bow, aim));
+    R.pose({ expr: 'calm', eye: M.mix(1, .7, draw), look: [.9, .2] });
+    B.draw = draw; B.arrow = t > 1.0 && t < 3.1;
+    // hit: the deer leaps, falls away in a flash; Mareech is there instead
+    const hit = M.seg(t, 3.55, 4.1), reveal = M.seg(t, 3.9, 4.6);
+    if (t >= 3.5) { D.set({ x: 560 }); D.leap(M.seg(t, 3.5, 4.2) * .5); }
+    D.root.style.opacity = 1 - reveal;
+    sh.flash.el.setAttribute('opacity', (.95 * M.env(t, 3.5, 3.65, 3.9, 4.8)).toFixed(3));
+    sh.aura.level = .7 * M.env(t, 3.6, 3.9, 4.8, 5.8);
+    sh.mareech.root.style.opacity = reveal;
+    sh.mareech.pose(M.lerp(POSES.stand, POSES.grieve, M.seg(t, 4.6, 5.4)));
+    sh.mareech.speak(t > 5.4 && t < 7.4);
+    sh.mareech.pose({ expr: 'sad' });
+  },
+});
+
+F.captions([
+  [0.6, 2.6, 'Panchvati mein ek din...'],
+  [2.8, 5.2, 'Sita ne dekha ek *sone ka hiran*.'],
+  [5.8, 8.4, 'Ram ne *baan* chadhaya...'],
+  [8.8, 11.2, 'Baan laga, aur hiran ban gaya *Mareech*!'],
+  [11.4, 13.6, 'Ye Ravan ki *chaal* thi.'],
+]);
+F.fade([[0, 1], [.5, 0], [13.4, 0], [14, 1]]);
+F.cue(0, 'drone', 1, { dur: 14 }); F.cue(0, 'night', .5, { dur: 5 }); F.cue(.4, 'flute', .6, { dur: 3 });
+[.5, .8, 1.1, 1.4, 1.7, 2.0].forEach(t => F.cue(t, 'step', .35)); F.cue(2.7, 'shimmer', .6);
+F.cue(6.6, 'swell', .5); F.cue(8.45, 'silence', 1, { dur: .1 }); F.cue(8.5, 'hit', .9); F.cue(8.95, 'boom', .9); F.cue(9.0, 'shimmer', .7);
+F.cue(11.4, 'drum', .6); F.cue(12.4, 'drum', .7);
+F.ready();
+</script></body></html>

@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,250"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 250
+			},
+			"text": " ना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,250",
+				"to": "00:00:00,690"
+			},
+			"offsets": {
+				"from": 250,
+				"to": 690
+			},
+			"text": " आग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,690",
+				"to": "00:00:00,750"
+			},
+			"offsets": {
+				"from": 690,
+				"to": 750
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,750",
+				"to": "00:00:01,310"
+			},
+			"offsets": {
+				"from": 750,
+				"to": 1310
+			},
+			"text": " भए,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,310",
+				"to": "00:00:01,590"
+			},
+			"offsets": {
+				"from": 1310,
+				"to": 1590
+			},
+			"text": " ना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,590",
+				"to": "00:00:01,840"
+			},
+			"offsets": {
+				"from": 1590,
+				"to": 1840
+			},
+			"text": " जल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,840",
+				"to": "00:00:01,990"
+			},
+			"offsets": {
+				"from": 1840,
+				"to": 1990
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,990",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 1990,
+				"to": 2680
+			},
+			"text": " डूबने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:03,180"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 3180
+			},
+			"text": " का,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,180",
+				"to": "00:00:03,590"
+			},
+			"offsets": {
+				"from": 3180,
+				"to": 3590
+			},
+			"text": " ना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,590",
+				"to": "00:00:03,960"
+			},
+			"offsets": {
+				"from": 3590,
+				"to": 3960
+			},
+			"text": " वात"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,960",
+				"to": "00:00:04,360"
+			},
+			"offsets": {
+				"from": 3960,
+				"to": 4360
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,360",
+				"to": "00:00:05,070"
+			},
+			"offsets": {
+				"from": 4360,
+				"to": 5070
+			},
+			"text": " ज्वर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,070",
+				"to": "00:00:05,600"
+			},
+			"offsets": {
+				"from": 5070,
+				"to": 5600
+			},
+			"text": " का,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,600",
+				"to": "00:00:06,050"
+			},
+			"offsets": {
+				"from": 5600,
+				"to": 6050
+			},
+			"text": " ना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,050",
+				"to": "00:00:06,810"
+			},
+			"offsets": {
+				"from": 6050,
+				"to": 6810
+			},
+			"text": " भूक,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,810",
+				"to": "00:00:07,370"
+			},
+			"offsets": {
+				"from": 6810,
+				"to": 7370
+			},
+			"text": " ना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,370",
+				"to": "00:00:08,080"
+			},
+			"offsets": {
+				"from": 7370,
+				"to": 8080
+			},
+			"text": " चूरी"
+		}
+	]
+}

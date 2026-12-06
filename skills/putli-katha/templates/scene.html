@@ -1,0 +1,38 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>NEW PUTLI FILM</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script>
+<body><script>
+/* Starter: one shot. Copy the F.shot block per shot. Times are seconds; t inside update() is local to the shot.
+   Layers: sh.layer(depth): 0.5 sky, 0.85 back wall, 1 action, 1.15 foreground diyas (parallax when the camera moves). */
+const { Film, M, S, FX, presets, human, serpent, beast, props, POSES, walkPose } = PK;
+const F = Film({ width: 720, height: 1280, fps: 24, seconds: 8, title: 'NEW PUTLI FILM' });
+
+F.shot({ from: 0, to: 8,
+  camKeys: [[0, 360, 700, 1.0], [8, 360, 760, 1.12, 'inOut']],         // [t, centreX, centreY, zoom, rot?, ease?]
+  build(sh) {
+    const back = sh.layer(.86), act = sh.layer(1), fg = sh.layer(1.14);
+    S.wall(back, { y1: 1000 }); S.band(back, { y: 420 });
+    S.door(back, { x: 470, floor: 1000, w: 220, h: 460, inside: 'glow' });
+    S.niche(back, { x: 130, y: 780 });
+    S.floor(back, { y: 1000 });
+    S.rangoli(act, { x: 360, y: 1120, rx: 240, ry: 46 });
+    sh.hero = presets.bride({ scale: 1.5, seed: 1 }).addTo(act).set({ x: 260, floor: 1100 });
+    S.diyaRow(fg, { x0: -40, x1: 760, y: 1236, n: 9, s: 1.3 });
+    FX.motes(act, { x0: 100, x1: 620, y0: 600, y1: 1080 });
+  },
+  update(sh, t) {
+    const P = sh.hero;
+    const blessing = M.env(t, 2, 2.8, 6, 6.8);                      // rise 2-2.8 s, hold, fall 6-6.8 s
+    P.pose(M.lerp(POSES.stand, POSES.bless, blessing));
+    P.pose({ head: 4 * blessing, look: [.4, .1] });
+  },
+});
+
+F.captions([
+  [0.4, 3.6, 'Pehli line, ek *khaas* shabd', { y: .16 }],
+  [3.8, 7.6, 'doosri line.', { y: .16, mode: 'words' }],
+]);
+F.fade([[0, 1], [.5, 0], [7.4, 0], [8, 1]]);
+F.cue(0, 'drone', 1, { dur: 8 }); F.cue(0, 'night', .7, { dur: 8 }); F.cue(2, 'bell', .8);
+F.ready();
+</script></body></html>

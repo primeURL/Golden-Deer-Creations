@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,570"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 570
+			},
+			"text": " जिसने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,570",
+				"to": "00:00:00,730"
+			},
+			"offsets": {
+				"from": 570,
+				"to": 730
+			},
+			"text": " मन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,730",
+				"to": "00:00:00,910"
+			},
+			"offsets": {
+				"from": 730,
+				"to": 910
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,910",
+				"to": "00:00:01,380"
+			},
+			"offsets": {
+				"from": 910,
+				"to": 1380
+			},
+			"text": " जीता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,380",
+				"to": "00:00:01,790"
+			},
+			"offsets": {
+				"from": 1380,
+				"to": 1790
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,790",
+				"to": "00:00:02,430"
+			},
+			"offsets": {
+				"from": 1790,
+				"to": 2430
+			},
+			"text": " क्रोध"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,430",
+				"to": "00:00:02,600"
+			},
+			"offsets": {
+				"from": 2430,
+				"to": 2600
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,600",
+				"to": "00:00:03,150"
+			},
+			"offsets": {
+				"from": 2600,
+				"to": 3150
+			},
+			"text": " जीता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,150",
+				"to": "00:00:03,650"
+			},
+			"offsets": {
+				"from": 3150,
+				"to": 3650
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,650",
+				"to": "00:00:03,890"
+			},
+			"offsets": {
+				"from": 3650,
+				"to": 3890
+			},
+			"text": " किसी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,890",
+				"to": "00:00:04,220"
+			},
+			"offsets": {
+				"from": 3890,
+				"to": 4220
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,220",
+				"to": "00:00:04,790"
+			},
+			"offsets": {
+				"from": 4220,
+				"to": 4790
+			},
+			"text": " निंदा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,790",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 4790,
+				"to": 5040
+			},
+			"text": " न"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,040",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 5040,
+				"to": 5360
+			},
+			"text": " करता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,360",
+				"to": "00:00:05,680"
+			},
+			"offsets": {
+				"from": 5360,
+				"to": 5680
+			},
+			"text": " हो,"
+		}
+	]
+}

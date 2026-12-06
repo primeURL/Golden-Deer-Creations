@@ -1,0 +1,285 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,420"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 420
+			},
+			"text": " रामन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,420",
+				"to": "00:00:00,630"
+			},
+			"offsets": {
+				"from": 420,
+				"to": 630
+			},
+			"text": " मान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,630",
+				"to": "00:00:01,460"
+			},
+			"offsets": {
+				"from": 630,
+				"to": 1460
+			},
+			"text": " गया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,460",
+				"to": "00:00:01,680"
+			},
+			"offsets": {
+				"from": 1460,
+				"to": 1680
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,680",
+				"to": "00:00:02,160"
+			},
+			"offsets": {
+				"from": 1680,
+				"to": 2160
+			},
+			"text": " सेना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,160",
+				"to": "00:00:02,630"
+			},
+			"offsets": {
+				"from": 2160,
+				"to": 2630
+			},
+			"text": " लेकर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,630",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 2630,
+				"to": 2980
+			},
+			"text": " लंका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:03,050"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 3050
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,050",
+				"to": "00:00:03,310"
+			},
+			"offsets": {
+				"from": 3050,
+				"to": 3310
+			},
+			"text": " पास"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,310",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 3310,
+				"to": 4440
+			},
+			"text": " पहुँचा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 4680
+			},
+			"text": " उसने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:05,300"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 5300
+			},
+			"text": " कुबेर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,300",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 5300,
+				"to": 5360
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,360",
+				"to": "00:00:05,670"
+			},
+			"offsets": {
+				"from": 5360,
+				"to": 5670
+			},
+			"text": " पास"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,670",
+				"to": "00:00:06,150"
+			},
+			"offsets": {
+				"from": 5670,
+				"to": 6150
+			},
+			"text": " दूत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,150",
+				"to": "00:00:06,910"
+			},
+			"offsets": {
+				"from": 6150,
+				"to": 6910
+			},
+			"text": " भेजा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,910",
+				"to": "00:00:07,400"
+			},
+			"offsets": {
+				"from": 6910,
+				"to": 7400
+			},
+			"text": " लंका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,400",
+				"to": "00:00:08,360"
+			},
+			"offsets": {
+				"from": 7400,
+				"to": 8360
+			},
+			"text": " राक्षसों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,360",
+				"to": "00:00:08,520"
+			},
+			"offsets": {
+				"from": 8360,
+				"to": 8520
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,520",
+				"to": "00:00:08,840"
+			},
+			"offsets": {
+				"from": 8520,
+				"to": 8840
+			},
+			"text": " है,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,840",
+				"to": "00:00:09,570"
+			},
+			"offsets": {
+				"from": 8840,
+				"to": 9570
+			},
+			"text": " लोटा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,570",
+				"to": "00:00:10,400"
+			},
+			"offsets": {
+				"from": 9570,
+				"to": 10400
+			},
+			"text": " दीजिये,"
+		}
+	]
+}

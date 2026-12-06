@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,020",
+				"to": "00:00:00,710"
+			},
+			"offsets": {
+				"from": 20,
+				"to": 710
+			},
+			"text": " विभीशन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,710",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 710,
+				"to": 1160
+			},
+			"text": " पाँच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,160",
+				"to": "00:00:01,520"
+			},
+			"offsets": {
+				"from": 1160,
+				"to": 1520
+			},
+			"text": " हजार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,520",
+				"to": "00:00:01,620"
+			},
+			"offsets": {
+				"from": 1520,
+				"to": 1620
+			},
+			"text": " साल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,620",
+				"to": "00:00:01,830"
+			},
+			"offsets": {
+				"from": 1620,
+				"to": 1830
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,830",
+				"to": "00:00:02,090"
+			},
+			"offsets": {
+				"from": 1830,
+				"to": 2090
+			},
+			"text": " पैर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,090",
+				"to": "00:00:02,350"
+			},
+			"offsets": {
+				"from": 2090,
+				"to": 2350
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,350",
+				"to": "00:00:02,830"
+			},
+			"offsets": {
+				"from": 2350,
+				"to": 2830
+			},
+			"text": " खड़े"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,830",
+				"to": "00:00:03,560"
+			},
+			"offsets": {
+				"from": 2830,
+				"to": 3560
+			},
+			"text": " रहे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,560",
+				"to": "00:00:04,120"
+			},
+			"offsets": {
+				"from": 3560,
+				"to": 4120
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,120",
+				"to": "00:00:04,810"
+			},
+			"offsets": {
+				"from": 4120,
+				"to": 4810
+			},
+			"text": " पाँच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,810",
+				"to": "00:00:05,250"
+			},
+			"offsets": {
+				"from": 4810,
+				"to": 5250
+			},
+			"text": " हजार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,250",
+				"to": "00:00:05,480"
+			},
+			"offsets": {
+				"from": 5250,
+				"to": 5480
+			},
+			"text": " साल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,480",
+				"to": "00:00:06,030"
+			},
+			"offsets": {
+				"from": 5480,
+				"to": 6030
+			},
+			"text": " सूर्य"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,030",
+				"to": "00:00:06,250"
+			},
+			"offsets": {
+				"from": 6030,
+				"to": 6250
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,250",
+				"to": "00:00:07,000"
+			},
+			"offsets": {
+				"from": 6250,
+				"to": 7000
+			},
+			"text": " पूजा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,000",
+				"to": "00:00:07,420"
+			},
+			"offsets": {
+				"from": 7000,
+				"to": 7420
+			},
+			"text": " की।"
+		}
+	]
+}

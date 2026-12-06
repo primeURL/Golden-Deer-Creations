@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 300
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:01,030"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 1030
+			},
+			"text": " सुगरीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,030",
+				"to": "00:00:01,140"
+			},
+			"offsets": {
+				"from": 1030,
+				"to": 1140
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,140",
+				"to": "00:00:01,440"
+			},
+			"offsets": {
+				"from": 1140,
+				"to": 1440
+			},
+			"text": " साथ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,440",
+				"to": "00:00:01,800"
+			},
+			"offsets": {
+				"from": 1440,
+				"to": 1800
+			},
+			"text": " सागर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,800",
+				"to": "00:00:02,200"
+			},
+			"offsets": {
+				"from": 1800,
+				"to": 2200
+			},
+			"text": " तट"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,200",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 2200,
+				"to": 3140
+			},
+			"text": " पहुचे।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 3600
+			},
+			"text": " सूरे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:04,020"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 4020
+			},
+			"text": " जैसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,020",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 4020,
+				"to": 4580
+			},
+			"text": " तेज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,580",
+				"to": "00:00:05,010"
+			},
+			"offsets": {
+				"from": 4580,
+				"to": 5010
+			},
+			"text": " बानों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,010",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 5010,
+				"to": 5160
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:05,870"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 5870
+			},
+			"text": " समुद्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,870",
+				"to": "00:00:06,010"
+			},
+			"offsets": {
+				"from": 5870,
+				"to": 6010
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,010",
+				"to": "00:00:06,300"
+			},
+			"offsets": {
+				"from": 6010,
+				"to": 6300
+			},
+			"text": " मत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,300",
+				"to": "00:00:07,040"
+			},
+			"offsets": {
+				"from": 6300,
+				"to": 7040
+			},
+			"text": " दिया।"
+		}
+	]
+}

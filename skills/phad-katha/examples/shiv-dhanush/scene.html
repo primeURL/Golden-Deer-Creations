@@ -1,0 +1,125 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>Shiv Dhanush - phad-katha example</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script>
+<script src="lib/phad-base.js"></script><script src="lib/phad-figure.js"></script><script src="lib/phad-cast.js"></script>
+<script src="lib/phad-props.js"></script><script src="lib/phad-beasts.js"></script><script src="lib/phad-sets.js"></script>
+<body><script>
+/* phad-katha example (20 s Short): Ram breaks Shiva's bow at Janak's court and Sita garlands him.
+   Shot 1  title card over Janakpur      Shot 2  the court: the bow nobody could move, Ram lifts it, it breaks, Sita's varmala
+   Patterns shown: PH.Film + frame + tag, title card, cast presets, throne seating, rank by size, walking, two-hand IK on a world
+   object, a prop that changes owner (garland), snap + aura + camera shake, flower rain, sound cues. */
+const { M } = PK;
+const { C, S, FX, cast, props, POSES, frame, toLayer, g } = PH;
+const F = PH.Film({ format: 'short', seconds: 20, title: 'Shiv Dhanush' });
+
+// ---------------------------------------------------------------- shot 1: Janakpur, title
+F.shot({ from: 0, to: 4.2,
+  camKeys: [[0, 360, 600, 1.0], [4.2, 360, 640, 1.08, 'inOut']],
+  build(sh) {
+    const sky = sh.layer(.5), back = sh.layer(.8), act = sh.layer(1);
+    S.sky(sky, { mode: 'day', sun: { x: 560, y: 170, r: 46 }, clouds: 2, ys: 120, ye: 260 });
+    S.ground(back, { y: 860, color: C.green, flowers: 20 });
+    S.palace(back, { x: 360, floor: 860, w: 560, h: 380 });
+    S.tree(act, { x: 70, floor: 930, kind: 'mango', s: .62, birds: 2 });
+    S.tree(act, { x: 660, floor: 930, kind: 'ashoka', s: .6 });
+    const fl = frame(sh, { tag: 'RAMAYANA · BAL KAND' });
+    FX.title(sh, fl, { title: 'Shiv Dhanush', sub: 'Mithila ki sabha', t0: .5, t1: 3.4, y: 470 });
+  },
+});
+
+// ---------------------------------------------------------------- shot 2: the court
+F.shot({ from: 4.2, to: 20, transition: 'fade', tdur: .5,
+  camKeys: [[0, 380, 600, .86], [3.6, 380, 620, .9], [6, 420, 640, 1.08, 'inOut'], [9.4, 420, 640, 1.1], [11, 470, 640, 1.0, 'inOut'], [15.8, 470, 650, 1.06]],
+  build(sh) {
+    const back = sh.layer(.86), mid = sh.layer(.94), act = sh.layer(1), fg = sh.layer(1.08);
+    sh.act = act;
+    S.wall(back, { x0: -400, x1: 1200, y1: 1000, band: 250, color: C.ochre, sprigs: 30, sx0: -300, sx1: 1100, sy0: 320, sy1: 640 });
+    S.pavilion(back, { x0: -260, x1: 1040, floor: 900, h: 720, n: 5, canopy: C.green });
+    S.toran(back, { x0: -260, x1: 1040, y: 236 });
+    S.ground(back, { x0: -400, x1: 1200, y: 900, color: '#8e1a12', flowers: 0 });
+    for (let x = -380; x < 1200; x += 80) PH.shape(back, `M${x},940 l40,-24 l40,24 Z`, C.yellow, { w: 2 });
+    // the watching kings: small (low rank), in a row at the back
+    sh.kings = [0, 1, 2, 3].map(i => cast.king(mid, { scale: .5, seed: 20 + i, turban: [C.yellow, C.white, C.orange, C.green][i], jama: [C.red, C.green, C.purple, C.blue][i] }).set({ x: 300 + i * 84, floor: 860 }));
+    // Janak on his throne (right), facing left
+    S.throne(mid, { x: 700, floor: 900, s: .86, color: C.gold });
+    sh.janak = cast.janak(mid, { scale: .86, lower: 'seat', facing: -1, seed: 5 }).set({ x: 706, floor: 900 });
+    sh.janak.pose(POSES.lap);
+    // the bow on its red stand
+    PH.shape(act, 'M360,960 L620,960 L608,922 L372,922 Z', C.red, { w: 3 }); PH.dots(act, 'M378,940 L602,940', C.yellow, 14, 3);
+    sh.aura = FX.aura(act, { x: 490, y: 906, r: 110, level: 0 });
+    sh.bowG = g(act); sh.pinaka = props.pinaka({ len: 190 }); sh.bowG.appendChild(sh.pinaka);
+    // Vishwamitra and Lakshman (left), Ram walks out from beside them
+    sh.vish = cast.vishwamitra(act, { scale: .82, seed: 2 }).set({ x: 50, floor: 960 }); sh.vish.pose(POSES.bless);
+    sh.lak = cast.lakshman(act, { scale: .84, seed: 3 }).set({ x: 150, floor: 960 }); sh.lak.pose(POSES.hold_bow);
+    sh.ram = cast.ram(act, { scale: .98, seed: 1 }).set({ x: 240, floor: 960 });
+    sh.ramGarland = g(sh.ram.torso, { transform: 'translate(6,-140) scale(1.1)' }); sh.ramGarland.appendChild(props.garland({ r: 40 })); sh.ramGarland.style.display = 'none';
+    // Sita with the varmala (enters from the right)
+    sh.sita = cast.sita(act, { scale: .86, facing: -1, seed: 9 }).set({ x: 1000, floor: 960 });
+    sh.sitaGarland = sh.sita.hold('F', props.garland({ r: 34 }), { upright: true, at: [0, 4] });
+    FX.petals(fg, { x0: -100, x1: 1000, y0: 0, y1: 1000, n: 70, t0: 14.6, t1: 99 });
+    sh.flash = FX.glow(fg, { x: 400, y: 420, r: 520, kind: 'soft', op: 0, flicker: false });
+    frame(sh, { tag: 'RAMAYANA · BAL KAND' });
+    // the lifted bow is a world object: arms reach for it every frame (ticker made after the figures)
+    sh.tick(t => {
+      const R = sh.ram, bx = sh.bowX, by = sh.bowY;
+      sh.bowG.setAttribute('transform', `translate(${bx.toFixed(1)},${by.toFixed(1)}) rotate(-90)`);
+      sh.aura.x = bx; sh.aura.y = by - 30;
+      if (sh.grip > 0) {
+        R.reach('F', [M.mix(R.x + 90, bx + 50, sh.grip), M.mix(R.floor - 300, by + 6, sh.grip)], { bend: -1 });
+        R.reach('B', [M.mix(R.x + 40, bx - 50, sh.grip), M.mix(R.floor - 300, by + 6, sh.grip)], { bend: -1 });
+      }
+    });
+  },
+  update(sh, t, p, T) {
+    const R = sh.ram, J = sh.janak, Si = sh.sita;
+    // Ram walks to the bow (t 1.6 .. 4.4), stops left of it
+    const rx = M.keys(t, [[1.6, 240], [4.4, 370, 'inOut']]);
+    const walking = t > 1.6 && t < 4.4;
+    R.set({ x: rx });
+    if (walking) R.walk((rx - 240) / 130, { stride: 20, arm: 12 }); else R.stand();
+    // bend, grip, lift (5.0 .. 7.2), hold high, bend it (8.2 .. 8.6), SNAP at 8.6
+    const bend = M.env(t, 4.6, 5.2, 5.6, 6.4), lift = M.seg(t, 5.6, 7.4, 'inOut'), snap = M.seg(t, 8.55, 8.75, 'out');
+    sh.grip = M.seg(t, 4.8, 5.3);
+    sh.bowX = M.mix(490, rx + 128, M.seg(t, 5.6, 7.0)) + (t > 8.6 ? 6 * Math.sin(t * 60) * Math.exp(-(t - 8.6) * 6) : 0);
+    sh.bowY = M.mix(906, 600, lift) - 10 * M.env(t, 8.0, 8.5, 8.6, 8.7);
+    const lower = M.seg(t, 10.4, 11.4);
+    if (t > 10.4) { sh.bowY += 260 * lower; sh.bowG.style.opacity = 1 - lower; sh.grip = 1 - M.seg(t, 10.4, 11); }
+    sh.pinaka.snap(snap * (1 - .3 * lower));
+    R.pose({ torso: 28 * bend + 4 * M.env(t, 8.0, 8.5, 8.6, 9.0), head: 10 * bend - 4 * lift * (1 - lower), look: [.6, M.mix(.6, -.2, lift)], expr: 'calm' });
+    if (t > 10.4 && sh.grip < .05) R.pose(M.lerp(POSES.stand, { armF: [20, 30], armB: [10, 20] }, M.seg(t, 11, 11.6)));
+    // the aura and flash at the snap
+    sh.aura.level = M.env(t, 8.6, 8.8, 10.2, 11.2);
+    sh.flash.el.setAttribute('opacity', (.9 * M.env(t, 8.58, 8.66, 8.9, 10.0)).toFixed(3));
+    // kings: shocked
+    sh.kings.forEach((k, i) => { const s = M.seg(t, 8.65 + i * .06, 9.0 + i * .06); k.pose(M.lerp(POSES.stand, { torso: -10, armF: [70, 100], armB: [60, 110], gripF: 'open', gripB: 'open', expr: 'fear' }, s)); k.pose({ expr: s > .5 ? 'fear' : 'calm' }); });
+    J.pose(M.lerp(POSES.lap, POSES.both_up, M.env(t, 8.8, 9.4, 11.4, 12.4))); J.pose({ head: -6 * M.seg(t, 8.7, 9.2), expr: t > 8.8 ? 'joy' : 'calm' });
+    sh.vish.pose({ head: 4 * Math.sin(t * .7) });
+    // Sita walks in (11.2 .. 13.6), lifts the varmala to Ram's neck (13.9 .. 14.8), it moves to him
+    const sx = M.keys(t, [[11.2, 1000], [13.6, 540, 'inOut']]);
+    Si.set({ x: sx });
+    if (t > 11.2 && t < 13.6) Si.walk((1000 - sx) / 120, { arm: 8, arms: false }); else Si.stand();
+    const give = M.env(t, 13.9, 14.7, 15.0, 15.6);
+    const neck = R.point(R.torso, [8, -150]);
+    Si.pose({ armB: [16, 60], head: 6 * give, look: [.4, -.2] });
+    if (give > .01) Si.reach('F', [M.mix(sx - 100, neck.x + 10, give), M.mix(R.floor - 330, neck.y + 30, give)], { bend: -1 }); else Si.pose({ armF: [36, 70] });
+    const given = t > 14.75;
+    sh.sitaGarland.style.display = given ? 'none' : ''; sh.ramGarland.style.display = given ? '' : 'none';
+    if (t > 13.9) R.pose({ head: 8 * M.env(t, 13.9, 14.5, 15, 15.8), eye: M.mix(1, .5, M.env(t, 14.6, 15, 15.6, 16)) });
+  },
+});
+
+F.captions([
+  [4.7, 7.6, 'Mithila ki sabha mein rakha tha *Shiv ka dhanush*,'],
+  [7.8, 10.0, 'jise koi raja hila bhi na saka.'],
+  [10.2, 14.4, 'Ram ne uthaya... aur woh *toot* gaya!'],
+  [15.4, 19.6, 'Tab Sita ne Ram ko *varmala* pehnai.'],
+]);
+F.fade([[0, 1], [.5, 0], [19.4, 0], [20, 1]]);
+F.warm([[0, .06], [12.7, .06], [12.9, .2], [14.5, .1], [20, .12]]);
+F.cue(0, 'drone', 1, { dur: 20 }); F.cue(.2, 'swell', .7); F.cue(.6, 'bell', .7);
+F.cue(4.3, 'bell', .6); [6.2, 6.8, 7.4, 8.0].forEach(t => F.cue(t, 'step', .5));
+[9.6, 10.2, 10.8, 11.3, 11.7, 12.1, 12.4].forEach((t, i) => F.cue(t, 'drum', .4 + i * .07));
+F.cue(12.8, 'boom', 1); F.cue(12.82, 'hit', .8); F.cue(12.9, 'shimmer', .9);
+F.cue(15.3, 'flute', .6, { dur: 4 }); F.cue(18.9, 'bell', .8); F.cue(19.0, 'shimmer', .6); F.cue(19.1, 'swell', .5);
+F.ready();
+</script></body></html>

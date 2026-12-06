@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,120"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 120
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,120",
+				"to": "00:00:00,660"
+			},
+			"offsets": {
+				"from": 120,
+				"to": 660
+			},
+			"text": " चोड़ी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,660",
+				"to": "00:00:01,140"
+			},
+			"offsets": {
+				"from": 660,
+				"to": 1140
+			},
+			"text": " छाती,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,140",
+				"to": "00:00:01,740"
+			},
+			"offsets": {
+				"from": 1140,
+				"to": 1740
+			},
+			"text": " बड़ा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,740",
+				"to": "00:00:02,490"
+			},
+			"offsets": {
+				"from": 1740,
+				"to": 2490
+			},
+			"text": " धनुश,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,490",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 2490,
+				"to": 3000
+			},
+			"text": " सुडोल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:03,430"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 3430
+			},
+			"text": " शरीर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,430",
+				"to": "00:00:03,790"
+			},
+			"offsets": {
+				"from": 3430,
+				"to": 3790
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,790",
+				"to": "00:00:03,870"
+			},
+			"offsets": {
+				"from": 3790,
+				"to": 3870
+			},
+			"text": " हर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,870",
+				"to": "00:00:04,480"
+			},
+			"offsets": {
+				"from": 3870,
+				"to": 4480
+			},
+			"text": " शुब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,480",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 4480,
+				"to": 5180
+			},
+			"text": " लक्षन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 5260
+			},
+			"text": " है।"
+		}
+	]
+}

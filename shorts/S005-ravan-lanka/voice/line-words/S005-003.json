@@ -1,0 +1,142 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 80
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,080",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 80,
+				"to": 300
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,710"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 710
+			},
+			"text": " यही"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,710",
+				"to": "00:00:00,880"
+			},
+			"offsets": {
+				"from": 710,
+				"to": 880
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,880",
+				"to": "00:00:01,520"
+			},
+			"offsets": {
+				"from": 880,
+				"to": 1520
+			},
+			"text": " रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,520",
+				"to": "00:00:01,680"
+			},
+			"offsets": {
+				"from": 1520,
+				"to": 1680
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,680",
+				"to": "00:00:02,160"
+			},
+			"offsets": {
+				"from": 1680,
+				"to": 2160
+			},
+			"text": " आतंक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,160",
+				"to": "00:00:02,960"
+			},
+			"offsets": {
+				"from": 2160,
+				"to": 2960
+			},
+			"text": " शुरू"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 3280
+			},
+			"text": " होता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:03,520"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 3520
+			},
+			"text": " है"
+		}
+	]
+}

@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,200"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 200
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,200",
+				"to": "00:00:00,450"
+			},
+			"offsets": {
+				"from": 200,
+				"to": 450
+			},
+			"text": " उसी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,450",
+				"to": "00:00:00,720"
+			},
+			"offsets": {
+				"from": 450,
+				"to": 720
+			},
+			"text": " दिन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,720",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 720,
+				"to": 1200
+			},
+			"text": " तमसा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:01,760"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 1760
+			},
+			"text": " नदी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:01,990"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 1990
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,990",
+				"to": "00:00:02,430"
+			},
+			"offsets": {
+				"from": 1990,
+				"to": 2430
+			},
+			"text": " किनारे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,430",
+				"to": "00:00:02,960"
+			},
+			"offsets": {
+				"from": 2430,
+				"to": 2960
+			},
+			"text": " कुछ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:03,330"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 3330
+			},
+			"text": " ऐसा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,330",
+				"to": "00:00:03,620"
+			},
+			"offsets": {
+				"from": 3330,
+				"to": 3620
+			},
+			"text": " होने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,620",
+				"to": "00:00:04,060"
+			},
+			"offsets": {
+				"from": 3620,
+				"to": 4060
+			},
+			"text": " वाला"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,060",
+				"to": "00:00:04,590"
+			},
+			"offsets": {
+				"from": 4060,
+				"to": 4590
+			},
+			"text": " था"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,590",
+				"to": "00:00:04,810"
+			},
+			"offsets": {
+				"from": 4590,
+				"to": 4810
+			},
+			"text": " कि"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,810",
+				"to": "00:00:05,090"
+			},
+			"offsets": {
+				"from": 4810,
+				"to": 5090
+			},
+			"text": " इनही"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,090",
+				"to": "00:00:05,730"
+			},
+			"offsets": {
+				"from": 5090,
+				"to": 5730
+			},
+			"text": " वालमिकी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,730",
+				"to": "00:00:05,870"
+			},
+			"offsets": {
+				"from": 5730,
+				"to": 5870
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,870",
+				"to": "00:00:06,380"
+			},
+			"offsets": {
+				"from": 5870,
+				"to": 6380
+			},
+			"text": " मूँ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,380",
+				"to": "00:00:06,520"
+			},
+			"offsets": {
+				"from": 6380,
+				"to": 6520
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,520",
+				"to": "00:00:06,990"
+			},
+			"offsets": {
+				"from": 6520,
+				"to": 6990
+			},
+			"text": " पहला"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,990",
+				"to": "00:00:07,380"
+			},
+			"offsets": {
+				"from": 6990,
+				"to": 7380
+			},
+			"text": " शलोक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,380",
+				"to": "00:00:08,700"
+			},
+			"offsets": {
+				"from": 7380,
+				"to": 8700
+			},
+			"text": " निकलेगा।"
+		}
+	]
+}

@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,670"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 670
+			},
+			"text": " देवताओं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,670",
+				"to": "00:00:00,750"
+			},
+			"offsets": {
+				"from": 670,
+				"to": 750
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,750",
+				"to": "00:00:01,000"
+			},
+			"offsets": {
+				"from": 750,
+				"to": 1000
+			},
+			"text": " वर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,000",
+				"to": "00:00:01,340"
+			},
+			"offsets": {
+				"from": 1000,
+				"to": 1340
+			},
+			"text": " पाकर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:01,490"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 1490
+			},
+			"text": " मरे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,490",
+				"to": "00:00:01,860"
+			},
+			"offsets": {
+				"from": 1490,
+				"to": 1860
+			},
+			"text": " हुए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,860",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 1860,
+				"to": 2320
+			},
+			"text": " वानरों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:02,370"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 2370
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,370",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 2370,
+				"to": 2900
+			},
+			"text": " जिलाया"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:03,320"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 3320
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,320",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 3320,
+				"to": 3640
+			},
+			"text": " सब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,640",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 3640,
+				"to": 4460
+			},
+			"text": " साथियों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,460",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 4460,
+				"to": 4640
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 5280
+			},
+			"text": " साथ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,280",
+				"to": "00:00:05,970"
+			},
+			"offsets": {
+				"from": 5280,
+				"to": 5970
+			},
+			"text": " पुष्पक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,970",
+				"to": "00:00:06,260"
+			},
+			"offsets": {
+				"from": 5970,
+				"to": 6260
+			},
+			"text": " विमान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,260",
+				"to": "00:00:06,340"
+			},
+			"offsets": {
+				"from": 6260,
+				"to": 6340
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,340",
+				"to": "00:00:06,720"
+			},
+			"offsets": {
+				"from": 6340,
+				"to": 6720
+			},
+			"text": " चरहे"
+		}
+	]
+}

@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,350"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 350
+			},
+			"text": " कैलास"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,350",
+				"to": "00:00:00,710"
+			},
+			"offsets": {
+				"from": 350,
+				"to": 710
+			},
+			"text": " चले"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,710",
+				"to": "00:00:01,220"
+			},
+			"offsets": {
+				"from": 710,
+				"to": 1220
+			},
+			"text": " जाओ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,220",
+				"to": "00:00:01,640"
+			},
+			"offsets": {
+				"from": 1220,
+				"to": 1640
+			},
+			"text": " जिसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,640",
+				"to": "00:00:02,270"
+			},
+			"offsets": {
+				"from": 1640,
+				"to": 2270
+			},
+			"text": " ब्रह्मा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,270",
+				"to": "00:00:02,410"
+			},
+			"offsets": {
+				"from": 2270,
+				"to": 2410
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,410",
+				"to": "00:00:03,110"
+			},
+			"offsets": {
+				"from": 2410,
+				"to": 3110
+			},
+			"text": " वर्दान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,110",
+				"to": "00:00:03,390"
+			},
+			"offsets": {
+				"from": 3110,
+				"to": 3390
+			},
+			"text": " मिला"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,390",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 3390,
+				"to": 3600
+			},
+			"text": " है"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:03,970"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 3970
+			},
+			"text": " उससे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,970",
+				"to": "00:00:04,780"
+			},
+			"offsets": {
+				"from": 3970,
+				"to": 4780
+			},
+			"text": " दुश्मनी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,780",
+				"to": "00:00:04,960"
+			},
+			"offsets": {
+				"from": 4780,
+				"to": 4960
+			},
+			"text": " मत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,960",
+				"to": "00:00:05,200"
+			},
+			"offsets": {
+				"from": 4960,
+				"to": 5200
+			},
+			"text": " करो"
+		}
+	]
+}

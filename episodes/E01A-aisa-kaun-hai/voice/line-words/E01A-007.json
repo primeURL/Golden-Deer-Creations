@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,210"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 210
+			},
+			"text": " जो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,210",
+				"to": "00:00:00,520"
+			},
+			"offsets": {
+				"from": 210,
+				"to": 520
+			},
+			"text": " धर्म"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,520",
+				"to": "00:00:00,930"
+			},
+			"offsets": {
+				"from": 520,
+				"to": 930
+			},
+			"text": " जानता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,930",
+				"to": "00:00:01,220"
+			},
+			"offsets": {
+				"from": 930,
+				"to": 1220
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,220",
+				"to": "00:00:01,780"
+			},
+			"offsets": {
+				"from": 1220,
+				"to": 1780
+			},
+			"text": " उपकार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,780",
+				"to": "00:00:02,090"
+			},
+			"offsets": {
+				"from": 1780,
+				"to": 2090
+			},
+			"text": " मानता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,090",
+				"to": "00:00:02,400"
+			},
+			"offsets": {
+				"from": 2090,
+				"to": 2400
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,400",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 2400,
+				"to": 2820
+			},
+			"text": " सच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 3500
+			},
+			"text": " बोलता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:03,760"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 3760
+			},
+			"text": " हो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,760",
+				"to": "00:00:04,050"
+			},
+			"offsets": {
+				"from": 3760,
+				"to": 4050
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,050",
+				"to": "00:00:04,630"
+			},
+			"offsets": {
+				"from": 4050,
+				"to": 4630
+			},
+			"text": " अपने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,630",
+				"to": "00:00:05,140"
+			},
+			"offsets": {
+				"from": 4630,
+				"to": 5140
+			},
+			"text": " वचन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:05,430"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 5430
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,430",
+				"to": "00:00:05,940"
+			},
+			"offsets": {
+				"from": 5430,
+				"to": 5940
+			},
+			"text": " अटल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,940",
+				"to": "00:00:06,480"
+			},
+			"offsets": {
+				"from": 5940,
+				"to": 6480
+			},
+			"text": " रहे?"
+		}
+	]
+}

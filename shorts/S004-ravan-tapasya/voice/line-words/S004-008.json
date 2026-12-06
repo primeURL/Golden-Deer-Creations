@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,020",
+				"to": "00:00:00,240"
+			},
+			"offsets": {
+				"from": 20,
+				"to": 240
+			},
+			"text": " दश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,240",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 240,
+				"to": 600
+			},
+			"text": " ग्रीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:00,760"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 760
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,760",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 760,
+				"to": 1180
+			},
+			"text": " मांगा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:01,760"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 1760
+			},
+			"text": " मुझे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:02,110"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 2110
+			},
+			"text": " अमर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,110",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 2110,
+				"to": 2300
+			},
+			"text": " कर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,300",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 2300,
+				"to": 3480
+			},
+			"text": " दो।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,480",
+				"to": "00:00:03,960"
+			},
+			"offsets": {
+				"from": 3480,
+				"to": 3960
+			},
+			"text": " ब्रह्मा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,960",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 3960,
+				"to": 4440
+			},
+			"text": " बोले,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 4680
+			},
+			"text": " ये"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:05,040"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 5040
+			},
+			"text": " नहीं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,040",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 5040,
+				"to": 5160
+			},
+			"text": " हो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:05,680"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 5680
+			},
+			"text": " सकता।"
+		}
+	]
+}

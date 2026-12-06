@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 60
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,060",
+				"to": "00:00:00,180"
+			},
+			"offsets": {
+				"from": 60,
+				"to": 180
+			},
+			"text": " मैं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,180",
+				"to": "00:00:00,640"
+			},
+			"offsets": {
+				"from": 180,
+				"to": 640
+			},
+			"text": " जानना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,640",
+				"to": "00:00:01,040"
+			},
+			"offsets": {
+				"from": 640,
+				"to": 1040
+			},
+			"text": " चाहता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,040",
+				"to": "00:00:01,660"
+			},
+			"offsets": {
+				"from": 1040,
+				"to": 1660
+			},
+			"text": " हूँ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,660",
+				"to": "00:00:01,830"
+			},
+			"offsets": {
+				"from": 1660,
+				"to": 1830
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,830",
+				"to": "00:00:02,090"
+			},
+			"offsets": {
+				"from": 1830,
+				"to": 2090
+			},
+			"text": " आप"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,090",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 2090,
+				"to": 2300
+			},
+			"text": " ऐसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,300",
+				"to": "00:00:02,900"
+			},
+			"offsets": {
+				"from": 2300,
+				"to": 2900
+			},
+			"text": " पुरुष"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,900",
+				"to": "00:00:02,920"
+			},
+			"offsets": {
+				"from": 2900,
+				"to": 2920
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,920",
+				"to": "00:00:03,230"
+			},
+			"offsets": {
+				"from": 2920,
+				"to": 3230
+			},
+			"text": " जानते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,230",
+				"to": "00:00:03,520"
+			},
+			"offsets": {
+				"from": 3230,
+				"to": 3520
+			},
+			"text": " हैं?"
+		}
+	]
+}

@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 60
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,060",
+				"to": "00:00:00,540"
+			},
+			"offsets": {
+				"from": 60,
+				"to": 540
+			},
+			"text": " इसलिए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,540",
+				"to": "00:00:00,790"
+			},
+			"offsets": {
+				"from": 540,
+				"to": 790
+			},
+			"text": " खर,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,790",
+				"to": "00:00:01,320"
+			},
+			"offsets": {
+				"from": 790,
+				"to": 1320
+			},
+			"text": " दूशन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,320",
+				"to": "00:00:01,530"
+			},
+			"offsets": {
+				"from": 1320,
+				"to": 1530
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,530",
+				"to": "00:00:02,160"
+			},
+			"offsets": {
+				"from": 1530,
+				"to": 2160
+			},
+			"text": " तृशिरा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,160",
+				"to": "00:00:02,800"
+			},
+			"offsets": {
+				"from": 2160,
+				"to": 2800
+			},
+			"text": " चलाए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,800",
+				"to": "00:00:03,210"
+			},
+			"offsets": {
+				"from": 2800,
+				"to": 3210
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,210",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 3210,
+				"to": 3540
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,540",
+				"to": "00:00:04,190"
+			},
+			"offsets": {
+				"from": 3540,
+				"to": 4190
+			},
+			"text": " उन्हें"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,190",
+				"to": "00:00:04,620"
+			},
+			"offsets": {
+				"from": 4190,
+				"to": 4620
+			},
+			"text": " मारा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,620",
+				"to": "00:00:05,850"
+			},
+			"offsets": {
+				"from": 4620,
+				"to": 5850
+			},
+			"text": " जनस्थान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,850",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 5850,
+				"to": 6160
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,160",
+				"to": "00:00:06,690"
+			},
+			"offsets": {
+				"from": 6160,
+				"to": 6690
+			},
+			"text": " चौदा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,690",
+				"to": "00:00:07,050"
+			},
+			"offsets": {
+				"from": 6690,
+				"to": 7050
+			},
+			"text": " हजार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,050",
+				"to": "00:00:07,570"
+			},
+			"offsets": {
+				"from": 7050,
+				"to": 7570
+			},
+			"text": " राक्षस"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,570",
+				"to": "00:00:07,710"
+			},
+			"offsets": {
+				"from": 7570,
+				"to": 7710
+			},
+			"text": " मारे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,710",
+				"to": "00:00:08,240"
+			},
+			"offsets": {
+				"from": 7710,
+				"to": 8240
+			},
+			"text": " गए"
+		}
+	]
+}

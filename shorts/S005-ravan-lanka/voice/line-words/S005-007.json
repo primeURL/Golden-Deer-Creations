@@ -1,0 +1,142 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,520"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 520
+			},
+			"text": " प्रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,520",
+				"to": "00:00:00,730"
+			},
+			"offsets": {
+				"from": 520,
+				"to": 730
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,730",
+				"to": "00:00:00,880"
+			},
+			"offsets": {
+				"from": 730,
+				"to": 880
+			},
+			"text": " मना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,880",
+				"to": "00:00:01,340"
+			},
+			"offsets": {
+				"from": 880,
+				"to": 1340
+			},
+			"text": " किया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:01,760"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 1760
+			},
+			"text": " कुबेर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:01,960"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 1960
+			},
+			"text": " मेरे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,960",
+				"to": "00:00:02,490"
+			},
+			"offsets": {
+				"from": 1960,
+				"to": 2490
+			},
+			"text": " बड़े"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,490",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 2490,
+				"to": 2860
+			},
+			"text": " भाई"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,860",
+				"to": "00:00:03,120"
+			},
+			"offsets": {
+				"from": 2860,
+				"to": 3120
+			},
+			"text": " हैं,"
+		}
+	]
+}

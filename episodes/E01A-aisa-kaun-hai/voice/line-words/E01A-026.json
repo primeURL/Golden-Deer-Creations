@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,400"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 400
+			},
+			"text": " दशरत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,400",
+				"to": "00:00:00,750"
+			},
+			"offsets": {
+				"from": 400,
+				"to": 750
+			},
+			"text": " वचन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,750",
+				"to": "00:00:00,850"
+			},
+			"offsets": {
+				"from": 750,
+				"to": 850
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,850",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 850,
+				"to": 1200
+			},
+			"text": " बधे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:01,550"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 1550
+			},
+			"text": " थे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,550",
+				"to": "00:00:02,230"
+			},
+			"offsets": {
+				"from": 1550,
+				"to": 2230
+			},
+			"text": " इसलिए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,230",
+				"to": "00:00:02,610"
+			},
+			"offsets": {
+				"from": 2230,
+				"to": 2610
+			},
+			"text": " प्यारे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,610",
+				"to": "00:00:03,230"
+			},
+			"offsets": {
+				"from": 2610,
+				"to": 3230
+			},
+			"text": " पुत्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,230",
+				"to": "00:00:03,290"
+			},
+			"offsets": {
+				"from": 3230,
+				"to": 3290
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,290",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 3290,
+				"to": 3540
+			},
+			"text": " वन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,540",
+				"to": "00:00:04,100"
+			},
+			"offsets": {
+				"from": 3540,
+				"to": 4100
+			},
+			"text": " भेजना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,100",
+				"to": "00:00:05,080"
+			},
+			"offsets": {
+				"from": 4100,
+				"to": 5080
+			},
+			"text": " पड़ा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,080",
+				"to": "00:00:05,390"
+			},
+			"offsets": {
+				"from": 5080,
+				"to": 5390
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,390",
+				"to": "00:00:05,760"
+			},
+			"offsets": {
+				"from": 5390,
+				"to": 5760
+			},
+			"text": " पिता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,760",
+				"to": "00:00:06,000"
+			},
+			"offsets": {
+				"from": 5760,
+				"to": 6000
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,000",
+				"to": "00:00:07,170"
+			},
+			"offsets": {
+				"from": 6000,
+				"to": 7170
+			},
+			"text": " प्रतिग्यानिभाने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,170",
+				"to": "00:00:07,420"
+			},
+			"offsets": {
+				"from": 7170,
+				"to": 7420
+			},
+			"text": " चल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,420",
+				"to": "00:00:08,400"
+			},
+			"offsets": {
+				"from": 7420,
+				"to": 8400
+			},
+			"text": " पड़े."
+		}
+	]
+}

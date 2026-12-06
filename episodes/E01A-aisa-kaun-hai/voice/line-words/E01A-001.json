@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 60
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,060",
+				"to": "00:00:00,290"
+			},
+			"offsets": {
+				"from": 60,
+				"to": 290
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,290",
+				"to": "00:00:01,040"
+			},
+			"offsets": {
+				"from": 290,
+				"to": 1040
+			},
+			"text": " आश्रम,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,040",
+				"to": "00:00:01,510"
+			},
+			"offsets": {
+				"from": 1040,
+				"to": 1510
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,510",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 1510,
+				"to": 2500
+			},
+			"text": " तपस्वी,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 3060
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:03,440"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 3440
+			},
+			"text": " उनके"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,440",
+				"to": "00:00:03,870"
+			},
+			"offsets": {
+				"from": 3440,
+				"to": 3870
+			},
+			"text": " सामने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,870",
+				"to": "00:00:05,050"
+			},
+			"offsets": {
+				"from": 3870,
+				"to": 5050
+			},
+			"text": " देवताओं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,050",
+				"to": "00:00:05,250"
+			},
+			"offsets": {
+				"from": 5050,
+				"to": 5250
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,250",
+				"to": "00:00:06,150"
+			},
+			"offsets": {
+				"from": 5250,
+				"to": 6150
+			},
+			"text": " रिशी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,150",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 6150,
+				"to": 6880
+			},
+			"text": " नारद."
+		}
+	]
+}

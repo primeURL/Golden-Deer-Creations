@@ -1,0 +1,73 @@
+{
+ "seconds": 16,
+ "fps": 24,
+ "cues": [
+  {
+   "t": 0,
+   "type": "drone",
+   "gain": 1,
+   "dur": 16
+  },
+  {
+   "t": 0,
+   "type": "night",
+   "gain": 0.8,
+   "dur": 16
+  },
+  {
+   "t": 0.2,
+   "type": "swell",
+   "gain": 0.6
+  },
+  {
+   "t": 7.15,
+   "type": "bell",
+   "gain": 1
+  },
+  {
+   "t": 7.2,
+   "type": "shimmer",
+   "gain": 0.7
+  },
+  {
+   "t": 9.7,
+   "type": "boom",
+   "gain": 0.8
+  },
+  {
+   "t": 10.3,
+   "type": "step",
+   "gain": 0.55
+  },
+  {
+   "t": 10.9,
+   "type": "step",
+   "gain": 0.55
+  },
+  {
+   "t": 11.5,
+   "type": "step",
+   "gain": 0.55
+  },
+  {
+   "t": 12.1,
+   "type": "step",
+   "gain": 0.55
+  },
+  {
+   "t": 13,
+   "type": "bell",
+   "gain": 0.6
+  },
+  {
+   "t": 14.1,
+   "type": "drum",
+   "gain": 0.7
+  },
+  {
+   "t": 15.2,
+   "type": "swell",
+   "gain": 0.5
+  }
+ ]
+}

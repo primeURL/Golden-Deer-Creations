@@ -1,0 +1,153 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,540"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 540
+			},
+			"text": " सुग्रीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,540",
+				"to": "00:00:00,680"
+			},
+			"offsets": {
+				"from": 540,
+				"to": 680
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,680",
+				"to": "00:00:00,840"
+			},
+			"offsets": {
+				"from": 680,
+				"to": 840
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,840",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 840,
+				"to": 1160
+			},
+			"text": " अपना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,160",
+				"to": "00:00:01,520"
+			},
+			"offsets": {
+				"from": 1160,
+				"to": 1520
+			},
+			"text": " दुख"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,520",
+				"to": "00:00:01,820"
+			},
+			"offsets": {
+				"from": 1520,
+				"to": 1820
+			},
+			"text": " कहा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,820",
+				"to": "00:00:02,610"
+			},
+			"offsets": {
+				"from": 1820,
+				"to": 2610
+			},
+			"text": " भाई"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,610",
+				"to": "00:00:03,270"
+			},
+			"offsets": {
+				"from": 2610,
+				"to": 3270
+			},
+			"text": " वाली"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,270",
+				"to": "00:00:03,490"
+			},
+			"offsets": {
+				"from": 3270,
+				"to": 3490
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,490",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3490,
+				"to": 4160
+			},
+			"text": " बैर"
+		}
+	]
+}

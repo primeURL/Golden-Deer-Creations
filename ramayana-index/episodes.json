@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "E01A",
+  "title": "Aisa kaun hai?",
+  "kand": "बालकाण्ड",
+  "sargas": "1",
+  "count": 1
+ },
+ {
+  "id": "E01B",
+  "title": "Pehla shlok",
+  "kand": "बालकाण्ड",
+  "sargas": "2-4",
+  "count": 3
+ },
+ {
+  "id": "E02",
+  "title": "Ayodhya ka raja, jiska koi beta nahi",
+  "kand": "बालकाण्ड",
+  "sargas": "5-8",
+  "count": 4
+ },
+ {
+  "id": "E03",
+  "title": "Rishyashringa aur Shanta",
+  "kand": "बालकाण्ड",
+  "sargas": "9-11",
+  "count": 3
+ },
+ {
+  "id": "E04",
+  "title": "Ashwamedh mahayagya",
+  "kand": "बालकाण्ड",
+  "sargas": "12-14",
+  "count": 3
+ },
+ {
+  "id": "E05",
+  "title": "Ram janm",
+  "kand": "बालकाण्ड",
+  "sargas": "15-18",
+  "count": 4
+ },
+ {
+  "id": "E06",
+  "title": "Vishwamitra ki maang",
+  "kand": "बालकाण्ड",
+  "sargas": "19-22",
+  "count": 4
+ },
+ {
+  "id": "E07",
+  "title": "Tataka",
+  "kand": "बालकाण्ड",
+  "sargas": "23-26",
+  "count": 4
+ },
+ {
+  "id": "E08",
+  "title": "Divyastra aur Siddhashram",
+  "kand": "बालकाण्ड",
+  "sargas": "27-30",
+  "count": 4
+ },
+ {
+  "id": "E09",
+  "title": "Mithila ki raah: sau kubdi raajkumariyan",
+  "kand": "बालकाण्ड",
+  "sargas": "31-34",
+  "count": 4
+ },
+ {
+  "id": "E10",
+  "title": "Ganga aur Kartikeya",
+  "kand": "बालकाण्ड",
+  "sargas": "35-37",
+  "count": 3
+ },
+ {
+  "id": "E11",
+  "title": "Sagar ke saath hazaar putra",
+  "kand": "बालकाण्ड",
+  "sargas": "38-41",
+  "count": 4
+ },
+ {
+  "id": "E12",
+  "title": "Bhagirath: Ganga dharti par",
+  "kand": "बालकाण्ड",
+  "sargas": "42-44",
+  "count": 3
+ },
+ {
+  "id": "E13",
+  "title": "Samudra manthan aur Diti ka badla",
+  "kand": "बालकाण्ड",
+  "sargas": "45-47",
+  "count": 3
+ },
+ {
+  "id": "E14",
+  "title": "Ahalya",
+  "kand": "बालकाण्ड",
+  "sargas": "48-49",
+  "count": 2
+ },
+ {
+  "id": "E15",
+  "title": "Janak ki sabha aur Kamdhenu ka yuddh",
+  "kand": "बालकाण्ड",
+  "sargas": "50-54",
+  "count": 5
+ },
+ {
+  "id": "E16",
+  "title": "Brahmadand ke saamne",
+  "kand": "बालकाण्ड",
+  "sargas": "55-56",
+  "count": 2
+ },
+ {
+  "id": "E17",
+  "title": "Trishanku ka swarg",
+  "kand": "बालकाण्ड",
+  "sargas": "57-60",
+  "count": 4
+ },
+ {
+  "id": "E18",
+  "title": "Shunahshep",
+  "kand": "बालकाण्ड",
+  "sargas": "61-62",
+  "count": 2
+ },
+ {
+  "id": "E19",
+  "title": "Menaka, Rambha aur Brahmarshi",
+  "kand": "बालकाण्ड",
+  "sargas": "63-65",
+  "count": 3
+ },
+ {
+  "id": "E20",
+  "title": "Shiv dhanush",
+  "kand": "बालकाण्ड",
+  "sargas": "66-67",
+  "count": 2
+ },
+ {
+  "id": "E21",
+  "title": "Chaar bhaiyon ka vivah",
+  "kand": "बालकाण्ड",
+  "sargas": "68-73",
+  "count": 6
+ },
+ {
+  "id": "E22",
+  "title": "Parshuram",
+  "kand": "बालकाण्ड",
+  "sargas": "74-77",
+  "count": 4
+ },
+ {
+  "id": "E23",
+  "title": "Kal Ram raja banenge",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "1-6",
+  "count": 6
+ },
+ {
+  "id": "E24",
+  "title": "Manthara",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "7-9",
+  "count": 3
+ },
+ {
+  "id": "E25",
+  "title": "Do vardaan",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "10-14",
+  "count": 5
+ },
+ {
+  "id": "E26",
+  "title": "Ram ne vanvaas sweekar kiya",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "15-19",
+  "count": 5
+ },
+ {
+  "id": "E27",
+  "title": "Maa aur bhai",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "20-25",
+  "count": 6
+ },
+ {
+  "id": "E28",
+  "title": "Sita ki zid",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "26-30",
+  "count": 5
+ },
+ {
+  "id": "E29",
+  "title": "Sab daan, aur antim vida",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "31-36",
+  "count": 6
+ },
+ {
+  "id": "E30",
+  "title": "Valkal",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "37-41",
+  "count": 5
+ },
+ {
+  "id": "E31",
+  "title": "Tamsa ki raat",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "42-48",
+  "count": 7
+ },
+ {
+  "id": "E32",
+  "title": "Guha aur Ganga",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "49-53",
+  "count": 5
+ },
+ {
+  "id": "E33",
+  "title": "Chitrakoot",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "54-56",
+  "count": 3
+ },
+ {
+  "id": "E34",
+  "title": "Ek purana shaap: Dashrath ki mrityu",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "57-66",
+  "count": 10
+ },
+ {
+  "id": "E35",
+  "title": "Bharat ka bura sapna",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "67-71",
+  "count": 5
+ },
+ {
+  "id": "E36",
+  "title": "Bharat ka krodh",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "72-78",
+  "count": 7
+ },
+ {
+  "id": "E37",
+  "title": "Bharat chala Ram ko lene",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "79-88",
+  "count": 10
+ },
+ {
+  "id": "E38",
+  "title": "Bharadwaj ka divya bhoj",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "89-93",
+  "count": 5
+ },
+ {
+  "id": "E39",
+  "title": "Chitrakoot mein milan",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "94-99",
+  "count": 6
+ },
+ {
+  "id": "E40",
+  "title": "Pita nahi rahe",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "100-104",
+  "count": 5
+ },
+ {
+  "id": "E41",
+  "title": "Paduka",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "105-115",
+  "count": 11
+ },
+ {
+  "id": "E42",
+  "title": "Anasuya",
+  "kand": "अयोध्याकाण्ड",
+  "sargas": "116-119",
+  "count": 4
+ },
+ {
+  "id": "E43",
+  "title": "Viradh",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "1-4",
+  "count": 4
+ },
+ {
+  "id": "E44",
+  "title": "Rishiyon ki pukaar, Ram ki pratigya",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "5-10",
+  "count": 6
+ },
+ {
+  "id": "E45",
+  "title": "Agastya",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "11-13",
+  "count": 3
+ },
+ {
+  "id": "E46",
+  "title": "Panchvati aur Jatayu",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "14-16",
+  "count": 3
+ },
+ {
+  "id": "E47",
+  "title": "Surpanakha",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "17-18",
+  "count": 2
+ },
+ {
+  "id": "E48",
+  "title": "Chaudah aur chaudah hazaar",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "19-24",
+  "count": 6
+ },
+ {
+  "id": "E49",
+  "title": "Akele Ram",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "25-30",
+  "count": 6
+ },
+ {
+  "id": "E50",
+  "title": "Khabar Lanka pahunchi",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "31-34",
+  "count": 4
+ },
+ {
+  "id": "E51",
+  "title": "Mareech ki chetavni",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "35-41",
+  "count": 7
+ },
+ {
+  "id": "E52",
+  "title": "Swarna mrig",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "42-45",
+  "count": 4
+ },
+ {
+  "id": "E53",
+  "title": "Sita haran",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "46-49",
+  "count": 4
+ },
+ {
+  "id": "E54",
+  "title": "Jatayu",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "50-51",
+  "count": 2
+ },
+ {
+  "id": "E55",
+  "title": "Lanka mein Sita",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "52-56",
+  "count": 5
+ },
+ {
+  "id": "E56",
+  "title": "Khali kutiya",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "57-63",
+  "count": 7
+ },
+ {
+  "id": "E57",
+  "title": "Ram ka krodh",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "64-66",
+  "count": 3
+ },
+ {
+  "id": "E58",
+  "title": "Jatayu ki antim saans",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "67-68",
+  "count": 2
+ },
+ {
+  "id": "E59",
+  "title": "Kabandh",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "69-73",
+  "count": 5
+ },
+ {
+  "id": "E60",
+  "title": "Shabari",
+  "kand": "अरण्यकाण्ड",
+  "sargas": "74-75",
+  "count": 2
+ },
+ {
+  "id": "E61",
+  "title": "Hanuman ki pehli mulakat",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "1-4",
+  "count": 4
+ },
+ {
+  "id": "E62",
+  "title": "Agni ke saamne dosti",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "5-8",
+  "count": 4
+ },
+ {
+  "id": "E63",
+  "title": "Do bhaiyon ka vair",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "9-11",
+  "count": 3
+ },
+ {
+  "id": "E64",
+  "title": "Saat saal ke ped aur haar",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "12-14",
+  "count": 3
+ },
+ {
+  "id": "E65",
+  "title": "Vali vadh",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "15-18",
+  "count": 4
+ },
+ {
+  "id": "E66",
+  "title": "Tara",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "19-25",
+  "count": 7
+ },
+ {
+  "id": "E67",
+  "title": "Barsaat ka intezaar",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "26-30",
+  "count": 5
+ },
+ {
+  "id": "E68",
+  "title": "Lakshman ka krodh",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "31-36",
+  "count": 6
+ },
+ {
+  "id": "E69",
+  "title": "Vanar sena",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "37-39",
+  "count": 3
+ },
+ {
+  "id": "E70",
+  "title": "Chaar dishaein aur ek anguthi",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "40-46",
+  "count": 7
+ },
+ {
+  "id": "E71",
+  "title": "Swayamprabha ki gufa",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "47-52",
+  "count": 6
+ },
+ {
+  "id": "E72",
+  "title": "Samudra kinare maut ka faisla",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "53-55",
+  "count": 3
+ },
+ {
+  "id": "E73",
+  "title": "Sampati",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "56-63",
+  "count": 8
+ },
+ {
+  "id": "E74",
+  "title": "Jambavan ne yaad dilaya",
+  "kand": "किष्किन्धाकाण्ड",
+  "sargas": "64-67",
+  "count": 4
+ },
+ {
+  "id": "E75",
+  "title": "Samudra langhan",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "1",
+  "count": 1
+ },
+ {
+  "id": "E76",
+  "title": "Lankini",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "2-4",
+  "count": 3
+ },
+ {
+  "id": "E77",
+  "title": "Raat bhar ki khoj",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "5-12",
+  "count": 8
+ },
+ {
+  "id": "E78",
+  "title": "Ashok Vatika mein Sita",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "13-17",
+  "count": 5
+ },
+ {
+  "id": "E79",
+  "title": "Do mahine",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "18-22",
+  "count": 5
+ },
+ {
+  "id": "E80",
+  "title": "Trijata ka sapna",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "23-29",
+  "count": 7
+ },
+ {
+  "id": "E81",
+  "title": "Ram ka doot",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "30-35",
+  "count": 6
+ },
+ {
+  "id": "E82",
+  "title": "Mudrika aur chudamani",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "36-40",
+  "count": 5
+ },
+ {
+  "id": "E83",
+  "title": "Ashok Vatika ka vidhwans",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "41-47",
+  "count": 7
+ },
+ {
+  "id": "E84",
+  "title": "Ravan ke darbaar mein Hanuman",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "48-52",
+  "count": 5
+ },
+ {
+  "id": "E85",
+  "title": "Lanka dahan",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "53-56",
+  "count": 4
+ },
+ {
+  "id": "E86",
+  "title": "Madhuvan",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "57-63",
+  "count": 7
+ },
+ {
+  "id": "E87",
+  "title": "\"Dekhi Sita\"",
+  "kand": "सुन्दरकाण्ड",
+  "sargas": "64-68",
+  "count": 5
+ },
+ {
+  "id": "E88",
+  "title": "Kooch: sena chali",
+  "kand": "युद्धकाण्ड",
+  "sargas": "1-4",
+  "count": 4
+ },
+ {
+  "id": "E89",
+  "title": "Ravan ki sabha",
+  "kand": "युद्धकाण्ड",
+  "sargas": "5-8",
+  "count": 4
+ },
+ {
+  "id": "E90",
+  "title": "Vibhishan ki salah",
+  "kand": "युद्धकाण्ड",
+  "sargas": "9-16",
+  "count": 8
+ },
+ {
+  "id": "E91",
+  "title": "Sharanagati",
+  "kand": "युद्धकाण्ड",
+  "sargas": "17-20",
+  "count": 4
+ },
+ {
+  "id": "E92",
+  "title": "Ram Setu",
+  "kand": "युद्धकाण्ड",
+  "sargas": "21-22",
+  "count": 2
+ },
+ {
+  "id": "E93",
+  "title": "Jasoos",
+  "kand": "युद्धकाण्ड",
+  "sargas": "23-30",
+  "count": 8
+ },
+ {
+  "id": "E94",
+  "title": "Maya ka sir",
+  "kand": "युद्धकाण्ड",
+  "sargas": "31-36",
+  "count": 6
+ },
+ {
+  "id": "E95",
+  "title": "Suvel parvat aur Angad",
+  "kand": "युद्धकाण्ड",
+  "sargas": "37-41",
+  "count": 5
+ },
+ {
+  "id": "E96",
+  "title": "Naagpaash",
+  "kand": "युद्धकाण्ड",
+  "sargas": "42-46",
+  "count": 5
+ },
+ {
+  "id": "E97",
+  "title": "Garud",
+  "kand": "युद्धकाण्ड",
+  "sargas": "47-50",
+  "count": 4
+ },
+ {
+  "id": "E98",
+  "title": "Char senapati",
+  "kand": "युद्धकाण्ड",
+  "sargas": "51-58",
+  "count": 8
+ },
+ {
+  "id": "E99",
+  "title": "Ravan pehli baar ran mein",
+  "kand": "युद्धकाण्ड",
+  "sargas": "59",
+  "count": 1
+ },
+ {
+  "id": "E100",
+  "title": "Kumbhakarna jaaga",
+  "kand": "युद्धकाण्ड",
+  "sargas": "60-64",
+  "count": 5
+ },
+ {
+  "id": "E101",
+  "title": "Kumbhakarna vadh",
+  "kand": "युद्धकाण्ड",
+  "sargas": "65-68",
+  "count": 4
+ },
+ {
+  "id": "E102",
+  "title": "Ravan ke bete",
+  "kand": "युद्धकाण्ड",
+  "sargas": "69-72",
+  "count": 4
+ },
+ {
+  "id": "E103",
+  "title": "Himalaya se aushadhi",
+  "kand": "युद्धकाण्ड",
+  "sargas": "73-74",
+  "count": 2
+ },
+ {
+  "id": "E104",
+  "title": "Lanka phir jali",
+  "kand": "युद्धकाण्ड",
+  "sargas": "75-79",
+  "count": 5
+ },
+ {
+  "id": "E105",
+  "title": "Maya Sita",
+  "kand": "युद्धकाण्ड",
+  "sargas": "80-84",
+  "count": 5
+ },
+ {
+  "id": "E106",
+  "title": "Indrajit vadh",
+  "kand": "युद्धकाण्ड",
+  "sargas": "85-91",
+  "count": 7
+ },
+ {
+  "id": "E107",
+  "title": "Ravan akela",
+  "kand": "युद्धकाण्ड",
+  "sargas": "92-98",
+  "count": 7
+ },
+ {
+  "id": "E108",
+  "title": "Lakshman ko shakti",
+  "kand": "युद्धकाण्ड",
+  "sargas": "99-101",
+  "count": 3
+ },
+ {
+  "id": "E109",
+  "title": "Aditya Hridayam",
+  "kand": "युद्धकाण्ड",
+  "sargas": "102-106",
+  "count": 5
+ },
+ {
+  "id": "E110",
+  "title": "Ravan vadh",
+  "kand": "युद्धकाण्ड",
+  "sargas": "107-108",
+  "count": 2
+ },
+ {
+  "id": "E111",
+  "title": "Ravan ki chita",
+  "kand": "युद्धकाण्ड",
+  "sargas": "109-111",
+  "count": 3
+ },
+ {
+  "id": "E112",
+  "title": "Agni pariksha",
+  "kand": "युद्धकाण्ड",
+  "sargas": "112-118",
+  "count": 7
+ },
+ {
+  "id": "E113",
+  "title": "Dashrath ka aashirvaad",
+  "kand": "युद्धकाण्ड",
+  "sargas": "119-122",
+  "count": 4
+ },
+ {
+  "id": "E114",
+  "title": "Pushpak se ghar wapsi",
+  "kand": "युद्धकाण्ड",
+  "sargas": "123-126",
+  "count": 4
+ },
+ {
+  "id": "E115",
+  "title": "Ram rajyabhishek",
+  "kand": "युद्धकाण्ड",
+  "sargas": "127-128",
+  "count": 2
+ },
+ {
+  "id": "E116",
+  "title": "Ravan ke vansh ki jad",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "1-5",
+  "count": 5
+ },
+ {
+  "id": "E117",
+  "title": "Jab Vishnu ne rakshason ko bhagaya",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "6-8",
+  "count": 3
+ },
+ {
+  "id": "E118",
+  "title": "Ravan ka janm aur vardaan",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "9-11",
+  "count": 3
+ },
+ {
+  "id": "E119",
+  "title": "Kuber ki haar",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "12-15",
+  "count": 4
+ },
+ {
+  "id": "E120",
+  "title": "Shaap par shaap",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "16-19",
+  "count": 4
+ },
+ {
+  "id": "E121",
+  "title": "Yamlok par hamla",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "20-22",
+  "count": 3
+ },
+ {
+  "id": "E122",
+  "title": "Kalkeya, Varun, Surpanakha",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "23-24",
+  "count": 2
+ },
+ {
+  "id": "E123",
+  "title": "Nalkuber ka shaap",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "25-26",
+  "count": 2
+ },
+ {
+  "id": "E124",
+  "title": "Indra bandi: Meghnad bana Indrajit",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "27-30",
+  "count": 4
+ },
+ {
+  "id": "E125",
+  "title": "Ravan ki haar: Sahasrarjun aur Vali",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "31-34",
+  "count": 4
+ },
+ {
+  "id": "E126",
+  "title": "Hanuman ki kahani",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "35-36",
+  "count": 2
+ },
+ {
+  "id": "E127",
+  "title": "Ram rajya",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "37-41",
+  "count": 5
+ },
+ {
+  "id": "E128",
+  "title": "Sita ka tyag",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "42-48",
+  "count": 7
+ },
+ {
+  "id": "E129",
+  "title": "Valmiki ka ashram",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "49-52",
+  "count": 4
+ },
+ {
+  "id": "E130",
+  "title": "Nrig, Nimi aur Vasishtha",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "53-57",
+  "count": 5
+ },
+ {
+  "id": "E131",
+  "title": "Yayati aur Puru",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "58-59",
+  "count": 2
+ },
+ {
+  "id": "E132",
+  "title": "Kutte ka nyay",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "prakshipt",
+  "count": 0
+ },
+ {
+  "id": "E133",
+  "title": "Shatrughna chale Madhupuri",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "60-66",
+  "count": 7
+ },
+ {
+  "id": "E134",
+  "title": "Lavanasur vadh",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "67-70",
+  "count": 4
+ },
+ {
+  "id": "E135",
+  "title": "Shatrughna ne suna Ramayan",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "71-72",
+  "count": 2
+ },
+ {
+  "id": "E136",
+  "title": "Brahman ka beta aur Shambuk",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "73-76",
+  "count": 4
+ },
+ {
+  "id": "E137",
+  "title": "Shwet aur Raja Danda",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "77-82",
+  "count": 6
+ },
+ {
+  "id": "E138",
+  "title": "Vritrasur",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "83-86",
+  "count": 4
+ },
+ {
+  "id": "E139",
+  "title": "Ila: ek mahina stri, ek mahina purush",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "87-90",
+  "count": 4
+ },
+ {
+  "id": "E140",
+  "title": "Ashwamedh aur Luv-Kush ka gaan",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "91-94",
+  "count": 4
+ },
+ {
+  "id": "E141",
+  "title": "Sita ki shapath",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "95-98",
+  "count": 4
+ },
+ {
+  "id": "E142",
+  "title": "Sita ke baad",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "99-102",
+  "count": 4
+ },
+ {
+  "id": "E143",
+  "title": "Kaal ka sandesh",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "103-106",
+  "count": 4
+ },
+ {
+  "id": "E144",
+  "title": "Saryu",
+  "kand": "उत्तरकाण्ड",
+  "sargas": "107-111",
+  "count": 5
+ }
+]

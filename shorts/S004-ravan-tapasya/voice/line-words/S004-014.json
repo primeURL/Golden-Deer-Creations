@@ -1,0 +1,329 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,360"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 360
+			},
+			"text": " कुम्ब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,360",
+				"to": "00:00:00,560"
+			},
+			"offsets": {
+				"from": 360,
+				"to": 560
+			},
+			"text": " करण"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,560",
+				"to": "00:00:00,660"
+			},
+			"offsets": {
+				"from": 560,
+				"to": 660
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,660",
+				"to": "00:00:00,880"
+			},
+			"offsets": {
+				"from": 660,
+				"to": 880
+			},
+			"text": " बारी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,880",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 880,
+				"to": 1200
+			},
+			"text": " आई,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,680",
+				"to": "00:00:01,680"
+			},
+			"offsets": {
+				"from": 1680,
+				"to": 1680
+			},
+			"text": " तो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,680",
+				"to": "00:00:01,880"
+			},
+			"offsets": {
+				"from": 1680,
+				"to": 1880
+			},
+			"text": " देवता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,880",
+				"to": "00:00:02,090"
+			},
+			"offsets": {
+				"from": 1880,
+				"to": 2090
+			},
+			"text": " डर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,090",
+				"to": "00:00:02,580"
+			},
+			"offsets": {
+				"from": 2090,
+				"to": 2580
+			},
+			"text": " गए,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 3380
+			},
+			"text": " ये"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,380",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 3380,
+				"to": 3480
+			},
+			"text": " अब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,480",
+				"to": "00:00:04,310"
+			},
+			"offsets": {
+				"from": 3480,
+				"to": 4310
+			},
+			"text": " सराओं,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,310",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 4310,
+				"to": 5180
+			},
+			"text": " रिशियों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 5560
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:06,110"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 6110
+			},
+			"text": " इनसानों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,110",
+				"to": "00:00:06,230"
+			},
+			"offsets": {
+				"from": 6110,
+				"to": 6230
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,230",
+				"to": "00:00:06,290"
+			},
+			"offsets": {
+				"from": 6230,
+				"to": 6290
+			},
+			"text": " खा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,290",
+				"to": "00:00:06,550"
+			},
+			"offsets": {
+				"from": 6290,
+				"to": 6550
+			},
+			"text": " चुका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,550",
+				"to": "00:00:06,780"
+			},
+			"offsets": {
+				"from": 6550,
+				"to": 6780
+			},
+			"text": " है,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,420",
+				"to": "00:00:07,420"
+			},
+			"offsets": {
+				"from": 7420,
+				"to": 7420
+			},
+			"text": " वर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,420",
+				"to": "00:00:07,480"
+			},
+			"offsets": {
+				"from": 7420,
+				"to": 7480
+			},
+			"text": " मिला"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,480",
+				"to": "00:00:07,620"
+			},
+			"offsets": {
+				"from": 7480,
+				"to": 7620
+			},
+			"text": " तो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,620",
+				"to": "00:00:07,900"
+			},
+			"offsets": {
+				"from": 7620,
+				"to": 7900
+			},
+			"text": " सब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,900",
+				"to": "00:00:08,080"
+			},
+			"offsets": {
+				"from": 7900,
+				"to": 8080
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,080",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 8080,
+				"to": 8320
+			},
+			"text": " खा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,320",
+				"to": "00:00:09,280"
+			},
+			"offsets": {
+				"from": 8320,
+				"to": 9280
+			},
+			"text": " जाएगा,"
+		}
+	]
+}

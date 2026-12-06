@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,250"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 250
+			},
+			"text": " पिता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,250",
+				"to": "00:00:00,420"
+			},
+			"offsets": {
+				"from": 250,
+				"to": 420
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,420",
+				"to": "00:00:00,630"
+			},
+			"offsets": {
+				"from": 420,
+				"to": 630
+			},
+			"text": " नाम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,630",
+				"to": "00:00:01,070"
+			},
+			"offsets": {
+				"from": 630,
+				"to": 1070
+			},
+			"text": " रखा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,070",
+				"to": "00:00:02,200"
+			},
+			"offsets": {
+				"from": 1070,
+				"to": 2200
+			},
+			"text": " दशगरीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,200",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 2200,
+				"to": 2680
+			},
+			"text": " यानी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:03,720"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 3720
+			},
+			"text": " दसगर्दन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,720",
+				"to": "00:00:04,530"
+			},
+			"offsets": {
+				"from": 3720,
+				"to": 4530
+			},
+			"text": " वाला,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,530",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 4530,
+				"to": 5180
+			},
+			"text": " यही"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:05,640"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 5640
+			},
+			"text": " आगे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,640",
+				"to": "00:00:06,200"
+			},
+			"offsets": {
+				"from": 5640,
+				"to": 6200
+			},
+			"text": " चलकर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,200",
+				"to": "00:00:06,760"
+			},
+			"offsets": {
+				"from": 6200,
+				"to": 6760
+			},
+			"text": " रामन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,760",
+				"to": "00:00:07,520"
+			},
+			"offsets": {
+				"from": 6760,
+				"to": 7520
+			},
+			"text": " कहलाया."
+		}
+	]
+}

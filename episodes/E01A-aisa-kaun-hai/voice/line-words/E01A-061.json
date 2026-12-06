@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,320"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 320
+			},
+			"text": " हनुमान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,320",
+				"to": "00:00:00,490"
+			},
+			"offsets": {
+				"from": 320,
+				"to": 490
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,490",
+				"to": "00:00:00,860"
+			},
+			"offsets": {
+				"from": 490,
+				"to": 860
+			},
+			"text": " अपनी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,860",
+				"to": "00:00:01,190"
+			},
+			"offsets": {
+				"from": 860,
+				"to": 1190
+			},
+			"text": " पहचान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,190",
+				"to": "00:00:01,760"
+			},
+			"offsets": {
+				"from": 1190,
+				"to": 1760
+			},
+			"text": " दी,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:02,040"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 2040
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,040",
+				"to": "00:00:02,150"
+			},
+			"offsets": {
+				"from": 2040,
+				"to": 2150
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,150",
+				"to": "00:00:02,740"
+			},
+			"offsets": {
+				"from": 2150,
+				"to": 2740
+			},
+			"text": " संदेश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,740",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 2740,
+				"to": 3500
+			},
+			"text": " सुनाया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:03,920"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 3920
+			},
+			"text": " उन्हें"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,920",
+				"to": "00:00:04,320"
+			},
+			"offsets": {
+				"from": 3920,
+				"to": 4320
+			},
+			"text": " धीरज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,320",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 4320,
+				"to": 5160
+			},
+			"text": " बढ़ाया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:05,640"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 5640
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,640",
+				"to": "00:00:05,930"
+			},
+			"offsets": {
+				"from": 5640,
+				"to": 5930
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,930",
+				"to": "00:00:06,670"
+			},
+			"offsets": {
+				"from": 5930,
+				"to": 6670
+			},
+			"text": " वाटिका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,670",
+				"to": "00:00:07,000"
+			},
+			"offsets": {
+				"from": 6670,
+				"to": 7000
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,000",
+				"to": "00:00:07,560"
+			},
+			"offsets": {
+				"from": 7000,
+				"to": 7560
+			},
+			"text": " द्वार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,560",
+				"to": "00:00:08,400"
+			},
+			"offsets": {
+				"from": 7560,
+				"to": 8400
+			},
+			"text": " तोड़"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,400",
+				"to": "00:00:08,960"
+			},
+			"offsets": {
+				"from": 8400,
+				"to": 8960
+			},
+			"text": " डाला."
+		}
+	]
+}

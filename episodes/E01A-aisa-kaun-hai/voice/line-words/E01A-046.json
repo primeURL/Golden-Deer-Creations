@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,310"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 310
+			},
+			"text": " घायल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,310",
+				"to": "00:00:00,890"
+			},
+			"offsets": {
+				"from": 310,
+				"to": 890
+			},
+			"text": " जटायू"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,890",
+				"to": "00:00:01,120"
+			},
+			"offsets": {
+				"from": 890,
+				"to": 1120
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,120",
+				"to": "00:00:01,380"
+			},
+			"offsets": {
+				"from": 1120,
+				"to": 1380
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,380",
+				"to": "00:00:01,590"
+			},
+			"offsets": {
+				"from": 1380,
+				"to": 1590
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,590",
+				"to": "00:00:01,740"
+			},
+			"offsets": {
+				"from": 1590,
+				"to": 1740
+			},
+			"text": " हरन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,740",
+				"to": "00:00:01,880"
+			},
+			"offsets": {
+				"from": 1740,
+				"to": 1880
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,880",
+				"to": "00:00:02,100"
+			},
+			"offsets": {
+				"from": 1880,
+				"to": 2100
+			},
+			"text": " बात"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,100",
+				"to": "00:00:02,760"
+			},
+			"offsets": {
+				"from": 2100,
+				"to": 2760
+			},
+			"text": " सुनी,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,760",
+				"to": "00:00:02,870"
+			},
+			"offsets": {
+				"from": 2760,
+				"to": 2870
+			},
+			"text": " वे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,870",
+				"to": "00:00:03,180"
+			},
+			"offsets": {
+				"from": 2870,
+				"to": 3180
+			},
+			"text": " शोक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,180",
+				"to": "00:00:03,390"
+			},
+			"offsets": {
+				"from": 3180,
+				"to": 3390
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,390",
+				"to": "00:00:03,900"
+			},
+			"offsets": {
+				"from": 3390,
+				"to": 3900
+			},
+			"text": " डूब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,900",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 3900,
+				"to": 4460
+			},
+			"text": " गए,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,460",
+				"to": "00:00:05,080"
+			},
+			"offsets": {
+				"from": 4460,
+				"to": 5080
+			},
+			"text": " विलाप"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,080",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 5080,
+				"to": 5260
+			},
+			"text": " करने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:05,970"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 5970
+			},
+			"text": " लगे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,970",
+				"to": "00:00:06,390"
+			},
+			"offsets": {
+				"from": 5970,
+				"to": 6390
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,390",
+				"to": "00:00:07,310"
+			},
+			"offsets": {
+				"from": 6390,
+				"to": 7310
+			},
+			"text": " जटायू"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,310",
+				"to": "00:00:07,460"
+			},
+			"offsets": {
+				"from": 7310,
+				"to": 7460
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,460",
+				"to": "00:00:08,050"
+			},
+			"offsets": {
+				"from": 7460,
+				"to": 8050
+			},
+			"text": " अंतिम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,050",
+				"to": "00:00:08,510"
+			},
+			"offsets": {
+				"from": 8050,
+				"to": 8510
+			},
+			"text": " संसकार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,510",
+				"to": "00:00:09,040"
+			},
+			"offsets": {
+				"from": 8510,
+				"to": 9040
+			},
+			"text": " किया,"
+		}
+	]
+}

@@ -1,0 +1,9 @@
+#!/bin/bash
+# Run something inside the render container.  Examples:
+#   tools/gdc build                              build the image once (a few minutes)
+#   tools/gdc bash                               shell inside, in /work/shorts
+#   tools/gdc bash -lc 'cd S004-ravan-tapasya && python3 build.py && python3 mix.py && bash render.sh'
+set -e
+REPO="$(cd "$(dirname "$0")/.." && pwd)"
+if [ "$1" = "build" ]; then docker compose -f "$REPO/docker/docker-compose.yml" build; exit; fi
+docker compose -f "$REPO/docker/docker-compose.yml" run --rm gdc "$@"

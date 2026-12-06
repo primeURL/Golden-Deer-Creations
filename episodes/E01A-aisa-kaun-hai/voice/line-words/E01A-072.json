@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,650"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 650
+			},
+			"text": " देवताओं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,650",
+				"to": "00:00:00,850"
+			},
+			"offsets": {
+				"from": 650,
+				"to": 850
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,850",
+				"to": "00:00:01,150"
+			},
+			"offsets": {
+				"from": 850,
+				"to": 1150
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,150",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 1150,
+				"to": 1200
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:01,700"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 1700
+			},
+			"text": " पूजन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,700",
+				"to": "00:00:02,200"
+			},
+			"offsets": {
+				"from": 1700,
+				"to": 2200
+			},
+			"text": " किया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,200",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 2200,
+				"to": 2820
+			},
+			"text": " विभीशन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:02,940"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 2940
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,940",
+				"to": "00:00:03,310"
+			},
+			"offsets": {
+				"from": 2940,
+				"to": 3310
+			},
+			"text": " लंका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,310",
+				"to": "00:00:03,430"
+			},
+			"offsets": {
+				"from": 3310,
+				"to": 3430
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,430",
+				"to": "00:00:03,930"
+			},
+			"offsets": {
+				"from": 3430,
+				"to": 3930
+			},
+			"text": " राजा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,930",
+				"to": "00:00:04,240"
+			},
+			"offsets": {
+				"from": 3930,
+				"to": 4240
+			},
+			"text": " बना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,240",
+				"to": "00:00:04,490"
+			},
+			"offsets": {
+				"from": 4240,
+				"to": 4490
+			},
+			"text": " कर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,490",
+				"to": "00:00:05,410"
+			},
+			"offsets": {
+				"from": 4490,
+				"to": 5410
+			},
+			"text": " विनिश्चिंत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,410",
+				"to": "00:00:05,600"
+			},
+			"offsets": {
+				"from": 5410,
+				"to": 5600
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,600",
+				"to": "00:00:06,280"
+			},
+			"offsets": {
+				"from": 5600,
+				"to": 6280
+			},
+			"text": " आनंदित"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:07,100"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 7100
+			},
+			"text": " हुए।"
+		}
+	]
+}

@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,380"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 380
+			},
+			"text": " कुबेर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,380",
+				"to": "00:00:00,980"
+			},
+			"offsets": {
+				"from": 380,
+				"to": 980
+			},
+			"text": " बोले,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,980",
+				"to": "00:00:01,330"
+			},
+			"offsets": {
+				"from": 980,
+				"to": 1330
+			},
+			"text": " मेरा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,330",
+				"to": "00:00:01,620"
+			},
+			"offsets": {
+				"from": 1330,
+				"to": 1620
+			},
+			"text": " सब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,620",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 1620,
+				"to": 2320
+			},
+			"text": " कुछ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:03,040"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 3040
+			},
+			"text": " तुम्हारा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,040",
+				"to": "00:00:03,280"
+			},
+			"offsets": {
+				"from": 3040,
+				"to": 3280
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,280",
+				"to": "00:00:04,480"
+			},
+			"offsets": {
+				"from": 3280,
+				"to": 4480
+			},
+			"text": " है।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,480",
+				"to": "00:00:04,740"
+			},
+			"offsets": {
+				"from": 4480,
+				"to": 4740
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,740",
+				"to": "00:00:04,950"
+			},
+			"offsets": {
+				"from": 4740,
+				"to": 4950
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,950",
+				"to": "00:00:05,460"
+			},
+			"offsets": {
+				"from": 4950,
+				"to": 5460
+			},
+			"text": " उन्होंने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,460",
+				"to": "00:00:05,810"
+			},
+			"offsets": {
+				"from": 5460,
+				"to": 5810
+			},
+			"text": " लंका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,810",
+				"to": "00:00:06,300"
+			},
+			"offsets": {
+				"from": 5810,
+				"to": 6300
+			},
+			"text": " छोड़"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,300",
+				"to": "00:00:06,980"
+			},
+			"offsets": {
+				"from": 6300,
+				"to": 6980
+			},
+			"text": " दी।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,980",
+				"to": "00:00:07,360"
+			},
+			"offsets": {
+				"from": 6980,
+				"to": 7360
+			},
+			"text": " क्यों?"
+		}
+	]
+}

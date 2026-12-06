@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,250"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 250
+			},
+			"text": " कोई"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,250",
+				"to": "00:00:00,550"
+			},
+			"offsets": {
+				"from": 250,
+				"to": 550
+			},
+			"text": " पिता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,550",
+				"to": "00:00:01,050"
+			},
+			"offsets": {
+				"from": 550,
+				"to": 1050
+			},
+			"text": " पुत्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,050",
+				"to": "00:00:01,100"
+			},
+			"offsets": {
+				"from": 1050,
+				"to": 1100
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,100",
+				"to": "00:00:01,660"
+			},
+			"offsets": {
+				"from": 1100,
+				"to": 1660
+			},
+			"text": " मृत्यू"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,660",
+				"to": "00:00:01,900"
+			},
+			"offsets": {
+				"from": 1660,
+				"to": 1900
+			},
+			"text": " नहीं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,900",
+				"to": "00:00:02,640"
+			},
+			"offsets": {
+				"from": 1900,
+				"to": 2640
+			},
+			"text": " देखेगा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,640",
+				"to": "00:00:02,880"
+			},
+			"offsets": {
+				"from": 2640,
+				"to": 2880
+			},
+			"text": " कोई"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:03,240"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 3240
+			},
+			"text": " स्त्री"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,240",
+				"to": "00:00:04,020"
+			},
+			"offsets": {
+				"from": 3240,
+				"to": 4020
+			},
+			"text": " विद्वान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,020",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 4020,
+				"to": 4580
+			},
+			"text": " होगी,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,580",
+				"to": "00:00:05,140"
+			},
+			"offsets": {
+				"from": 4580,
+				"to": 5140
+			},
+			"text": " सब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:05,500"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 5500
+			},
+			"text": " पती"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,500",
+				"to": "00:00:06,120"
+			},
+			"offsets": {
+				"from": 5500,
+				"to": 6120
+			},
+			"text": " वरता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 6960
+			},
+			"text": " होंगी."
+		}
+	]
+}

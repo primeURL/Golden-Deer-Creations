@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,020",
+				"to": "00:00:00,170"
+			},
+			"offsets": {
+				"from": 20,
+				"to": 170
+			},
+			"text": " जो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,170",
+				"to": "00:00:00,630"
+			},
+			"offsets": {
+				"from": 170,
+				"to": 630
+			},
+			"text": " सदाचारी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,630",
+				"to": "00:00:00,800"
+			},
+			"offsets": {
+				"from": 630,
+				"to": 800
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,800",
+				"to": "00:00:01,350"
+			},
+			"offsets": {
+				"from": 800,
+				"to": 1350
+			},
+			"text": " विद्वान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,350",
+				"to": "00:00:01,760"
+			},
+			"offsets": {
+				"from": 1350,
+				"to": 1760
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,760",
+				"to": "00:00:02,180"
+			},
+			"offsets": {
+				"from": 1760,
+				"to": 2180
+			},
+			"text": " समर्थ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,180",
+				"to": "00:00:02,460"
+			},
+			"offsets": {
+				"from": 2180,
+				"to": 2460
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,460",
+				"to": "00:00:02,830"
+			},
+			"offsets": {
+				"from": 2460,
+				"to": 2830
+			},
+			"text": " सबका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,830",
+				"to": "00:00:03,140"
+			},
+			"offsets": {
+				"from": 2830,
+				"to": 3140
+			},
+			"text": " भला"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,140",
+				"to": "00:00:03,570"
+			},
+			"offsets": {
+				"from": 3140,
+				"to": 3570
+			},
+			"text": " चाहे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,570",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 3570,
+				"to": 4000
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,000",
+				"to": "00:00:04,490"
+			},
+			"offsets": {
+				"from": 4000,
+				"to": 4490
+			},
+			"text": " देखने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,490",
+				"to": "00:00:04,700"
+			},
+			"offsets": {
+				"from": 4490,
+				"to": 4700
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,700",
+				"to": "00:00:05,190"
+			},
+			"offsets": {
+				"from": 4700,
+				"to": 5190
+			},
+			"text": " प्रिय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,190",
+				"to": "00:00:05,360"
+			},
+			"offsets": {
+				"from": 5190,
+				"to": 5360
+			},
+			"text": " हो,"
+		}
+	]
+}

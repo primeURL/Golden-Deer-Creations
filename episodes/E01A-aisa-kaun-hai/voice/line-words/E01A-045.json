@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 380
+			},
+			"text": " रास्ते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,380",
+				"to": "00:00:00,460"
+			},
+			"offsets": {
+				"from": 380,
+				"to": 460
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,460",
+				"to": "00:00:00,970"
+			},
+			"offsets": {
+				"from": 460,
+				"to": 970
+			},
+			"text": " गीदराज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,970",
+				"to": "00:00:01,400"
+			},
+			"offsets": {
+				"from": 970,
+				"to": 1400
+			},
+			"text": " जटाई"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,400",
+				"to": "00:00:01,730"
+			},
+			"offsets": {
+				"from": 1400,
+				"to": 1730
+			},
+			"text": " उन्हें"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,730",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 1730,
+				"to": 2680
+			},
+			"text": " रोका,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:03,170"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 3170
+			},
+			"text": " रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,170",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 3170,
+				"to": 3500
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,500",
+				"to": "00:00:04,150"
+			},
+			"offsets": {
+				"from": 3500,
+				"to": 4150
+			},
+			"text": " उन्हें"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,150",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 4150,
+				"to": 4400
+			},
+			"text": " मार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,400",
+				"to": "00:00:05,280"
+			},
+			"offsets": {
+				"from": 4400,
+				"to": 5280
+			},
+			"text": " गिराया."
+		}
+	]
+}

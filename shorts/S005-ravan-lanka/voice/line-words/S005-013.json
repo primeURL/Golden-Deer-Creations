@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,510"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 510
+			},
+			"text": " कुबेर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,510",
+				"to": "00:00:00,990"
+			},
+			"offsets": {
+				"from": 510,
+				"to": 990
+			},
+			"text": " परिवार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,990",
+				"to": "00:00:01,260"
+			},
+			"offsets": {
+				"from": 990,
+				"to": 1260
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,260",
+				"to": "00:00:01,410"
+			},
+			"offsets": {
+				"from": 1260,
+				"to": 1410
+			},
+			"text": " धन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,410",
+				"to": "00:00:01,930"
+			},
+			"offsets": {
+				"from": 1410,
+				"to": 1930
+			},
+			"text": " लेकर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,930",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 1930,
+				"to": 2500
+			},
+			"text": " कैलाश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:02,990"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 2990
+			},
+			"text": " चले"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,990",
+				"to": "00:00:03,500"
+			},
+			"offsets": {
+				"from": 2990,
+				"to": 3500
+			},
+			"text": " गए।"
+		}
+	]
+}

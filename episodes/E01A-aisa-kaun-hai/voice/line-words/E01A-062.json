@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,110"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 110
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,110",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 110,
+				"to": 600
+			},
+			"text": " पाँच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:01,140"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 1140
+			},
+			"text": " सेनापती"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,140",
+				"to": "00:00:01,640"
+			},
+			"offsets": {
+				"from": 1140,
+				"to": 1640
+			},
+			"text": " मारे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,640",
+				"to": "00:00:02,020"
+			},
+			"offsets": {
+				"from": 1640,
+				"to": 2020
+			},
+			"text": " साथ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,020",
+				"to": "00:00:02,450"
+			},
+			"offsets": {
+				"from": 2020,
+				"to": 2450
+			},
+			"text": " मंत्री"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,450",
+				"to": "00:00:03,160"
+			},
+			"offsets": {
+				"from": 2450,
+				"to": 3160
+			},
+			"text": " पुत्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,160",
+				"to": "00:00:03,850"
+			},
+			"offsets": {
+				"from": 3160,
+				"to": 3850
+			},
+			"text": " मारे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,850",
+				"to": "00:00:04,210"
+			},
+			"offsets": {
+				"from": 3850,
+				"to": 4210
+			},
+			"text": " वीर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,210",
+				"to": "00:00:04,630"
+			},
+			"offsets": {
+				"from": 4210,
+				"to": 4630
+			},
+			"text": " अक्ष"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,630",
+				"to": "00:00:05,180"
+			},
+			"offsets": {
+				"from": 4630,
+				"to": 5180
+			},
+			"text": " कुमार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,180",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 5180,
+				"to": 5260
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,260",
+				"to": "00:00:05,620"
+			},
+			"offsets": {
+				"from": 5260,
+				"to": 5620
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,620",
+				"to": "00:00:06,150"
+			},
+			"offsets": {
+				"from": 5620,
+				"to": 6150
+			},
+			"text": " कुछल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,150",
+				"to": "00:00:06,990"
+			},
+			"offsets": {
+				"from": 6150,
+				"to": 6990
+			},
+			"text": " दिया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,990",
+				"to": "00:00:07,200"
+			},
+			"offsets": {
+				"from": 6990,
+				"to": 7200
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:07,490"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 7490
+			},
+			"text": " वे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,490",
+				"to": "00:00:07,850"
+			},
+			"offsets": {
+				"from": 7490,
+				"to": 7850
+			},
+			"text": " जान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,850",
+				"to": "00:00:08,510"
+			},
+			"offsets": {
+				"from": 7850,
+				"to": 8510
+			},
+			"text": " बूच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,510",
+				"to": "00:00:08,630"
+			},
+			"offsets": {
+				"from": 8510,
+				"to": 8630
+			},
+			"text": " कर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,630",
+				"to": "00:00:09,420"
+			},
+			"offsets": {
+				"from": 8630,
+				"to": 9420
+			},
+			"text": " पकड़े"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:09,420",
+				"to": "00:00:10,000"
+			},
+			"offsets": {
+				"from": 9420,
+				"to": 10000
+			},
+			"text": " गए।"
+		}
+	]
+}

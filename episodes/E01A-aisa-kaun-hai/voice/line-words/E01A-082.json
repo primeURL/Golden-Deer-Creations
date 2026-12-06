@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,000"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 0
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,200"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 200
+			},
+			"text": " सौ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,200",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 200,
+				"to": 600
+			},
+			"text": " गुना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:01,290"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 1290
+			},
+			"text": " राजवंश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,290",
+				"to": "00:00:01,850"
+			},
+			"offsets": {
+				"from": 1290,
+				"to": 1850
+			},
+			"text": " स्थापित"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,850",
+				"to": "00:00:02,310"
+			},
+			"offsets": {
+				"from": 1850,
+				"to": 2310
+			},
+			"text": " करेंगे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,310",
+				"to": "00:00:02,680"
+			},
+			"offsets": {
+				"from": 2310,
+				"to": 2680
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,680",
+				"to": "00:00:02,960"
+			},
+			"offsets": {
+				"from": 2680,
+				"to": 2960
+			},
+			"text": " चारो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,960",
+				"to": "00:00:03,520"
+			},
+			"offsets": {
+				"from": 2960,
+				"to": 3520
+			},
+			"text": " वर्णों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,520",
+				"to": "00:00:03,640"
+			},
+			"offsets": {
+				"from": 3520,
+				"to": 3640
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,640",
+				"to": "00:00:04,120"
+			},
+			"offsets": {
+				"from": 3640,
+				"to": 4120
+			},
+			"text": " अपने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,120",
+				"to": "00:00:04,600"
+			},
+			"offsets": {
+				"from": 4120,
+				"to": 4600
+			},
+			"text": " अपने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,600",
+				"to": "00:00:04,960"
+			},
+			"offsets": {
+				"from": 4600,
+				"to": 4960
+			},
+			"text": " धर्म"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,960",
+				"to": "00:00:05,140"
+			},
+			"offsets": {
+				"from": 4960,
+				"to": 5140
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,140",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 5140,
+				"to": 6160
+			},
+			"text": " लगाएंगे।"
+		}
+	]
+}

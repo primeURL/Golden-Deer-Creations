@@ -1,0 +1,241 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 90
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,090",
+				"to": "00:00:00,590"
+			},
+			"offsets": {
+				"from": 90,
+				"to": 590
+			},
+			"text": " चित्रकूट"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,590",
+				"to": "00:00:00,700"
+			},
+			"offsets": {
+				"from": 590,
+				"to": 700
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,700",
+				"to": "00:00:00,970"
+			},
+			"offsets": {
+				"from": 700,
+				"to": 970
+			},
+			"text": " अब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,970",
+				"to": "00:00:01,430"
+			},
+			"offsets": {
+				"from": 970,
+				"to": 1430
+			},
+			"text": " आयोध्या"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,430",
+				"to": "00:00:01,510"
+			},
+			"offsets": {
+				"from": 1430,
+				"to": 1510
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,510",
+				"to": "00:00:01,960"
+			},
+			"offsets": {
+				"from": 1510,
+				"to": 1960
+			},
+			"text": " लोग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,960",
+				"to": "00:00:02,180"
+			},
+			"offsets": {
+				"from": 1960,
+				"to": 2180
+			},
+			"text": " आने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,180",
+				"to": "00:00:02,440"
+			},
+			"offsets": {
+				"from": 2180,
+				"to": 2440
+			},
+			"text": " जाने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,440",
+				"to": "00:00:02,750"
+			},
+			"offsets": {
+				"from": 2440,
+				"to": 2750
+			},
+			"text": " लगे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,750",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 2750,
+				"to": 3060
+			},
+			"text": " थे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:03,800"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 3800
+			},
+			"text": " इसलिए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,800",
+				"to": "00:00:04,280"
+			},
+			"offsets": {
+				"from": 3800,
+				"to": 4280
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,280",
+				"to": "00:00:04,590"
+			},
+			"offsets": {
+				"from": 4280,
+				"to": 4590
+			},
+			"text": " घने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,590",
+				"to": "00:00:05,030"
+			},
+			"offsets": {
+				"from": 4590,
+				"to": 5030
+			},
+			"text": " दंड"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,030",
+				"to": "00:00:05,400"
+			},
+			"offsets": {
+				"from": 5030,
+				"to": 5400
+			},
+			"text": " कारण"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,400",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 5400,
+				"to": 5580
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,580",
+				"to": "00:00:05,890"
+			},
+			"offsets": {
+				"from": 5580,
+				"to": 5890
+			},
+			"text": " चले"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,890",
+				"to": "00:00:06,400"
+			},
+			"offsets": {
+				"from": 5890,
+				"to": 6400
+			},
+			"text": " गए"
+		}
+	]
+}

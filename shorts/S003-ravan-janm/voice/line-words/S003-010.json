@@ -1,0 +1,120 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 90
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,090",
+				"to": "00:00:00,310"
+			},
+			"offsets": {
+				"from": 90,
+				"to": 310
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,310",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 310,
+				"to": 1200
+			},
+			"text": " कुम्बकरन,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:02,110"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 2110
+			},
+			"text": " शूर्पनखा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,110",
+				"to": "00:00:02,450"
+			},
+			"offsets": {
+				"from": 2110,
+				"to": 2450
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,450",
+				"to": "00:00:02,940"
+			},
+			"offsets": {
+				"from": 2450,
+				"to": 2940
+			},
+			"text": " सबसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,940",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 2940,
+				"to": 3600
+			},
+			"text": " छोटे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:04,720"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 4720
+			},
+			"text": " विभीशन"
+		}
+	]
+}

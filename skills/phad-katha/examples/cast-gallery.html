@@ -1,0 +1,21 @@
+<!doctype html><html><meta charset="utf-8"><title>phad-katha cast</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="../lib/core.js"></script><script src="../lib/puppets.js"></script><script src="../lib/sets.js"></script>
+<script src="../lib/phad-base.js"></script><script src="../lib/phad-figure.js"></script><script src="../lib/phad-cast.js"></script>
+<script src="../lib/phad-props.js"></script><script src="../lib/phad-beasts.js"></script><script src="../lib/phad-sets.js"></script>
+<body><script>
+/* Every cast preset on one sheet (stills: node ../scripts/still.cjs cast-gallery.html out 0) */
+const names = Object.keys(PH.cast), cols = 9, cw = 230, ch = 470, rows = Math.ceil(names.length / cols);
+const F = PK.Film({ width: cols * cw, height: rows * ch + 40, fps: 24, seconds: 1, grain: .04, paper: .12, vignette: 0, title: 'cast' });
+F.shot({ from: 0, to: 1, camKeys: [[0, cols * cw / 2, (rows * ch + 40) / 2, 1]], build(sh) {
+  const L = sh.layer(1);
+  PK.el('rect', { x: 0, y: 0, width: cols * cw, height: rows * ch + 40, fill: PH.C.ochre }, L);
+  names.forEach((n, i) => {
+    const cx = (i % cols) * cw + cw / 2, fy = Math.floor(i / cols) * ch + ch - 40;
+    PK.el('rect', { x: cx - cw / 2 + 6, y: fy - ch + 50, width: cw - 12, height: ch - 20, fill: i % 2 ? '#f3d27a' : '#f0c768', stroke: PH.C.red, 'stroke-width': 4 }, L);
+    const f = PH.cast[n](L, { scale: n === 'ravan' ? .58 : .66, seed: i + 1, idle: 0 }).set({ x: cx - 6, floor: fy });
+    PK.el('text', { x: cx, y: fy + 30, 'text-anchor': 'middle', 'font-family': 'Yatra One, Georgia', 'font-size': 24, fill: PH.C.redDk, text: n }, L);
+  });
+} });
+F.ready();
+</script></body></html>

@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,110"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 110
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,110",
+				"to": "00:00:00,580"
+			},
+			"offsets": {
+				"from": 110,
+				"to": 580
+			},
+			"text": " चोड़े"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,580",
+				"to": "00:00:01,000"
+			},
+			"offsets": {
+				"from": 580,
+				"to": 1000
+			},
+			"text": " कंधे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,000",
+				"to": "00:00:01,630"
+			},
+			"offsets": {
+				"from": 1000,
+				"to": 1630
+			},
+			"text": " घुटनों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,630",
+				"to": "00:00:01,890"
+			},
+			"offsets": {
+				"from": 1630,
+				"to": 1890
+			},
+			"text": " तक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,890",
+				"to": "00:00:02,300"
+			},
+			"offsets": {
+				"from": 1890,
+				"to": 2300
+			},
+			"text": " लंबी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,300",
+				"to": "00:00:03,350"
+			},
+			"offsets": {
+				"from": 2300,
+				"to": 3350
+			},
+			"text": " बुजाएं,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,350",
+				"to": "00:00:03,850"
+			},
+			"offsets": {
+				"from": 3350,
+				"to": 3850
+			},
+			"text": " शंक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,850",
+				"to": "00:00:04,250"
+			},
+			"offsets": {
+				"from": 3850,
+				"to": 4250
+			},
+			"text": " जैसी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,250",
+				"to": "00:00:05,330"
+			},
+			"offsets": {
+				"from": 4250,
+				"to": 5330
+			},
+			"text": " ग्रीवा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,330",
+				"to": "00:00:06,070"
+			},
+			"offsets": {
+				"from": 5330,
+				"to": 6070
+			},
+			"text": " बड़ी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,070",
+				"to": "00:00:06,730"
+			},
+			"offsets": {
+				"from": 6070,
+				"to": 6730
+			},
+			"text": " आखें"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,730",
+				"to": "00:00:07,060"
+			},
+			"offsets": {
+				"from": 6730,
+				"to": 7060
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,060",
+				"to": "00:00:07,460"
+			},
+			"offsets": {
+				"from": 7060,
+				"to": 7460
+			},
+			"text": " मनोहर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,460",
+				"to": "00:00:08,240"
+			},
+			"offsets": {
+				"from": 7460,
+				"to": 8240
+			},
+			"text": " चाल."
+		}
+	]
+}

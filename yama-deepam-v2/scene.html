@@ -1,0 +1,133 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>Yama Deepam - putli katha demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script>
+<body><script>
+/* Demo film for the putli-katha skill: 16 s, 3 shots.
+   1 exterior, Dhanteras night   2 the bride lights the south lamp   3 Yama comes, sees the lamp, bows, goes back */
+const { Film, M, S, FX, presets, props, POSES, walkPose } = PK;
+const F = Film({ width: 720, height: 1280, fps: 24, seconds: 16, title: 'Yama Deepam' });
+
+// ---------------------------------------------------------------- shot 1: the house at night
+F.shot({ from: 0, to: 4.6,
+  camKeys: [[0, 360, 640, 1.0], [4.6, 334, 730, 1.1, 'inOut']],
+  build(sh) {
+    const sky = sh.layer(.55), back = sh.layer(.85), act = sh.layer(1), fg = sh.layer(1.15);
+    S.sky(sky, { y1: 1100, n: 80, moon: { x: 590, y: 150, r: 26 } });
+    [[90, 0, 150, 'star'], [150, 0, 230, 'star'], [610, 0, 260, 'star'], [660, 0, 160, 'star'], [520, 0, 120, 'star']].forEach(([x, top, len, kind], i) => S.hanging(sky, { x, top: -40, len: len + 40, kind, size: 9, seed: i * 7 }));
+    sh.house = S.house(back, { x: 360, floor: 930, w: 540, h: 560, door: { inside: 'glow', w: 150, h: 300 }, doorX: 300, windowX: 480 });
+    S.floor(back, { y: 930, top: '#33271b' });
+    S.steps(act, { x: 300, floor: 990, w: 260, n: 2, h: 30 });
+    S.wallDiya(back, { x: 175, y: 700, s: .7 }); S.wallDiya(back, { x: 575, y: 700, s: .7 });
+    sh.south = S.diya(act, { x: 186, y: 960, s: 1.05, lit: false, dir: 1 });
+    S.rangoli(act, { x: 380, y: 1090, rx: 230, ry: 44 });
+    S.diyaRow(fg, { x0: -40, x1: 760, y: 1215, n: 10, s: 1.2 });
+    S.plant(act, { x: 640, floor: 1000, kind: 'tulsi' });
+    FX.motes(act, { x0: 120, x1: 600, y0: 520, y1: 1000, n: 22 });
+  },
+});
+
+// ---------------------------------------------------------------- shot 2: lighting the lamp that faces south
+F.shot({ from: 4.6, to: 9.6, transition: 'fade', tdur: .45,
+  camKeys: [[0, 320, 820, 1.28], [5, 300, 850, 1.42, 'inOut']],
+  build(sh) {
+    const back = sh.layer(.86), act = sh.layer(1), fg = sh.layer(1.12);
+    S.wall(back, { y1: 1000 }); S.band(back, { y: 600 });
+    sh.door = S.door(back, { x: 610, floor: 1000, w: 200, h: 420, inside: 'glow' });
+    S.wallDiya(back, { x: 140, y: 780, s: .7 });
+    S.floor(back, { y: 1000 });
+    S.steps(act, { x: 470, floor: 1060, w: 400, n: 2, h: 28 });
+    S.rangoli(act, { x: 300, y: 1150, rx: 260, ry: 50 });
+    sh.south = S.diya(act, { x: 318, y: 1004, s: 1.1, lit: false, dir: 1, r: 150, op: .9 });
+    sh.bride = presets.bride({ scale: 1.5, lower: 'kneel', seed: 11 }).addTo(act).set({ x: 182, floor: 1060 });
+    sh.bride.hold('handF', props.taper(false), { at: [1, 10] });
+    sh.bride.pose({ gripF: 'hold' });
+    sh.tflame = FX.flameOn(act, sh.bride, 'handF', [1, 32], { s: .5, r: 70 });
+    sh.bloom = FX.glow(fg, { x: 348, y: 960, r: 330, kind: 'soft', op: 0, flicker: 5 });
+    S.diyaRow(fg, { x0: -60, x1: 780, y: 1240, n: 9, s: 1.3 });
+    FX.motes(act, { x0: 150, x1: 520, y0: 700, y1: 1050, n: 18, seed: 9 });
+  },
+  update(sh, t) {
+    const B = sh.bride;
+    const reach = M.seg(t, .8, 2.4) * (1 - M.seg(t, 2.95, 3.8));
+    const pray = M.seg(t, 3.7, 4.5);
+    const rest = [262 + 4 * Math.sin(t * 1.1), 880 + 3 * Math.sin(t * 1.4)];
+    const wick = [318 + 29 * 1.1, 1004 - 13 * 1.1];
+    const settle = t > 2.4 ? 3 * Math.sin((t - 2.4) * 13) * Math.exp(-(t - 2.4) * 5) : 0;
+    B.pose({ torso: M.mix(4, 17, reach) - 3 * pray, head: M.mix(2, 13, M.seg(t, .7, 1.6)) - 4 * pray, look: [.5, .7], eye: M.mix(1, .14, pray), brow: .2 * pray });
+    if (pray < .5) {
+      B.reach('F', [M.mix(rest[0], wick[0] - 2, reach), M.mix(rest[1], wick[1] - 4, reach) + settle], { end: [1, 87] });
+      B.pose({ upperB: 22, lowerB: 34, gripB: 'open' });
+    } else {
+      B.pose(M.lerp({ upperF: 30, lowerF: 60 }, { upperF: 18, lowerF: 118, handF: 30 }, M.seg(pray, .5, 1)));
+      B.pose({ upperB: M.mix(22, 14, pray), lowerB: M.mix(34, 120, pray), handB: 30 * pray, gripB: pray > .8 ? 'flat' : 'open' });
+    }
+    // the taper flame rides the stick tip (upright, in world space)
+    const tl = 1 - M.seg(t, 3.4, 3.7);
+    sh.tflame.level = tl;
+    // ignition
+    const lit = M.seg(t, 2.55, 2.85, 'out');
+    sh.south.light(lit);
+    sh.bloom.base = .85 * lit;
+  },
+});
+
+// ---------------------------------------------------------------- shot 3: Yama comes, sees the lamp, bows, turns back
+F.shot({ from: 9.6, to: 16, transition: 'fade', tdur: .5,
+  camKeys: [[0, 380, 700, 1.05], [3.2, 360, 720, 1.1], [6.4, 360, 690, 1.04, 'inOut']],
+  build(sh) {
+    const back = sh.layer(.88), shad = sh.layer(.88), act = sh.layer(1), fg = sh.layer(1.14);
+    S.wall(back, { y1: 1000, mid: '#1d554d' }); S.band(back, { y: 420 });
+    S.niche(back, { x: 600, y: 760, w: 96, h: 200 });
+    sh.door = S.door(back, { x: 250, floor: 1000, w: 230, h: 470, inside: 'glow' });
+    S.floor(back, { y: 1000 });
+    sh.shadL = shad;
+    S.steps(act, { x: 250, floor: 1062, w: 360, n: 2, h: 30 });
+    sh.south = S.diya(act, { x: 150, y: 1003, s: 1.4, lit: true, dir: 1, r: 190, op: 1 });
+    S.plant(act, { x: 650, floor: 1062, kind: 'reeds' });
+    sh.yama = presets.yama({ scale: 1.55, facing: -1, seed: 3 }).addTo(act).set({ x: 900, floor: 1150 });
+    sh.yama.hold('handF', props.noose(), { at: [1, 10] });
+    sh.yama.hold('handB', props.mace(), { at: [0, 10], upright: 0 });
+    sh.yama.pose({ gripF: 'hold', gripB: 'hold' });
+    sh.yshadow = sh.yama.shadow({ layer: shad, x: y => y.x - 150, y: y => y.y - 250, sx: 1.6, sy: 1.6, opacity: () => sh.shadowOp ?? 0, blur: 9, skew: () => -6 });
+    S.diyaRow(fg, { x0: -40, x1: 770, y: 1238, n: 9, s: 1.3, seed: 4 });
+    FX.motes(act, { x0: 60, x1: 640, y0: 600, y1: 1080, n: 20, seed: 2 });
+    sh.cold = FX.tint(fg, '#4a8fa0', 'soft-light', 0);
+  },
+  update(sh, t) {
+    const Y = sh.yama;
+    // walk in (right -> left), stop, look, bow, turn, walk out
+    const xin = M.keys(t, [[0, 900], [2.7, 470, 'out']]);
+    const xout = M.keys(t, [[4.7, 470], [6.4, 820, 'in']]);
+    const x = t < 4.7 ? xin : xout;
+    const walking = t < 2.7 || t > 4.7;
+    const phase = t < 4.7 ? (900 - xin) / 150 : (xout - 470) / 150 + 3;
+    const turn = M.seg(t, 4.2, 4.75);
+    Y.set({ x, facing: M.mix(-1, 1, turn) });
+    const bow = M.env(t, 3.0, 3.6, 3.9, 4.3);
+    if (walking) Y.pose(Object.assign(walkPose(phase, { stride: 18, armF: 34, armB: 10 }), { lowerF: 52, lowerB: 70 }));
+    else Y.pose({ thighF: 2, shinF: 0, footF: 0, thighB: -2, shinB: 0, footB: 0, upperF: M.mix(34, 18, bow), lowerF: M.mix(52, 30, bow), upperB: 10, lowerB: 70 });
+    Y.pose({ torso: 3 + 14 * bow, head: M.mix(0, 10, M.seg(t, 2.5, 3.0)) + 14 * bow - 10 * turn, look: [.8, .5], eye: 1 - .5 * bow });
+    Y.set({ y: Y._floor - Y.floorOffset() * Y.s + (walking ? walkPose.bob(phase) * Y.s : 0) });
+    // shadow arrives first, fades as he leaves
+    sh.shadowOp = .55 * M.seg(t, 0, 1.4) * (1 - M.seg(t, 5.2, 6.2));
+    sh.cold.setAttribute('opacity', .22 * M.env(t, .2, 1.6, 4.4, 5.8));
+  },
+});
+
+
+F.captions([
+  [0.35, 2.3, 'Dhanteras ki raat,', { y: .13, size: 36 }],
+  [2.4, 4.55, 'ghar ke bahar ek *diya*', { y: .13, size: 36 }],
+  [5.1, 9.3, 'dakshin ki taraf *jalta* hai.', { y: .2, size: 36 }],
+  [10.0, 12.6, 'Kehte hain, uski lau dekh kar', { y: .16, size: 34 }],
+  [12.8, 15.5, '*Yamraj* laut jaate hain.', { y: .16, size: 38 }],
+]);
+F.fade([[0, 1], [.5, 0], [15.4, 0], [16, 1]]);
+F.warm([[0, 0], [7.1, 0], [7.6, .16], [9.6, .12], [16, .1]]);
+// sound cues for scripts/score.py
+F.cue(0, 'drone', 1, { dur: 16 }); F.cue(0, 'night', .8, { dur: 16 });
+F.cue(.2, 'swell', .6); F.cue(7.15, 'bell', 1); F.cue(7.2, 'shimmer', .7);
+F.cue(9.7, 'boom', .8); [10.3, 10.9, 11.5, 12.1].forEach(t => F.cue(t, 'step', .55));
+F.cue(13.0, 'bell', .6); F.cue(14.1, 'drum', .7); F.cue(15.2, 'swell', .5);
+F.ready();
+</script></body></html>

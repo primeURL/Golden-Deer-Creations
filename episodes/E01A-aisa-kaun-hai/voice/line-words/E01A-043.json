@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 300
+			},
+			"text": " मारीच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,490"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 490
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,490",
+				"to": "00:00:00,950"
+			},
+			"offsets": {
+				"from": 490,
+				"to": 950
+			},
+			"text": " बार-बार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,950",
+				"to": "00:00:02,320"
+			},
+			"offsets": {
+				"from": 950,
+				"to": 2320
+			},
+			"text": " रूका।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,320",
+				"to": "00:00:02,590"
+			},
+			"offsets": {
+				"from": 2320,
+				"to": 2590
+			},
+			"text": " उस"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,590",
+				"to": "00:00:03,230"
+			},
+			"offsets": {
+				"from": 2590,
+				"to": 3230
+			},
+			"text": " बलवान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,230",
+				"to": "00:00:03,370"
+			},
+			"offsets": {
+				"from": 3230,
+				"to": 3370
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,370",
+				"to": "00:00:03,780"
+			},
+			"offsets": {
+				"from": 3370,
+				"to": 3780
+			},
+			"text": " बैर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,780",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 3780,
+				"to": 4640
+			},
+			"text": " ठीक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 5560
+			},
+			"text": " नहीं।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:05,800"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 5800
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,800",
+				"to": "00:00:06,280"
+			},
+			"offsets": {
+				"from": 5800,
+				"to": 6280
+			},
+			"text": " रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,280",
+				"to": "00:00:06,520"
+			},
+			"offsets": {
+				"from": 6280,
+				"to": 6520
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,520",
+				"to": "00:00:06,760"
+			},
+			"offsets": {
+				"from": 6520,
+				"to": 6760
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,760",
+				"to": "00:00:06,940"
+			},
+			"offsets": {
+				"from": 6760,
+				"to": 6940
+			},
+			"text": " न"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,940",
+				"to": "00:00:07,520"
+			},
+			"offsets": {
+				"from": 6940,
+				"to": 7520
+			},
+			"text": " सुनी।"
+		}
+	]
+}

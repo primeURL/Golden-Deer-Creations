@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 300
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,540"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 540
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,540",
+				"to": "00:00:00,780"
+			},
+			"offsets": {
+				"from": 540,
+				"to": 780
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,780",
+				"to": "00:00:01,080"
+			},
+			"offsets": {
+				"from": 780,
+				"to": 1080
+			},
+			"text": " बान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,080",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 1080,
+				"to": 1200
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:01,520"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 1520
+			},
+			"text": " उसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,520",
+				"to": "00:00:01,860"
+			},
+			"offsets": {
+				"from": 1520,
+				"to": 1860
+			},
+			"text": " गिरा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,860",
+				"to": "00:00:02,550"
+			},
+			"offsets": {
+				"from": 1860,
+				"to": 2550
+			},
+			"text": " दिया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,550",
+				"to": "00:00:02,790"
+			},
+			"offsets": {
+				"from": 2550,
+				"to": 2790
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,790",
+				"to": "00:00:03,190"
+			},
+			"offsets": {
+				"from": 2790,
+				"to": 3190
+			},
+			"text": " राज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,190",
+				"to": "00:00:04,030"
+			},
+			"offsets": {
+				"from": 3190,
+				"to": 4030
+			},
+			"text": " सुगरीव"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,030",
+				"to": "00:00:04,320"
+			},
+			"offsets": {
+				"from": 4030,
+				"to": 4320
+			},
+			"text": " खो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,320",
+				"to": "00:00:04,880"
+			},
+			"offsets": {
+				"from": 4320,
+				"to": 4880
+			},
+			"text": " दिया."
+		}
+	]
+}

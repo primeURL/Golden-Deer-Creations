@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,500"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 500
+			},
+			"text": " ब्रह्मा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,500",
+				"to": "00:00:00,550"
+			},
+			"offsets": {
+				"from": 500,
+				"to": 550
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,550",
+				"to": "00:00:01,100"
+			},
+			"offsets": {
+				"from": 550,
+				"to": 1100
+			},
+			"text": " वर्दान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,100",
+				"to": "00:00:01,180"
+			},
+			"offsets": {
+				"from": 1100,
+				"to": 1180
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,180",
+				"to": "00:00:01,320"
+			},
+			"offsets": {
+				"from": 1180,
+				"to": 1320
+			},
+			"text": " वे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,320",
+				"to": "00:00:01,950"
+			},
+			"offsets": {
+				"from": 1320,
+				"to": 1950
+			},
+			"text": " ब्रह्मपाश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,950",
+				"to": "00:00:02,140"
+			},
+			"offsets": {
+				"from": 1950,
+				"to": 2140
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,140",
+				"to": "00:00:02,500"
+			},
+			"offsets": {
+				"from": 2140,
+				"to": 2500
+			},
+			"text": " छूट"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,500",
+				"to": "00:00:02,810"
+			},
+			"offsets": {
+				"from": 2500,
+				"to": 2810
+			},
+			"text": " चुके"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,810",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 2810,
+				"to": 3000
+			},
+			"text": " थे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:03,510"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 3510
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,510",
+				"to": "00:00:03,810"
+			},
+			"offsets": {
+				"from": 3510,
+				"to": 3810
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,810",
+				"to": "00:00:04,890"
+			},
+			"offsets": {
+				"from": 3810,
+				"to": 4890
+			},
+			"text": " राक्षसों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,890",
+				"to": "00:00:05,070"
+			},
+			"offsets": {
+				"from": 4890,
+				"to": 5070
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,070",
+				"to": "00:00:05,970"
+			},
+			"offsets": {
+				"from": 5070,
+				"to": 5970
+			},
+			"text": " बांधना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,970",
+				"to": "00:00:06,330"
+			},
+			"offsets": {
+				"from": 5970,
+				"to": 6330
+			},
+			"text": " सह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,330",
+				"to": "00:00:06,880"
+			},
+			"offsets": {
+				"from": 6330,
+				"to": 6880
+			},
+			"text": " लिया"
+		}
+	]
+}

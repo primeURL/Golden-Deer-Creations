@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,480"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 480
+			},
+			"text": " ब्राम्मण"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,480",
+				"to": "00:00:00,920"
+			},
+			"offsets": {
+				"from": 480,
+				"to": 920
+			},
+			"text": " पड़े"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,920",
+				"to": "00:00:01,040"
+			},
+			"offsets": {
+				"from": 920,
+				"to": 1040
+			},
+			"text": " तो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,040",
+				"to": "00:00:01,560"
+			},
+			"offsets": {
+				"from": 1040,
+				"to": 1560
+			},
+			"text": " विद्वान"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,560",
+				"to": "00:00:01,860"
+			},
+			"offsets": {
+				"from": 1560,
+				"to": 1860
+			},
+			"text": " हो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,860",
+				"to": "00:00:02,360"
+			},
+			"offsets": {
+				"from": 1860,
+				"to": 2360
+			},
+			"text": " क्षत्रिय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,360",
+				"to": "00:00:02,950"
+			},
+			"offsets": {
+				"from": 2360,
+				"to": 2950
+			},
+			"text": " प्रत्वी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,950",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 2950,
+				"to": 3020
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:03,370"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 3370
+			},
+			"text": " राज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,370",
+				"to": "00:00:04,140"
+			},
+			"offsets": {
+				"from": 3370,
+				"to": 4140
+			},
+			"text": " पाए,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,140",
+				"to": "00:00:04,560"
+			},
+			"offsets": {
+				"from": 4140,
+				"to": 4560
+			},
+			"text": " वैश्य"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,560",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 4560,
+				"to": 4680
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:05,340"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 5340
+			},
+			"text": " व्यापार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,340",
+				"to": "00:00:05,520"
+			},
+			"offsets": {
+				"from": 5340,
+				"to": 5520
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,520",
+				"to": "00:00:05,940"
+			},
+			"offsets": {
+				"from": 5520,
+				"to": 5940
+			},
+			"text": " लाब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,940",
+				"to": "00:00:06,060"
+			},
+			"offsets": {
+				"from": 5940,
+				"to": 6060
+			},
+			"text": " हो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,060",
+				"to": "00:00:06,300"
+			},
+			"offsets": {
+				"from": 6060,
+				"to": 6300
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,300",
+				"to": "00:00:06,960"
+			},
+			"offsets": {
+				"from": 6300,
+				"to": 6960
+			},
+			"text": " शूद्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,960",
+				"to": "00:00:07,200"
+			},
+			"offsets": {
+				"from": 6960,
+				"to": 7200
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:08,100"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 8100
+			},
+			"text": " प्रतिष्ठा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,100",
+				"to": "00:00:08,640"
+			},
+			"offsets": {
+				"from": 8100,
+				"to": 8640
+			},
+			"text": " पाए."
+		}
+	]
+}

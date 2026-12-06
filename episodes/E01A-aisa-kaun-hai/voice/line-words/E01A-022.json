@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,490"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 490
+			},
+			"text": " क्रोध"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,490",
+				"to": "00:00:00,710"
+			},
+			"offsets": {
+				"from": 490,
+				"to": 710
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,710",
+				"to": "00:00:01,190"
+			},
+			"offsets": {
+				"from": 710,
+				"to": 1190
+			},
+			"text": " प्रलय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,190",
+				"to": "00:00:01,330"
+			},
+			"offsets": {
+				"from": 1190,
+				"to": 1330
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,330",
+				"to": "00:00:02,150"
+			},
+			"offsets": {
+				"from": 1330,
+				"to": 2150
+			},
+			"text": " अगनी,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,150",
+				"to": "00:00:02,650"
+			},
+			"offsets": {
+				"from": 2150,
+				"to": 2650
+			},
+			"text": " क्षमा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,650",
+				"to": "00:00:02,860"
+			},
+			"offsets": {
+				"from": 2650,
+				"to": 2860
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,860",
+				"to": "00:00:03,600"
+			},
+			"offsets": {
+				"from": 2860,
+				"to": 3600
+			},
+			"text": " धर्ती,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,600",
+				"to": "00:00:04,500"
+			},
+			"offsets": {
+				"from": 3600,
+				"to": 4500
+			},
+			"text": " त्याग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,500",
+				"to": "00:00:04,680"
+			},
+			"offsets": {
+				"from": 4500,
+				"to": 4680
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,680",
+				"to": "00:00:05,670"
+			},
+			"offsets": {
+				"from": 4680,
+				"to": 5670
+			},
+			"text": " कुबेर,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,670",
+				"to": "00:00:06,290"
+			},
+			"offsets": {
+				"from": 5670,
+				"to": 6290
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,290",
+				"to": "00:00:06,650"
+			},
+			"offsets": {
+				"from": 6290,
+				"to": 6650
+			},
+			"text": " सत्य"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,650",
+				"to": "00:00:07,010"
+			},
+			"offsets": {
+				"from": 6650,
+				"to": 7010
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,010",
+				"to": "00:00:07,490"
+			},
+			"offsets": {
+				"from": 7010,
+				"to": 7490
+			},
+			"text": " मानो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,490",
+				"to": "00:00:08,640"
+			},
+			"offsets": {
+				"from": 7490,
+				"to": 8640
+			},
+			"text": " दूसरे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,640",
+				"to": "00:00:10,440"
+			},
+			"offsets": {
+				"from": 8640,
+				"to": 10440
+			},
+			"text": " धर्मराज।"
+		}
+	]
+}

@@ -1,0 +1,33 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>New Phad short</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script>
+<script src="lib/phad-base.js"></script><script src="lib/phad-figure.js"></script><script src="lib/phad-cast.js"></script>
+<script src="lib/phad-props.js"></script><script src="lib/phad-beasts.js"></script><script src="lib/phad-sets.js"></script>
+<body><script>
+/* phad-katha starter, 9:16 Short (720x1280). The window is x 30..690, y 40..1040; captions sit in the red band below.
+   Replace this one shot with your shot table. Read reference/api.md first. */
+const { M } = PK;
+const { C, S, FX, cast, props, POSES, frame, beasts } = PH;
+const F = PH.Film({ format: 'short', seconds: 6, title: 'New Phad short' });
+
+F.shot({ from: 0, to: 6,
+  camKeys: [[0, 360, 620, 1.0], [6, 360, 640, 1.08, 'inOut']],
+  build(sh) {
+    const back = sh.layer(.85), act = sh.layer(1);
+    S.wall(back, { band: 300, sprigs: 20, sy0: 360, sy1: 820 });
+    S.ground(back, { y: 900, color: C.green, flowers: 12 });
+    sh.ram = cast.ram(act, { scale: .95 }).set({ x: 250, floor: 960 });
+    sh.sita = cast.sita(act, { scale: .85, facing: -1 }).set({ x: 480, floor: 960 });
+    frame(sh, { tag: 'RAMAYANA' });            // always last in build
+  },
+  update(sh, t) {
+    sh.ram.pose(M.lerp(POSES.stand, POSES.bless, M.seg(t, 1, 2)));
+    sh.sita.pose(M.lerp(POSES.stand, POSES.namaste, M.seg(t, 2, 3)));
+    sh.sita.speak(t > 3.4 && t < 5.2);
+  },
+});
+F.captions([[0.5, 5.6, 'Yahan aapki *pehli* line.']]);
+F.fade([[0, 1], [.5, 0], [5.5, 0], [6, 1]]);
+F.cue(0, 'drone', 1, { dur: 6 }); F.cue(1, 'bell', .7);
+F.ready();
+</script></body></html>

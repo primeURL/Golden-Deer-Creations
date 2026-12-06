@@ -1,0 +1,118 @@
+{
+ "seconds": 20,
+ "fps": 24,
+ "cues": [
+  {
+   "t": 0,
+   "type": "drone",
+   "gain": 1,
+   "dur": 20
+  },
+  {
+   "t": 0.2,
+   "type": "swell",
+   "gain": 0.7
+  },
+  {
+   "t": 0.6,
+   "type": "bell",
+   "gain": 0.7
+  },
+  {
+   "t": 4.3,
+   "type": "bell",
+   "gain": 0.6
+  },
+  {
+   "t": 6.2,
+   "type": "step",
+   "gain": 0.5
+  },
+  {
+   "t": 6.8,
+   "type": "step",
+   "gain": 0.5
+  },
+  {
+   "t": 7.4,
+   "type": "step",
+   "gain": 0.5
+  },
+  {
+   "t": 8,
+   "type": "step",
+   "gain": 0.5
+  },
+  {
+   "t": 9.6,
+   "type": "drum",
+   "gain": 0.4
+  },
+  {
+   "t": 10.2,
+   "type": "drum",
+   "gain": 0.47000000000000003
+  },
+  {
+   "t": 10.8,
+   "type": "drum",
+   "gain": 0.54
+  },
+  {
+   "t": 11.3,
+   "type": "drum",
+   "gain": 0.6100000000000001
+  },
+  {
+   "t": 11.7,
+   "type": "drum",
+   "gain": 0.68
+  },
+  {
+   "t": 12.1,
+   "type": "drum",
+   "gain": 0.75
+  },
+  {
+   "t": 12.4,
+   "type": "drum",
+   "gain": 0.8200000000000001
+  },
+  {
+   "t": 12.8,
+   "type": "boom",
+   "gain": 1
+  },
+  {
+   "t": 12.82,
+   "type": "hit",
+   "gain": 0.8
+  },
+  {
+   "t": 12.9,
+   "type": "shimmer",
+   "gain": 0.9
+  },
+  {
+   "t": 15.3,
+   "type": "flute",
+   "gain": 0.6,
+   "dur": 4
+  },
+  {
+   "t": 18.9,
+   "type": "bell",
+   "gain": 0.8
+  },
+  {
+   "t": 19,
+   "type": "shimmer",
+   "gain": 0.6
+  },
+  {
+   "t": 19.1,
+   "type": "swell",
+   "gain": 0.5
+  }
+ ]
+}

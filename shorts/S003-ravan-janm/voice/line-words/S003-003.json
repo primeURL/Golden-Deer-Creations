@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 300
+			},
+			"text": " पिता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,500"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 500
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,500",
+				"to": "00:00:00,770"
+			},
+			"offsets": {
+				"from": 500,
+				"to": 770
+			},
+			"text": " कहा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,770",
+				"to": "00:00:01,310"
+			},
+			"offsets": {
+				"from": 770,
+				"to": 1310
+			},
+			"text": " रिशी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,310",
+				"to": "00:00:01,890"
+			},
+			"offsets": {
+				"from": 1310,
+				"to": 1890
+			},
+			"text": " विश्रवा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,890",
+				"to": "00:00:01,980"
+			},
+			"offsets": {
+				"from": 1890,
+				"to": 1980
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,980",
+				"to": "00:00:02,450"
+			},
+			"offsets": {
+				"from": 1980,
+				"to": 2450
+			},
+			"text": " विवाह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,450",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 2450,
+				"to": 2980
+			},
+			"text": " करो,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:03,940"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 3940
+			},
+			"text": " तुम्हारे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,940",
+				"to": "00:00:04,590"
+			},
+			"offsets": {
+				"from": 3940,
+				"to": 4590
+			},
+			"text": " बेटे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,590",
+				"to": "00:00:05,380"
+			},
+			"offsets": {
+				"from": 4590,
+				"to": 5380
+			},
+			"text": " ताकतवर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,380",
+				"to": "00:00:06,240"
+			},
+			"offsets": {
+				"from": 5380,
+				"to": 6240
+			},
+			"text": " होंगे।"
+		}
+	]
+}

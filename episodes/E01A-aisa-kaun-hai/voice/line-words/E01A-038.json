@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,420"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 420
+			},
+			"text": " अगस्त"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,420",
+				"to": "00:00:00,460"
+			},
+			"offsets": {
+				"from": 420,
+				"to": 460
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,460",
+				"to": "00:00:00,690"
+			},
+			"offsets": {
+				"from": 460,
+				"to": 690
+			},
+			"text": " कहने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,690",
+				"to": "00:00:00,790"
+			},
+			"offsets": {
+				"from": 690,
+				"to": 790
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,790",
+				"to": "00:00:01,170"
+			},
+			"offsets": {
+				"from": 790,
+				"to": 1170
+			},
+			"text": " इंद्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,170",
+				"to": "00:00:01,250"
+			},
+			"offsets": {
+				"from": 1170,
+				"to": 1250
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,250",
+				"to": "00:00:01,680"
+			},
+			"offsets": {
+				"from": 1250,
+				"to": 1680
+			},
+			"text": " धनुश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,680",
+				"to": "00:00:02,220"
+			},
+			"offsets": {
+				"from": 1680,
+				"to": 2220
+			},
+			"text": " लिया"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,220",
+				"to": "00:00:02,570"
+			},
+			"offsets": {
+				"from": 2220,
+				"to": 2570
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,570",
+				"to": "00:00:03,490"
+			},
+			"offsets": {
+				"from": 2570,
+				"to": 3490
+			},
+			"text": " खडग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,490",
+				"to": "00:00:03,650"
+			},
+			"offsets": {
+				"from": 3490,
+				"to": 3650
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,650",
+				"to": "00:00:03,980"
+			},
+			"offsets": {
+				"from": 3650,
+				"to": 3980
+			},
+			"text": " दो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,980",
+				"to": "00:00:04,720"
+			},
+			"offsets": {
+				"from": 3980,
+				"to": 4720
+			},
+			"text": " तरकश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,720",
+				"to": "00:00:05,210"
+			},
+			"offsets": {
+				"from": 4720,
+				"to": 5210
+			},
+			"text": " जिनके"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,210",
+				"to": "00:00:05,700"
+			},
+			"offsets": {
+				"from": 5210,
+				"to": 5700
+			},
+			"text": " बाण"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,700",
+				"to": "00:00:06,040"
+			},
+			"offsets": {
+				"from": 5700,
+				"to": 6040
+			},
+			"text": " कभी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,040",
+				"to": "00:00:06,510"
+			},
+			"offsets": {
+				"from": 6040,
+				"to": 6510
+			},
+			"text": " खत्म"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,510",
+				"to": "00:00:06,890"
+			},
+			"offsets": {
+				"from": 6510,
+				"to": 6890
+			},
+			"text": " नहीं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,890",
+				"to": "00:00:07,230"
+			},
+			"offsets": {
+				"from": 6890,
+				"to": 7230
+			},
+			"text": " होते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,230",
+				"to": "00:00:08,320"
+			},
+			"offsets": {
+				"from": 7230,
+				"to": 8320
+			},
+			"text": " थे।"
+		}
+	]
+}

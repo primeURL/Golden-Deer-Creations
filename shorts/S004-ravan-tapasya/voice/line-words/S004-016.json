@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,240"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 240
+			},
+			"text": " उसके"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,240",
+				"to": "00:00:00,520"
+			},
+			"offsets": {
+				"from": 240,
+				"to": 520
+			},
+			"text": " मूँ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,520",
+				"to": "00:00:00,600"
+			},
+			"offsets": {
+				"from": 520,
+				"to": 600
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,600",
+				"to": "00:00:01,000"
+			},
+			"offsets": {
+				"from": 600,
+				"to": 1000
+			},
+			"text": " निकला,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,920",
+				"to": "00:00:01,920"
+			},
+			"offsets": {
+				"from": 1920,
+				"to": 1920
+			},
+			"text": " मैं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,920",
+				"to": "00:00:01,970"
+			},
+			"offsets": {
+				"from": 1920,
+				"to": 1970
+			},
+			"text": " बरसों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,970",
+				"to": "00:00:02,280"
+			},
+			"offsets": {
+				"from": 1970,
+				"to": 2280
+			},
+			"text": " तक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,280",
+				"to": "00:00:02,710"
+			},
+			"offsets": {
+				"from": 2280,
+				"to": 2710
+			},
+			"text": " सोता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,710",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 2710,
+				"to": 4000
+			},
+			"text": " रहूं।"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,560",
+				"to": "00:00:04,640"
+			},
+			"offsets": {
+				"from": 4560,
+				"to": 4640
+			},
+			"text": " ब्रह्मा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,640",
+				"to": "00:00:05,350"
+			},
+			"offsets": {
+				"from": 4640,
+				"to": 5350
+			},
+			"text": " बोले,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,350",
+				"to": "00:00:06,380"
+			},
+			"offsets": {
+				"from": 5350,
+				"to": 6380
+			},
+			"text": " तथास्तु।"
+		}
+	]
+}

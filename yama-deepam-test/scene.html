@@ -1,0 +1,203 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Yama Deepam - rod puppet test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#0b0a07;overflow:hidden}
+#stage{position:absolute;width:720px;height:1280px;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--scale,1));overflow:hidden;background:#1d2a24}
+svg{position:absolute;inset:0;width:720px;height:1280px}
+.ink{stroke:#2a1a10;stroke-width:3;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.thin{stroke:#2a1a10;stroke-width:1.6;vector-effect:non-scaling-stroke}
+.gold{stroke:#d9a441;stroke-width:2.2;fill:none;vector-effect:non-scaling-stroke}
+.screen{mix-blend-mode:screen}
+#caption{position:absolute;left:0;right:0;top:250px;text-align:center;font:500 34px/1.2 Cinzel,"Trajan Pro",Georgia,serif;font-variant:small-caps;letter-spacing:.06em;color:#f6ead0;text-shadow:0 0 10px #0008,0 2px 3px #000a}
+#caption b{font-weight:700;color:#8fe3d2;text-shadow:0 0 12px #5fd0bb88,0 2px 3px #000a}
+</style>
+<main id="stage">
+<svg viewBox="0 0 720 1280" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173a35"/><stop offset=".55" stop-color="#22564c"/><stop offset="1" stop-color="#1c463e"/></linearGradient>
+ <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2c1d"/><stop offset="1" stop-color="#17110b"/></linearGradient>
+ <linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbeec4"/><stop offset="1" stop-color="#e9c779"/></linearGradient>
+ <linearGradient id="clay" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b4512b"/><stop offset="1" stop-color="#6d2a14"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#ffcf73" stop-opacity=".95"/><stop offset=".35" stop-color="#ff9e3d" stop-opacity=".35"/><stop offset="1" stop-color="#ff9e3d" stop-opacity="0"/></radialGradient>
+ <radialGradient id="doorglow"><stop offset="0" stop-color="#ffe6a6" stop-opacity=".55"/><stop offset="1" stop-color="#ffe6a6" stop-opacity="0"/></radialGradient>
+ <radialGradient id="vig" cx=".5" cy=".55" r=".75"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#050402" stop-opacity=".85"/></radialGradient>
+ <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff6a1a"/><stop offset=".45" stop-color="#ffb43c"/><stop offset="1" stop-color="#fff3c4"/></linearGradient>
+ <filter id="blur6" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+ <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence id="turb" type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="1"/><feColorMatrix type="saturate" values="0"/></filter>
+ <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="4" seed="7"/><feColorMatrix type="saturate" values="0"/></filter>
+ <!-- one clay diya, facing right; wick tip at (14,-10) -->
+ <g id="diya"><path class="ink" fill="url(#clay)" d="M-22,-8 Q-20,8 0,9 Q18,8 24,-8 L16,-10 Q14,-6 0,-5 Q-14,-6 -22,-8Z"/><path d="M-18,-6 Q0,-1 20,-8" class="gold" stroke-width="1.4"/></g>
+ <path id="flm" fill="url(#flame)" d="M0,0 Q-6,-6 -3,-14 Q0,-20 0,-26 Q4,-18 5,-12 Q7,-5 0,0Z"/>
+</defs>
+
+<g id="cam">
+ <!-- WALL -->
+ <rect x="-240" width="1200" height="905" fill="url(#wall)"/>
+ <path d="M0,140 Q180,180 360,150 Q540,120 720,165" fill="none" stroke="#0d1f1b" stroke-width="1.5"/>
+ <g id="fairy"></g>
+ <rect x="-240" y="372" width="1200" height="5" fill="#c99a3c"/><rect x="-240" y="392" width="1200" height="2" fill="#c99a3c" opacity=".7"/>
+ <path id="zig" fill="none" stroke="#d6a948" stroke-width="1.6"/>
+ <!-- niches -->
+ <g id="niches"></g>
+ <!-- YAMA SHADOW (behind door, on wall) -->
+ <g id="yamaW" transform="translate(600,905)"><g id="yama" fill="#05110d" filter="url(#blur6)" opacity="0">
+  <path d="M-62,0 L-48,-205 L-78,-305 Q-72,-336 -40,-338 L40,-338 Q72,-336 78,-305 L50,-205 L62,0 L14,0 L0,-120 L-14,0Z"/>
+  <ellipse cx="0" cy="-370" rx="31" ry="35"/>
+  <path d="M-30,-392 L-38,-446 L-17,-424 L0,-470 L17,-424 L38,-446 L30,-392Z"/>
+  <path d="M-30,-372 Q-70,-380 -82,-410 Q-60,-392 -32,-392Z M30,-372 Q70,-380 82,-410 Q60,-392 32,-392Z"/>
+  <path d="M62,-332 L86,-312 L140,-412 L118,-428Z"/><rect x="118" y="-560" width="14" height="150" transform="rotate(-8 125 -485)"/><circle cx="114" cy="-568" r="30"/>
+  <path d="M-62,-330 L-86,-312 L-98,-196 L-80,-196Z"/><circle cx="-96" cy="-172" r="24" fill="none" stroke="#05110d" stroke-width="7"/>
+ </g></g>
+ <!-- DOORWAY -->
+ <circle cx="360" cy="680" r="330" fill="url(#doorglow)" class="screen"/>
+ <path class="ink" fill="#1a3d36" d="M226,905 L226,560 Q226,404 360,404 Q494,404 494,560 L494,905Z"/>
+ <path d="M236,905 L236,560 Q236,414 360,414 Q484,414 484,560 L484,905" fill="none" stroke="#d68a2c" stroke-width="5"/>
+ <path class="ink" fill="url(#door)" d="M250,905 L250,565 Q250,434 360,434 Q470,434 470,565 L470,905Z"/>
+ <g id="toran"></g>
+ <!-- FLOOR -->
+ <rect x="-240" y="905" width="1200" height="620" fill="url(#floor)"/>
+ <path class="ink" fill="#4a4036" d="M210,905 L510,905 L522,930 L198,930Z"/>
+ <path d="M140,1085 A240,46 0 1,0 640,1085 A240,46 0 1,0 140,1085 M200,1085 A180,32 0 1,0 580,1085 A180,32 0 1,0 200,1085" fill="none" stroke="#f3e2bd" stroke-width="2" stroke-dasharray="3 7" opacity=".35"/>
+ <!-- chowki + the south lamp -->
+ <path class="ink" fill="#6a5a49" d="M342,992 L452,992 L456,1004 L338,1004Z"/><rect class="ink" fill="#544636" x="348" y="1004" width="98" height="24"/>
+ <g transform="translate(396,992)"><use href="#diya"/><g id="southFlame" transform="translate(14,-10)"><use href="#flm"/></g></g>
+ <!-- PUPPET -->
+ <g id="puppetRock"><g id="puppet" transform="translate(205,962) scale(1.6)">
+  <path class="ink" fill="#b03a6e" d="M-8,-184 Q-46,-172 -44,-124 Q-46,-40 -80,66 L-56,70 Q-34,-20 -22,-104Z"/>
+  <path class="gold" d="M-84,62 L-60,67"/>
+  <g id="torso">
+   <path class="ink" fill="#c99a63" d="M-22,-92 L-30,-38 L-36,-4 L-24,0 L-14,-40 L-10,-88Z"/>
+   <path class="ink" fill="#d9a46a" d="M-28,0 L-26,-50 L28,-50 L30,0Z"/>
+   <path class="ink" fill="#e2b33a" d="M-26,-50 L-25,-95 Q0,-118 26,-104 L28,-50Z"/>
+   <path class="ink" fill="#c8457e" d="M32,-4 L16,-4 L-28,-100 L-10,-110Z"/><path class="gold" d="M30,-6 L-12,-106"/>
+   <g id="garland"></g>
+   <g id="head" transform="translate(6,-112)"><g id="headR">
+    <rect class="ink" fill="#d9a46a" x="-6" y="-14" width="14" height="16"/>
+    <circle class="ink" fill="#141010" cx="-22" cy="-38" r="12"/>
+    <path class="ink" fill="#dca76c" d="M-20,-38 Q-20,-66 2,-66 Q24,-66 27,-46 L33,-34 L27,-30 Q28,-18 20,-12 Q6,-6 -6,-10 Q-20,-16 -20,-38Z"/>
+    <path fill="#141010" d="M-20,-38 Q-22,-70 4,-68 Q-8,-58 -10,-38Z"/>
+    <path class="thin" fill="#fff6e3" d="M6,-44 Q14,-50 22,-44 Q14,-39 6,-44Z"/><circle cx="15" cy="-44" r="2.6" fill="#141010"/>
+    <path class="thin" fill="none" d="M5,-50 Q14,-56 23,-50"/>
+    <path fill="#b8312a" d="M22,-22 Q27,-23 29,-20 Q25,-17 21,-19Z"/>
+    <circle cx="21" cy="-56" r="2.2" fill="#b8312a"/>
+    <circle cx="-4" cy="-24" r="4.5" class="gold" fill="#e7b84c"/>
+    <path class="ink" fill="#c8457e" d="M-28,-26 Q-34,-78 4,-76 Q26,-76 30,-62 Q4,-70 -6,-48 Q-12,-30 -8,-8 L-16,4Z"/>
+    <path class="gold" d="M30,-62 Q4,-70 -6,-48 Q-12,-30 -8,-8"/>
+    <circle cx="10" cy="-68" r="3.5" fill="#f0c650" class="thin"/>
+   </g></g>
+   <g id="upper" transform="translate(18,-98)">
+    <path class="ink" fill="#d9a46a" d="M0,-7 L75,-5 L75,5 L0,7Z"/>
+    <path class="ink" fill="#e2b33a" d="M-3,-9 L22,-8 L22,8 L-3,9Z"/>
+    <g id="fore" transform="translate(75,0)">
+     <path class="ink" fill="#d9a46a" d="M0,-5.5 L64,-4 L64,4 L0,5.5Z"/>
+     <rect x="50" y="-6" width="3" height="12" fill="#c0392b"/><rect x="54.5" y="-6" width="3" height="12" fill="#e7b84c"/>
+     <circle class="ink" fill="#d9a46a" cx="68" cy="0" r="7"/>
+     <path d="M68,0 L84,0" stroke="#f0e2c0" stroke-width="2.4" vector-effect="non-scaling-stroke"/>
+     <g transform="translate(86,0) rotate(90) scale(.55)"><use href="#flm"/></g>
+     <circle r="3.6" fill="#e7b84c" class="thin"/><circle r="1.2" fill="#2a1a10"/>
+    </g>
+    <circle r="3.6" fill="#e7b84c" class="thin"/><circle r="1.2" fill="#2a1a10"/>
+   </g>
+   <circle cx="6" cy="-112" r="3.6" fill="#e7b84c" class="thin"/><circle cx="6" cy="-112" r="1.2" fill="#2a1a10"/>
+  </g>
+  <path class="ink" fill="#b83a72" d="M-78,70 Q-84,10 -40,-6 L36,-6 Q76,24 74,70Z"/>
+  <path class="gold" d="M-76,63 L72,63"/><path d="M-60,40 Q0,30 60,44" fill="none" stroke="#e7b84c" stroke-width="1" stroke-dasharray="2 5" vector-effect="non-scaling-stroke"/>
+  <circle r="3.6" fill="#e7b84c" class="thin"/><circle r="1.2" fill="#2a1a10"/>
+ </g></g>
+ <g id="rods" stroke="#f4dfb2" stroke-width="2" opacity=".6"><line id="rodA"/><line id="rodB"/></g>
+ <!-- front row of diyas -->
+ <g id="row"></g>
+ <!-- light -->
+ <g class="screen" id="lights"></g>
+ <circle id="southGlow" cx="410" cy="982" r="190" fill="url(#glow)" class="screen" opacity="0"/>
+</g>
+<rect width="720" height="1280" filter="url(#paper)" opacity=".10" style="mix-blend-mode:multiply"/>
+<rect id="grainR" width="720" height="1280" filter="url(#grain)" opacity=".09" style="mix-blend-mode:overlay"/>
+<rect width="720" height="1280" fill="url(#vig)"/>
+<rect id="warm" width="720" height="1280" fill="#ff9a3c" opacity="0" style="mix-blend-mode:soft-light"/>
+</svg>
+<div id="caption"></div>
+</main>
+<script>
+window.film={width:720,height:1280,fps:24,frames:240};
+const $=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent&&parent.appendChild(e);return e}
+function resize(){document.body.style.setProperty('--scale',Math.min(innerWidth/720,innerHeight/1280))}onresize=resize;resize();
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), ss=x=>{x=clamp(x);return x*x*(3-2*x)}, mix=(a,b,t)=>a+(b-a)*t;
+const seg=(f,a,b)=>ss((f-a)/(b-a));
+
+// ---- static build ----
+let z='M-240,384';for(let x=-240;x<=960;x+=12)z+=` L${x},${x%24?380:388}`;$('zig').setAttribute('d',z);
+const fairy=[];for(let i=0;i<19;i++){const x=i*40+10,y=150+18*Math.sin(i*.55)+ (i<9?(i*4):(36-(i-9)*4))*.4;el('line',{x1:x,y1:y-14,x2:x,y2:y,stroke:'#0d1f1b','stroke-width':1},$('fairy'));fairy.push(el('circle',{cx:x,cy:y+2,r:3.2,fill:'#ffdb8a'},$('fairy')))}
+for(const nx of [85,635]){const g=el('g',{transform:`translate(${nx},0)`},$('niches'));
+ el('path',{class:'ink',fill:'#0f2a25',d:'M-46,720 L-46,560 Q-46,512 0,512 Q46,512 46,560 L46,720Z'},g);
+ el('path',{d:'M-46,720 L-46,560 Q-46,512 0,512 Q46,512 46,560 L46,720',fill:'none',stroke:'#d9a441','stroke-width':3},g);
+ el('path',{class:'thin',fill:'#d8a640',d:'M-16,716 L16,716 L10,704 L-10,704Z M-4,704 L-4,640 L4,640 L4,704Z M-14,640 L14,640 L8,630 L-8,630Z'},g);
+ const fl=el('g',{transform:'translate(0,630)'},g);el('use',{href:'#flm'},fl);fl.classList.add('nf');}
+const tor=$('toran');el('path',{d:'M244,446 Q360,462 476,446',fill:'none',stroke:'#c9762c','stroke-width':3},tor);
+for(let x=252;x<=470;x+=18){const y=446+16*(1-((x-360)/116)**2)*.95;el('path',{class:'thin',fill:x%36?'#4f8f3a':'#3f7a30',d:`M${x},${y} Q${x-6},${y+16} ${x},${y+30} Q${x+6},${y+16} ${x},${y}Z`},tor)}
+const g2=$('garland');for(let i=0;i<9;i++){const t=i/8;el('circle',{cx:mix(-20,18,t)+6*Math.sin(t*3.1),cy:mix(-100,-58,t)+10*Math.sin(t*3.1),r:3.4,fill:i%2?'#f08a24':'#e9c13a',class:'thin'},g2)}
+const rowF=[],glows=[];
+for(let i=0;i<13;i++){const x=-120+i*80,y=1196+(i%2)*6;const g=el('g',{transform:`translate(${x},${y}) scale(1.25)`},$('row'));el('use',{href:'#diya'},g);const f=el('g',{transform:'translate(14,-10)'},g);el('use',{href:'#flm'},f);rowF.push([f,x,y]);
+ glows.push(el('circle',{cx:x+17,cy:y-22,r:95,fill:'url(#glow)',opacity:.55},$('lights')))}
+for(const [x,y] of [[85,622],[635,622]])glows.push(el('circle',{cx:x,cy:y,r:80,fill:'url(#glow)',opacity:.5},$('lights')));
+document.querySelectorAll('.nf').forEach(n=>rowF.push([n,0,0,n.getAttribute('transform')]));
+
+// ---- puppet IK ----
+const HIP=[205,962],SC=1.6,SH=[18,-98],L1=75,L2=86;
+function ik(T,lean){const r=-lean*Math.PI/180,px=(T[0]-HIP[0])/SC,py=(T[1]-HIP[1])/SC;
+ const lx=px*Math.cos(r)-py*Math.sin(r),ly=px*Math.sin(r)+py*Math.cos(r);
+ const dx=lx-SH[0],dy=ly-SH[1],D=Math.min(Math.hypot(dx,dy),(L1+L2)*.995);
+ const a=Math.atan2(dy,dx),b=Math.acos(clamp((L1*L1+D*D-L2*L2)/(2*L1*D),-1,1)),c=Math.acos(clamp((L1*L1+L2*L2-D*D)/(2*L1*L2),-1,1));
+ return [(a-b)*180/Math.PI,(Math.PI-c)*180/Math.PI]}
+function toWorld(lx,ly,lean){const r=lean*Math.PI/180;return [HIP[0]+SC*(lx*Math.cos(r)-ly*Math.sin(r)),HIP[1]+SC*(lx*Math.sin(r)+ly*Math.cos(r))]}
+
+// ---- camera keys [frame, cx, cy, scale] ----
+const CAM=[[0,360,700,1.0],[64,360,690,1.07],[96,320,880,1.32],[150,330,890,1.36],[196,450,700,1.06],[240,460,690,1.1]];
+function cam(f){let i=0;while(i<CAM.length-2&&f>CAM[i+1][0])i++;const A=CAM[i],B=CAM[i+1],t=seg(f,A[0],B[0]);return [mix(A[1],B[1],t),mix(A[2],B[2],t),mix(A[3],B[3],t)]}
+
+const CAPS=[[4,72,'At Diwali, one <b>lamp</b>'],[82,166,'burns facing <b>south</b>.'],[176,240,'It is lit for <b>Yama</b>.']];
+const flick=(f,i)=>1+.09*Math.sin(f*.93+i*1.7)+.05*Math.sin(f*2.31+i*.6);
+
+window.showFrame=async function(f){
+ await document.fonts.ready;
+ const [cx,cy,s]=cam(f);$('cam').setAttribute('transform',`translate(360,640) scale(${s}) translate(${-cx},${-cy})`);
+ // puppet motion
+ const reach=seg(f,74,124)-seg(f,150,186), look=seg(f,70,100)-seg(f,150,175), up=seg(f,182,214);
+ const lean=mix(2,15,reach)+1.2*Math.sin(f*.11);
+ const rest=[318+4*Math.sin(f*.13),898+3*Math.sin(f*.17)], wick=[410,982];
+ const settle=reach>.98?2.5*Math.sin((f-124)*.5)*Math.exp(-(f-124)*.12):0;
+ const T=[mix(rest[0],wick[0],reach),mix(rest[1],wick[1],reach)+settle];
+ const [a1,a2]=ik(T,lean);
+ $('torso').setAttribute('transform',`rotate(${lean})`);
+ $('upper').setAttribute('transform',`translate(${SH[0]},${SH[1]}) rotate(${a1})`);
+ $('fore').setAttribute('transform',`translate(${L1},0) rotate(${a2})`);
+ $('headR').setAttribute('transform',`rotate(${mix(0,14,look)-22*up+1.5*Math.sin(f*.09)})`);
+ $('puppetRock').setAttribute('transform',`rotate(${.7*Math.sin(f*.07)} 205 1070)`);
+ // rods: from hand and from back of shoulder, down out of frame
+ const hand=T, back=toWorld(-22,-90,lean);
+ Object.entries({x1:hand[0]-20,y1:hand[1]-12,x2:hand[0]+70,y2:1300}).forEach(([k,v])=>$('rodA').setAttribute(k,v));
+ Object.entries({x1:back[0],y1:back[1],x2:back[0]-55,y2:1300}).forEach(([k,v])=>$('rodB').setAttribute(k,v));
+ // flames
+ rowF.forEach(([g,x,y,base],i)=>{const k=flick(f,i);g.setAttribute('transform',(base||'translate(14,-10)')+` scale(${1/k*.9+.1},${k})`)});
+ glows.forEach((g,i)=>g.setAttribute('opacity',(.42+.12*Math.sin(f*.8+i*2.1))));
+ fairy.forEach((c,i)=>c.setAttribute('opacity',.55+.45*Math.max(0,Math.sin(f*.25+i*1.9))));
+ const lit=seg(f,130,138), k=flick(f,11);
+ $('southFlame').setAttribute('transform',`translate(14,-10) rotate(28) scale(${lit*1.15},${lit*1.25*k})`);
+ $('southGlow').setAttribute('opacity',lit*(.7+.15*Math.sin(f*.9)));
+ $('southGlow').setAttribute('r',150+60*lit+8*Math.sin(f*.7));
+ $('warm').setAttribute('opacity',.18*lit);
+ // Yama's shadow rises on the wall, trembling with the lamp
+ const y=seg(f,168,212);
+ $('yama').setAttribute('opacity',y*(.62+.06*Math.sin(f*.9)));
+ $('yamaW').setAttribute('transform',`translate(${mix(620,585,y)},905) scale(${mix(.82,1,y)+.012*Math.sin(f*.9)},${mix(.82,1,y)}) skewX(${-4+2*Math.sin(f*.5)})`);
+ // grain
+ $('turb').setAttribute('seed',1+Math.floor(f/2)%37);
+ // caption
+ let html='',op=0;for(const [a,b,t] of CAPS)if(f>=a&&f<b){html=t;op=Math.min(seg(f,a,a+8),1-seg(f,b-8,b))}
+ const c=$('caption');if(c.innerHTML!==html)c.innerHTML=html;c.style.opacity=op;c.style.transform=`translateY(${(1-op)*8}px)`;
+};
+showFrame(0);
+</script></html>

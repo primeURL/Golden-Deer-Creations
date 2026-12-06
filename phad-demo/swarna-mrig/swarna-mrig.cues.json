@@ -1,0 +1,95 @@
+{
+ "seconds": 14,
+ "fps": 24,
+ "cues": [
+  {
+   "t": 0,
+   "type": "drone",
+   "gain": 1,
+   "dur": 14
+  },
+  {
+   "t": 0,
+   "type": "night",
+   "gain": 0.5,
+   "dur": 5
+  },
+  {
+   "t": 0.4,
+   "type": "flute",
+   "gain": 0.6,
+   "dur": 3
+  },
+  {
+   "t": 0.5,
+   "type": "step",
+   "gain": 0.35
+  },
+  {
+   "t": 0.8,
+   "type": "step",
+   "gain": 0.35
+  },
+  {
+   "t": 1.1,
+   "type": "step",
+   "gain": 0.35
+  },
+  {
+   "t": 1.4,
+   "type": "step",
+   "gain": 0.35
+  },
+  {
+   "t": 1.7,
+   "type": "step",
+   "gain": 0.35
+  },
+  {
+   "t": 2,
+   "type": "step",
+   "gain": 0.35
+  },
+  {
+   "t": 2.7,
+   "type": "shimmer",
+   "gain": 0.6
+  },
+  {
+   "t": 6.6,
+   "type": "swell",
+   "gain": 0.5
+  },
+  {
+   "t": 8.45,
+   "type": "silence",
+   "gain": 1,
+   "dur": 0.1
+  },
+  {
+   "t": 8.5,
+   "type": "hit",
+   "gain": 0.9
+  },
+  {
+   "t": 8.95,
+   "type": "boom",
+   "gain": 0.9
+  },
+  {
+   "t": 9,
+   "type": "shimmer",
+   "gain": 0.7
+  },
+  {
+   "t": 11.4,
+   "type": "drum",
+   "gain": 0.6
+  },
+  {
+   "t": 12.4,
+   "type": "drum",
+   "gain": 0.7
+  }
+ ]
+}

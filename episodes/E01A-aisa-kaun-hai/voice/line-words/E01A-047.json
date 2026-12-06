@@ -1,0 +1,263 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,200"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 200
+			},
+			"text": " सीता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,200",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 200,
+				"to": 300
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,770"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 770
+			},
+			"text": " खोजते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,770",
+				"to": "00:00:01,220"
+			},
+			"offsets": {
+				"from": 770,
+				"to": 1220
+			},
+			"text": " हुए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,220",
+				"to": "00:00:01,460"
+			},
+			"offsets": {
+				"from": 1220,
+				"to": 1460
+			},
+			"text": " एक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,460",
+				"to": "00:00:01,900"
+			},
+			"offsets": {
+				"from": 1460,
+				"to": 1900
+			},
+			"text": " भयानक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,900",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 1900,
+				"to": 2420
+			},
+			"text": " राक्षस"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,420",
+				"to": "00:00:02,720"
+			},
+			"offsets": {
+				"from": 2420,
+				"to": 2720
+			},
+			"text": " मिला"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,720",
+				"to": "00:00:03,700"
+			},
+			"offsets": {
+				"from": 2720,
+				"to": 3700
+			},
+			"text": " कबंद"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,700",
+				"to": "00:00:04,170"
+			},
+			"offsets": {
+				"from": 3700,
+				"to": 4170
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,170",
+				"to": "00:00:04,530"
+			},
+			"offsets": {
+				"from": 4170,
+				"to": 4530
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,530",
+				"to": "00:00:04,990"
+			},
+			"offsets": {
+				"from": 4530,
+				"to": 4990
+			},
+			"text": " उसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,990",
+				"to": "00:00:05,420"
+			},
+			"offsets": {
+				"from": 4990,
+				"to": 5420
+			},
+			"text": " मारा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,420",
+				"to": "00:00:06,100"
+			},
+			"offsets": {
+				"from": 5420,
+				"to": 6100
+			},
+			"text": " उसका"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,100",
+				"to": "00:00:06,670"
+			},
+			"offsets": {
+				"from": 6100,
+				"to": 6670
+			},
+			"text": " दाह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,670",
+				"to": "00:00:07,220"
+			},
+			"offsets": {
+				"from": 6670,
+				"to": 7220
+			},
+			"text": " किया"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,220",
+				"to": "00:00:07,630"
+			},
+			"offsets": {
+				"from": 7220,
+				"to": 7630
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,630",
+				"to": "00:00:08,150"
+			},
+			"offsets": {
+				"from": 7630,
+				"to": 8150
+			},
+			"text": " वह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,150",
+				"to": "00:00:08,980"
+			},
+			"offsets": {
+				"from": 8150,
+				"to": 8980
+			},
+			"text": " स्वर्ग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,980",
+				"to": "00:00:09,440"
+			},
+			"offsets": {
+				"from": 8980,
+				"to": 9440
+			},
+			"text": " गया"
+		}
+	]
+}

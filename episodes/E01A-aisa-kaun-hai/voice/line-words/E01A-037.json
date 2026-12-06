@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,400"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 400
+			},
+			"text": " वहाँ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,400",
+				"to": "00:00:00,850"
+			},
+			"offsets": {
+				"from": 400,
+				"to": 850
+			},
+			"text": " विराद"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,850",
+				"to": "00:00:01,350"
+			},
+			"offsets": {
+				"from": 850,
+				"to": 1350
+			},
+			"text": " राक्षस"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,350",
+				"to": "00:00:01,450"
+			},
+			"offsets": {
+				"from": 1350,
+				"to": 1450
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,450",
+				"to": "00:00:01,660"
+			},
+			"offsets": {
+				"from": 1450,
+				"to": 1660
+			},
+			"text": " मारा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,660",
+				"to": "00:00:03,450"
+			},
+			"offsets": {
+				"from": 1660,
+				"to": 3450
+			},
+			"text": " शरभंग,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,450",
+				"to": "00:00:04,370"
+			},
+			"offsets": {
+				"from": 3450,
+				"to": 4370
+			},
+			"text": " सुतीक्षन,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,370",
+				"to": "00:00:05,300"
+			},
+			"offsets": {
+				"from": 4370,
+				"to": 5300
+			},
+			"text": " अगस्तिय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,300",
+				"to": "00:00:05,420"
+			},
+			"offsets": {
+				"from": 5300,
+				"to": 5420
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,420",
+				"to": "00:00:05,780"
+			},
+			"offsets": {
+				"from": 5420,
+				"to": 5780
+			},
+			"text": " उमके"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,780",
+				"to": "00:00:06,260"
+			},
+			"offsets": {
+				"from": 5780,
+				"to": 6260
+			},
+			"text": " भाई"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,260",
+				"to": "00:00:06,320"
+			},
+			"offsets": {
+				"from": 6260,
+				"to": 6320
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,320",
+				"to": "00:00:06,860"
+			},
+			"offsets": {
+				"from": 6320,
+				"to": 6860
+			},
+			"text": " दर्शन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,860",
+				"to": "00:00:07,120"
+			},
+			"offsets": {
+				"from": 6860,
+				"to": 7120
+			},
+			"text": " किये"
+		}
+	]
+}

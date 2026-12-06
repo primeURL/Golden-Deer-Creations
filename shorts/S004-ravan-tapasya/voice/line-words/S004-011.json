@@ -1,0 +1,219 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,020"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 20
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,020",
+				"to": "00:00:00,370"
+			},
+			"offsets": {
+				"from": 20,
+				"to": 370
+			},
+			"text": " ब्रह्मा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,370",
+				"to": "00:00:00,540"
+			},
+			"offsets": {
+				"from": 370,
+				"to": 540
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,540",
+				"to": "00:00:00,710"
+			},
+			"offsets": {
+				"from": 540,
+				"to": 710
+			},
+			"text": " वर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,710",
+				"to": "00:00:01,320"
+			},
+			"offsets": {
+				"from": 710,
+				"to": 1320
+			},
+			"text": " दिया,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,320",
+				"to": "00:00:01,770"
+			},
+			"offsets": {
+				"from": 1320,
+				"to": 1770
+			},
+			"text": " सिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,770",
+				"to": "00:00:02,250"
+			},
+			"offsets": {
+				"from": 1770,
+				"to": 2250
+			},
+			"text": " लोट"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,250",
+				"to": "00:00:02,880"
+			},
+			"offsets": {
+				"from": 2250,
+				"to": 2880
+			},
+			"text": " आये"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,880",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 2880,
+				"to": 3000
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:03,240"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 3240
+			},
+			"text": " मन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,240",
+				"to": "00:00:03,420"
+			},
+			"offsets": {
+				"from": 3240,
+				"to": 3420
+			},
+			"text": " चाह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,420",
+				"to": "00:00:03,960"
+			},
+			"offsets": {
+				"from": 3420,
+				"to": 3960
+			},
+			"text": " रूप"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,960",
+				"to": "00:00:04,320"
+			},
+			"offsets": {
+				"from": 3960,
+				"to": 4320
+			},
+			"text": " लेने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,320",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 4320,
+				"to": 4440
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:04,920"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 4920
+			},
+			"text": " शक्ती"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,920",
+				"to": "00:00:05,100"
+			},
+			"offsets": {
+				"from": 4920,
+				"to": 5100
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,100",
+				"to": "00:00:05,580"
+			},
+			"offsets": {
+				"from": 5100,
+				"to": 5580
+			},
+			"text": " मिली।"
+		}
+	]
+}

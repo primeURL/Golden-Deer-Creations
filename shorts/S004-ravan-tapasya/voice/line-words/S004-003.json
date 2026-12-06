@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,060"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 60
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,060",
+				"to": "00:00:00,630"
+			},
+			"offsets": {
+				"from": 60,
+				"to": 630
+			},
+			"text": " कुम्बकरन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,630",
+				"to": "00:00:00,990"
+			},
+			"offsets": {
+				"from": 630,
+				"to": 990
+			},
+			"text": " गर्मी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,990",
+				"to": "00:00:01,150"
+			},
+			"offsets": {
+				"from": 990,
+				"to": 1150
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,150",
+				"to": "00:00:01,470"
+			},
+			"offsets": {
+				"from": 1150,
+				"to": 1470
+			},
+			"text": " आग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,470",
+				"to": "00:00:01,580"
+			},
+			"offsets": {
+				"from": 1470,
+				"to": 1580
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,580",
+				"to": "00:00:01,950"
+			},
+			"offsets": {
+				"from": 1580,
+				"to": 1950
+			},
+			"text": " बीच"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,950",
+				"to": "00:00:02,980"
+			},
+			"offsets": {
+				"from": 1950,
+				"to": 2980
+			},
+			"text": " बैठा,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,980",
+				"to": "00:00:03,480"
+			},
+			"offsets": {
+				"from": 2980,
+				"to": 3480
+			},
+			"text": " बारिश"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,480",
+				"to": "00:00:03,690"
+			},
+			"offsets": {
+				"from": 3480,
+				"to": 3690
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,690",
+				"to": "00:00:04,270"
+			},
+			"offsets": {
+				"from": 3690,
+				"to": 4270
+			},
+			"text": " खुले"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,270",
+				"to": "00:00:04,630"
+			},
+			"offsets": {
+				"from": 4270,
+				"to": 4630
+			},
+			"text": " में,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,630",
+				"to": "00:00:05,130"
+			},
+			"offsets": {
+				"from": 4630,
+				"to": 5130
+			},
+			"text": " सर्दी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,130",
+				"to": "00:00:05,340"
+			},
+			"offsets": {
+				"from": 5130,
+				"to": 5340
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,340",
+				"to": "00:00:05,770"
+			},
+			"offsets": {
+				"from": 5340,
+				"to": 5770
+			},
+			"text": " पानी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,770",
+				"to": "00:00:06,160"
+			},
+			"offsets": {
+				"from": 5770,
+				"to": 6160
+			},
+			"text": " में,"
+		}
+	]
+}

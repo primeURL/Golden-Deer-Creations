@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,300"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 300
+			},
+			"text": " नगर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,300",
+				"to": "00:00:00,470"
+			},
+			"offsets": {
+				"from": 300,
+				"to": 470
+			},
+			"text": " की"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,470",
+				"to": "00:00:00,680"
+			},
+			"offsets": {
+				"from": 470,
+				"to": 680
+			},
+			"text": " लोग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,680",
+				"to": "00:00:00,980"
+			},
+			"offsets": {
+				"from": 680,
+				"to": 980
+			},
+			"text": " दूर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,980",
+				"to": "00:00:01,200"
+			},
+			"offsets": {
+				"from": 980,
+				"to": 1200
+			},
+			"text": " तक"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,200",
+				"to": "00:00:01,490"
+			},
+			"offsets": {
+				"from": 1200,
+				"to": 1490
+			},
+			"text": " पीछे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,490",
+				"to": "00:00:01,940"
+			},
+			"offsets": {
+				"from": 1490,
+				"to": 1940
+			},
+			"text": " आए"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,940",
+				"to": "00:00:02,420"
+			},
+			"offsets": {
+				"from": 1940,
+				"to": 2420
+			},
+			"text": " पिता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,420",
+				"to": "00:00:02,740"
+			},
+			"offsets": {
+				"from": 2420,
+				"to": 2740
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,740",
+				"to": "00:00:03,060"
+			},
+			"offsets": {
+				"from": 2740,
+				"to": 3060
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,060",
+				"to": "00:00:03,700"
+			},
+			"offsets": {
+				"from": 3060,
+				"to": 3700
+			},
+			"text": " सार्थी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,700",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 3700,
+				"to": 4400
+			},
+			"text": " भेजा"
+		}
+	]
+}

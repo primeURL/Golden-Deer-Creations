@@ -1,0 +1,186 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,090"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 90
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,090",
+				"to": "00:00:00,250"
+			},
+			"offsets": {
+				"from": 90,
+				"to": 250
+			},
+			"text": " उसकी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,250",
+				"to": "00:00:00,550"
+			},
+			"offsets": {
+				"from": 250,
+				"to": 550
+			},
+			"text": " आयू"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,550",
+				"to": "00:00:01,330"
+			},
+			"offsets": {
+				"from": 550,
+				"to": 1330
+			},
+			"text": " बढ़ेगी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,330",
+				"to": "00:00:01,700"
+			},
+			"offsets": {
+				"from": 1330,
+				"to": 1700
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,700",
+				"to": "00:00:02,040"
+			},
+			"offsets": {
+				"from": 1700,
+				"to": 2040
+			},
+			"text": " अंत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,040",
+				"to": "00:00:02,240"
+			},
+			"offsets": {
+				"from": 2040,
+				"to": 2240
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,240",
+				"to": "00:00:02,450"
+			},
+			"offsets": {
+				"from": 2240,
+				"to": 2450
+			},
+			"text": " वो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,450",
+				"to": "00:00:02,970"
+			},
+			"offsets": {
+				"from": 2450,
+				"to": 2970
+			},
+			"text": " परिवार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,970",
+				"to": "00:00:03,300"
+			},
+			"offsets": {
+				"from": 2970,
+				"to": 3300
+			},
+			"text": " सहित"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,300",
+				"to": "00:00:04,020"
+			},
+			"offsets": {
+				"from": 3300,
+				"to": 4020
+			},
+			"text": " स्वर्ग"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,020",
+				"to": "00:00:04,230"
+			},
+			"offsets": {
+				"from": 4020,
+				"to": 4230
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,230",
+				"to": "00:00:04,810"
+			},
+			"offsets": {
+				"from": 4230,
+				"to": 4810
+			},
+			"text": " आधर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,810",
+				"to": "00:00:05,640"
+			},
+			"offsets": {
+				"from": 4810,
+				"to": 5640
+			},
+			"text": " पाएगा"
+		}
+	]
+}

@@ -1,0 +1,208 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,050"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 50
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,050",
+				"to": "00:00:00,260"
+			},
+			"offsets": {
+				"from": 50,
+				"to": 260
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,260",
+				"to": "00:00:00,360"
+			},
+			"offsets": {
+				"from": 260,
+				"to": 360
+			},
+			"text": " सो"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,360",
+				"to": "00:00:01,160"
+			},
+			"offsets": {
+				"from": 360,
+				"to": 1160
+			},
+			"text": " अश्वमेद"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,160",
+				"to": "00:00:01,720"
+			},
+			"offsets": {
+				"from": 1160,
+				"to": 1720
+			},
+			"text": " यग्डि"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,720",
+				"to": "00:00:02,560"
+			},
+			"offsets": {
+				"from": 1720,
+				"to": 2560
+			},
+			"text": " करेंगे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,560",
+				"to": "00:00:03,350"
+			},
+			"offsets": {
+				"from": 2560,
+				"to": 3350
+			},
+			"text": " विद्वानों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,350",
+				"to": "00:00:03,460"
+			},
+			"offsets": {
+				"from": 3350,
+				"to": 3460
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,460",
+				"to": "00:00:04,130"
+			},
+			"offsets": {
+				"from": 3460,
+				"to": 4130
+			},
+			"text": " अन्गिनत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,130",
+				"to": "00:00:04,890"
+			},
+			"offsets": {
+				"from": 4130,
+				"to": 4890
+			},
+			"text": " गौएं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,890",
+				"to": "00:00:05,050"
+			},
+			"offsets": {
+				"from": 4890,
+				"to": 5050
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,050",
+				"to": "00:00:05,780"
+			},
+			"offsets": {
+				"from": 5050,
+				"to": 5780
+			},
+			"text": " ब्राम्मनों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,780",
+				"to": "00:00:05,900"
+			},
+			"offsets": {
+				"from": 5780,
+				"to": 5900
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,900",
+				"to": "00:00:06,440"
+			},
+			"offsets": {
+				"from": 5900,
+				"to": 6440
+			},
+			"text": " अपार"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,440",
+				"to": "00:00:06,650"
+			},
+			"offsets": {
+				"from": 6440,
+				"to": 6650
+			},
+			"text": " धन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,650",
+				"to": "00:00:07,440"
+			},
+			"offsets": {
+				"from": 6650,
+				"to": 7440
+			},
+			"text": " देंगे।"
+		}
+	]
+}

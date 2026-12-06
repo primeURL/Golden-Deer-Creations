@@ -1,0 +1,252 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,160"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 160
+			},
+			"text": " फिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,160",
+				"to": "00:00:00,420"
+			},
+			"offsets": {
+				"from": 160,
+				"to": 420
+			},
+			"text": " नंदी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,420",
+				"to": "00:00:00,640"
+			},
+			"offsets": {
+				"from": 420,
+				"to": 640
+			},
+			"text": " ग्राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,640",
+				"to": "00:00:01,340"
+			},
+			"offsets": {
+				"from": 640,
+				"to": 1340
+			},
+			"text": " पहुचे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,340",
+				"to": "00:00:01,940"
+			},
+			"offsets": {
+				"from": 1340,
+				"to": 1940
+			},
+			"text": " भाईयों"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,940",
+				"to": "00:00:02,060"
+			},
+			"offsets": {
+				"from": 1940,
+				"to": 2060
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,060",
+				"to": "00:00:02,360"
+			},
+			"offsets": {
+				"from": 2060,
+				"to": 2360
+			},
+			"text": " साथ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,360",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 2360,
+				"to": 3020
+			},
+			"text": " जटाएं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:04,090"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 4090
+			},
+			"text": " कटवाईं,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,090",
+				"to": "00:00:04,460"
+			},
+			"offsets": {
+				"from": 4090,
+				"to": 4460
+			},
+			"text": " सीता"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,460",
+				"to": "00:00:04,580"
+			},
+			"offsets": {
+				"from": 4460,
+				"to": 4580
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,580",
+				"to": "00:00:05,070"
+			},
+			"offsets": {
+				"from": 4580,
+				"to": 5070
+			},
+			"text": " पाया"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,070",
+				"to": "00:00:05,640"
+			},
+			"offsets": {
+				"from": 5070,
+				"to": 5640
+			},
+			"text": " था,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,640",
+				"to": "00:00:06,120"
+			},
+			"offsets": {
+				"from": 5640,
+				"to": 6120
+			},
+			"text": " अब"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,120",
+				"to": "00:00:06,520"
+			},
+			"offsets": {
+				"from": 6120,
+				"to": 6520
+			},
+			"text": " अपना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,520",
+				"to": "00:00:07,080"
+			},
+			"offsets": {
+				"from": 6520,
+				"to": 7080
+			},
+			"text": " राज्य"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,080",
+				"to": "00:00:07,330"
+			},
+			"offsets": {
+				"from": 7080,
+				"to": 7330
+			},
+			"text": " भी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,330",
+				"to": "00:00:07,630"
+			},
+			"offsets": {
+				"from": 7330,
+				"to": 7630
+			},
+			"text": " पा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,630",
+				"to": "00:00:08,080"
+			},
+			"offsets": {
+				"from": 7630,
+				"to": 8080
+			},
+			"text": " लिया."
+		}
+	]
+}

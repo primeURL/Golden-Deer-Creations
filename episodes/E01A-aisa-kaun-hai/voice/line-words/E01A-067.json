@@ -1,0 +1,164 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,320"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 320
+			},
+			"text": " समुद्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,320",
+				"to": "00:00:00,610"
+			},
+			"offsets": {
+				"from": 320,
+				"to": 610
+			},
+			"text": " प्रकट"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,610",
+				"to": "00:00:01,000"
+			},
+			"offsets": {
+				"from": 610,
+				"to": 1000
+			},
+			"text": " हुआ"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,000",
+				"to": "00:00:01,610"
+			},
+			"offsets": {
+				"from": 1000,
+				"to": 1610
+			},
+			"text": " उसी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,610",
+				"to": "00:00:01,840"
+			},
+			"offsets": {
+				"from": 1610,
+				"to": 1840
+			},
+			"text": " के"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,840",
+				"to": "00:00:02,260"
+			},
+			"offsets": {
+				"from": 1840,
+				"to": 2260
+			},
+			"text": " कहने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,260",
+				"to": "00:00:02,820"
+			},
+			"offsets": {
+				"from": 2260,
+				"to": 2820
+			},
+			"text": " पर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,820",
+				"to": "00:00:03,020"
+			},
+			"offsets": {
+				"from": 2820,
+				"to": 3020
+			},
+			"text": " नल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,020",
+				"to": "00:00:03,150"
+			},
+			"offsets": {
+				"from": 3020,
+				"to": 3150
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,150",
+				"to": "00:00:03,470"
+			},
+			"offsets": {
+				"from": 3150,
+				"to": 3470
+			},
+			"text": " पुल"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,470",
+				"to": "00:00:04,000"
+			},
+			"offsets": {
+				"from": 3470,
+				"to": 4000
+			},
+			"text": " बनवाया"
+		}
+	]
+}

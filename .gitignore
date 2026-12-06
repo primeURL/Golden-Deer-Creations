@@ -1,0 +1,35 @@
+# secrets: never commit
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+
+# OS / editors / caches
+.DS_Store
+__pycache__/
+node_modules/
+*.log
+
+# rendered video and built audio: rebuild from the sources (see README "What is not in the repo")
+*.mp4
+*.mov
+*.wav
+!sound-library/**/*.wav
+
+# preview frames and scratch output made while building scenes
+episodes/E01A-aisa-kaun-hai/film/st[0-9]/
+episodes/E01A-aisa-kaun-hai/film/mid*/
+episodes/E01A-aisa-kaun-hai/film/prev*/
+episodes/E01A-aisa-kaun-hai/film/stills/
+episodes/E01A-aisa-kaun-hai/film/*.png
+look-tests/stills-*/
+**/parts/
+
+# models are downloaded by tools/fetch_models.sh
+models/
+*.bin
+
+# local symlinks to ~/.claude/skills (the real copies are in skills/)
+phad-katha-skill
+putli-katha-skill

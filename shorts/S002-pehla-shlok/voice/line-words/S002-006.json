@@ -1,0 +1,120 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,030"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 30
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,030",
+				"to": "00:00:00,770"
+			},
+			"offsets": {
+				"from": 30,
+				"to": 770
+			},
+			"text": " मानिशाद"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,770",
+				"to": "00:00:02,340"
+			},
+			"offsets": {
+				"from": 770,
+				"to": 2340
+			},
+			"text": " प्रतिष्ठाम्"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,340",
+				"to": "00:00:03,190"
+			},
+			"offsets": {
+				"from": 2340,
+				"to": 3190
+			},
+			"text": " त्वमगमह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,190",
+				"to": "00:00:04,100"
+			},
+			"offsets": {
+				"from": 3190,
+				"to": 4100
+			},
+			"text": " शाश्वती"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,100",
+				"to": "00:00:04,910"
+			},
+			"offsets": {
+				"from": 4100,
+				"to": 4910
+			},
+			"text": " हसमाहा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,910",
+				"to": "00:00:08,430"
+			},
+			"offsets": {
+				"from": 4910,
+				"to": 8430
+			},
+			"text": " यत्क्रौँच्यमितुनादेकमवधी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,430",
+				"to": "00:00:09,500"
+			},
+			"offsets": {
+				"from": 8430,
+				"to": 9500
+			},
+			"text": " काममोहितम।"
+		}
+	]
+}

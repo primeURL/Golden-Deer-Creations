@@ -1,0 +1,230 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 80
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,080",
+				"to": "00:00:00,930"
+			},
+			"offsets": {
+				"from": 80,
+				"to": 930
+			},
+			"text": " श्रिंगवेरपुर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,930",
+				"to": "00:00:01,050"
+			},
+			"offsets": {
+				"from": 930,
+				"to": 1050
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,050",
+				"to": "00:00:01,390"
+			},
+			"offsets": {
+				"from": 1050,
+				"to": 1390
+			},
+			"text": " गंगा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,390",
+				"to": "00:00:02,160"
+			},
+			"offsets": {
+				"from": 1390,
+				"to": 2160
+			},
+			"text": " किनारे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,160",
+				"to": "00:00:02,530"
+			},
+			"offsets": {
+				"from": 2160,
+				"to": 2530
+			},
+			"text": " प्रिय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,530",
+				"to": "00:00:03,150"
+			},
+			"offsets": {
+				"from": 2530,
+				"to": 3150
+			},
+			"text": " निशाद"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,150",
+				"to": "00:00:03,580"
+			},
+			"offsets": {
+				"from": 3150,
+				"to": 3580
+			},
+			"text": " राज"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,580",
+				"to": "00:00:04,030"
+			},
+			"offsets": {
+				"from": 3580,
+				"to": 4030
+			},
+			"text": " गुह"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,030",
+				"to": "00:00:04,500"
+			},
+			"offsets": {
+				"from": 4030,
+				"to": 4500
+			},
+			"text": " मिले,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,500",
+				"to": "00:00:05,080"
+			},
+			"offsets": {
+				"from": 4500,
+				"to": 5080
+			},
+			"text": " वहीं"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,080",
+				"to": "00:00:05,160"
+			},
+			"offsets": {
+				"from": 5080,
+				"to": 5160
+			},
+			"text": " से"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,160",
+				"to": "00:00:05,560"
+			},
+			"offsets": {
+				"from": 5160,
+				"to": 5560
+			},
+			"text": " राम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:05,870"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 5870
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,870",
+				"to": "00:00:06,600"
+			},
+			"offsets": {
+				"from": 5870,
+				"to": 6600
+			},
+			"text": " सार्थी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,600",
+				"to": "00:00:06,680"
+			},
+			"offsets": {
+				"from": 6600,
+				"to": 6680
+			},
+			"text": " को"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:06,680",
+				"to": "00:00:07,320"
+			},
+			"offsets": {
+				"from": 6680,
+				"to": 7320
+			},
+			"text": " लोटा"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,320",
+				"to": "00:00:07,840"
+			},
+			"offsets": {
+				"from": 7320,
+				"to": 7840
+			},
+			"text": " दिया."
+		}
+	]
+}

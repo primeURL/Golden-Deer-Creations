@@ -1,0 +1,131 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,070"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 70
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,070",
+				"to": "00:00:00,740"
+			},
+			"offsets": {
+				"from": 70,
+				"to": 740
+			},
+			"text": " अपना"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,740",
+				"to": "00:00:01,010"
+			},
+			"offsets": {
+				"from": 740,
+				"to": 1010
+			},
+			"text": " सिर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,010",
+				"to": "00:00:01,480"
+			},
+			"offsets": {
+				"from": 1010,
+				"to": 1480
+			},
+			"text": " काट"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,480",
+				"to": "00:00:01,780"
+			},
+			"offsets": {
+				"from": 1480,
+				"to": 1780
+			},
+			"text": " कर"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,780",
+				"to": "00:00:02,660"
+			},
+			"offsets": {
+				"from": 1780,
+				"to": 2660
+			},
+			"text": " रावन"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,660",
+				"to": "00:00:03,100"
+			},
+			"offsets": {
+				"from": 2660,
+				"to": 3100
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,100",
+				"to": "00:00:03,540"
+			},
+			"offsets": {
+				"from": 3100,
+				"to": 3540
+			},
+			"text": " क्या"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,540",
+				"to": "00:00:04,400"
+			},
+			"offsets": {
+				"from": 3540,
+				"to": 4400
+			},
+			"text": " मांगा"
+		}
+	]
+}

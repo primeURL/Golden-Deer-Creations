@@ -1,0 +1,197 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,040"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 40
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,040",
+				"to": "00:00:00,550"
+			},
+			"offsets": {
+				"from": 40,
+				"to": 550
+			},
+			"text": " देवर्शी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,550",
+				"to": "00:00:00,890"
+			},
+			"offsets": {
+				"from": 550,
+				"to": 890
+			},
+			"text": " नारद"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,890",
+				"to": "00:00:01,210"
+			},
+			"offsets": {
+				"from": 890,
+				"to": 1210
+			},
+			"text": " तप"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,210",
+				"to": "00:00:01,320"
+			},
+			"offsets": {
+				"from": 1210,
+				"to": 1320
+			},
+			"text": " और"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,320",
+				"to": "00:00:01,860"
+			},
+			"offsets": {
+				"from": 1320,
+				"to": 1860
+			},
+			"text": " स्वाध्याय"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,860",
+				"to": "00:00:01,980"
+			},
+			"offsets": {
+				"from": 1860,
+				"to": 1980
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,980",
+				"to": "00:00:02,280"
+			},
+			"offsets": {
+				"from": 1980,
+				"to": 2280
+			},
+			"text": " लगे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,280",
+				"to": "00:00:02,530"
+			},
+			"offsets": {
+				"from": 2280,
+				"to": 2530
+			},
+			"text": " रहते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,530",
+				"to": "00:00:03,420"
+			},
+			"offsets": {
+				"from": 2530,
+				"to": 3420
+			},
+			"text": " थे,"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,420",
+				"to": "00:00:04,040"
+			},
+			"offsets": {
+				"from": 3420,
+				"to": 4040
+			},
+			"text": " तपस्वी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,040",
+				"to": "00:00:04,710"
+			},
+			"offsets": {
+				"from": 4040,
+				"to": 4710
+			},
+			"text": " वालमिकी"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,710",
+				"to": "00:00:04,840"
+			},
+			"offsets": {
+				"from": 4710,
+				"to": 4840
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,840",
+				"to": "00:00:05,220"
+			},
+			"offsets": {
+				"from": 4840,
+				"to": 5220
+			},
+			"text": " उनसे"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,220",
+				"to": "00:00:06,080"
+			},
+			"offsets": {
+				"from": 5220,
+				"to": 6080
+			},
+			"text": " पूछा,"
+		}
+	]
+}

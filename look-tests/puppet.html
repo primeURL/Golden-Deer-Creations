@@ -1,0 +1,40 @@
+<!doctype html><html lang="hi"><meta charset="utf-8"><title>Look test - puppet</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&display=block" rel="stylesheet">
+<script src="lib/core.js"></script><script src="lib/puppets.js"></script><script src="lib/sets.js"></script>
+<body><script>
+/* Same moment as phad.html / madhu.html (Ram breaks Shiva's bow, Sita waits with the varmala), in the putli-katha puppet look. */
+const { Film, M, S, FX, presets, props, el } = PK;
+const F = Film({ width: 720, height: 1280, fps: 24, seconds: 2, title: 'puppet look' });
+F.shot({ from: 0, to: 2,
+  camKeys: [[0, 360, 640, 1]],
+  build(sh) {
+    const back = sh.layer(1), act = sh.layer(1), fg = sh.layer(1);
+    S.wall(back, { y1: 1010 }); S.band(back, { y: 330 });
+    S.arcade(back, { x0: 40, x1: 680, floor: 1010, h: 520, w: 150, n: 3 });
+    S.wallDiya(back, { x: 60, y: 760, s: .7 }); S.wallDiya(back, { x: 660, y: 760, s: .7 });
+    S.floor(back, { y: 1010 });
+    FX.rays(act, { x: 272, y: 600, w: 60, len: 520, angle: 90, spread: 70, n: 9, op: .35 });
+    FX.glow(act, { x: 272, y: 600, r: 240, kind: 'warm', op: .9 });
+    // Ram, both arms up, the bow snapping over his head
+    sh.ram = presets.blue_god({ scale: 1.25, facing: 1, seed: 4, head: 'mukut', tiers: 4, plume: true }).addTo(act).set({ x: 230, floor: 1080 });
+    // the snapped bow, in world space just above his hands: two halves bent up from the break, with a spark
+    const bow = el('g', {}, act);
+    [['M70,690 C130,600 210,585 258,606', 'M74,690 L258,606'], ['M474,690 C414,600 334,585 286,606', 'M470,690 L286,606']].forEach(([a, str]) => {
+      el('path', { d: str, stroke: PK.PAL.cream, 'stroke-width': 1.2, fill: 'none', opacity: .7 }, bow);
+      el('path', { d: a, stroke: '#2a1a10', 'stroke-width': 15, fill: 'none', 'stroke-linecap': 'round' }, bow);
+      el('path', { d: a, stroke: '#9a6a32', 'stroke-width': 10, fill: 'none', 'stroke-linecap': 'round' }, bow);
+      el('path', { d: a, stroke: '#e2b33a', 'stroke-width': 2, fill: 'none', 'stroke-dasharray': '2 7', 'stroke-linecap': 'round' }, bow);
+    });
+    S.star(act, 272, 600, 16);
+    sh.ram.pose({ upperF: 150, lowerF: 10, upperB: 165, lowerB: 0, gripF: 'hold', gripB: 'hold', torso: -4, head: -14, look: [.3, -.9] });
+    // Sita, holding the varmala
+    sh.sita = presets.bride({ scale: 1.2, facing: -1, seed: 9, head: 'bun', tiara: true }).addTo(act).set({ x: 530, floor: 1080 });
+    sh.sita.pose({ upperF: 40, lowerF: 70, upperB: 30, lowerB: 80, gripF: 'hold', gripB: 'hold', head: 6, look: [.6, -.3] });
+    S.diyaRow(fg, { x0: -40, x1: 770, y: 1238, n: 9, s: 1.3, seed: 4 });
+    FX.motes(act, { x0: 60, x1: 640, y0: 300, y1: 1000, n: 22, seed: 2 });
+  },
+});
+F.captions([[0, 2, 'Jab Ram ne *Shiv-dhanush* toda...', { y: .13, size: 36, fadeIn: 0 }]]);
+F.warm([[0, .12]]);
+F.ready();
+</script></body></html>

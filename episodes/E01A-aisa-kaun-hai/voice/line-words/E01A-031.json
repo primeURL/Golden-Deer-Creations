@@ -1,0 +1,175 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | DOTPROD = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "~/.whisper-models/ggml-large-v3.bin",
+		"language": "hi",
+		"translate": false
+	},
+	"result": {
+		"language": "hi"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:00,080"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 80
+			},
+			"text": ""
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,080",
+				"to": "00:00:00,670"
+			},
+			"offsets": {
+				"from": 80,
+				"to": 670
+			},
+			"text": " परायोध्या"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,670",
+				"to": "00:00:00,940"
+			},
+			"offsets": {
+				"from": 670,
+				"to": 940
+			},
+			"text": " में"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:00,940",
+				"to": "00:00:01,780"
+			},
+			"offsets": {
+				"from": 940,
+				"to": 1780
+			},
+			"text": " पुत्र"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,780",
+				"to": "00:00:01,970"
+			},
+			"offsets": {
+				"from": 1780,
+				"to": 1970
+			},
+			"text": " का"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:01,970",
+				"to": "00:00:02,430"
+			},
+			"offsets": {
+				"from": 1970,
+				"to": 2430
+			},
+			"text": " नाम"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:02,430",
+				"to": "00:00:03,000"
+			},
+			"offsets": {
+				"from": 2430,
+				"to": 3000
+			},
+			"text": " लेते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,000",
+				"to": "00:00:03,740"
+			},
+			"offsets": {
+				"from": 3000,
+				"to": 3740
+			},
+			"text": " लेते"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,740",
+				"to": "00:00:04,160"
+			},
+			"offsets": {
+				"from": 3740,
+				"to": 4160
+			},
+			"text": " दशरत"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,160",
+				"to": "00:00:04,440"
+			},
+			"offsets": {
+				"from": 4160,
+				"to": 4440
+			},
+			"text": " ने"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,440",
+				"to": "00:00:04,910"
+			},
+			"offsets": {
+				"from": 4440,
+				"to": 4910
+			},
+			"text": " प्राण"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,910",
+				"to": "00:00:05,440"
+			},
+			"offsets": {
+				"from": 4910,
+				"to": 5440
+			},
+			"text": " छोड़"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,440",
+				"to": "00:00:05,840"
+			},
+			"offsets": {
+				"from": 5440,
+				"to": 5840
+			},
+			"text": " दिये"
+		}
+	]
+}
