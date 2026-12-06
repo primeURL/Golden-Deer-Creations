@@ -49,12 +49,14 @@ scripts/score.py cues.json out.wav            tanpura/bell/drum/flute/boom... fr
 reference/api.md            every function and option            reference/style-guide.md  Phad rules, colours, rank, layouts
 reference/ramayana-cast.md  who looks how, which preset, story order   reference/episode-guide.md  planning a series episode
 reference/storytelling.md   how to write an episode script: fidelity to Valmiki, retention, coverage sheet
+reference/series-order.md   the series telling order: Ravan (Uttar Kand) first, then Bal Kand ... Yuddh, rest of Uttar
 ```
 Needs Node 18+, Playwright (`NODE_PATH=$(npm root -g)` for a global install), ffmpeg, python3 + numpy.
 Fonts load from Google Fonts (Yatra One); offline, captions fall back to Kalam/Georgia - check stills if offline.
 
 ## Workflow (do all of it, in order)
 
+0a. **Series order.** Read `reference/series-order.md`: Ravan's backstory (Uttar Kand E116-E126) is told FIRST, then Ram from E01A.
 0. **Script rules.** For any series script read `reference/storytelling.md` first and make the coverage sheet.
 1. **Story and format.** Short (9:16, 45-90 s) or episode (16:9, 3-12 min)? Read `reference/episode-guide.md`.
    Write the narration in the user's voice (Hinglish), then a **shot table**: for each line - panel/shot, who (preset,

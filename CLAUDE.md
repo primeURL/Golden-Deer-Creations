@@ -5,6 +5,7 @@ Two people (and their Claude Code) make a **Valmiki Ramayana video series** toge
 ## What we make
 - **Now: Instagram Shorts**, 9:16, **90-120 s**, one numbered series (Part 1, 2, 3...) in the **Phad scroll-painting look** (skill `phad-katha`). Long YouTube episodes wait until the Shorts get response.
 - **Story order:** problem first. Parts 1-2 set up Valmiki and the first shloka; from Part 3 we tell **Ravan's backstory from the Uttar Kand**, and only then Dashrath and Ram's birth.
+- **YouTube long-form order (8 seasons, 145 episodes):** Ravan ki Katha E116-E126 (Uttar Kand 1-36) -> Bal E01A-E22 -> Ayodhya E23-E42 -> Aranya E43-E60 -> Kishkindha E61-E74 -> Sundar E75-E87 -> Yuddh E88-E115 -> rest of Uttar E127-E144. Details: `skills/phad-katha/reference/series-order.md`.
 - Source text: **Gita Press Valmiki Ramayana** (page images on veducation.world). The 145-episode index with page numbers is in `ramayana-index/`. **Read the sarga's pages before scripting**, and check the script against them before voicing.
 - Do not copy the "Maya Effects" channel (art, scripts, structure) and never publish the puppet look.
 
